@@ -1,0 +1,41 @@
+{
+ "ep": 1,
+ "rounds": [
+  {"name": "ROUND 1", "sub": "THIS WEEK'S SHORTS", "qs": [
+   {"field":"GEOGRAPHY","lines":["WHAT IS THE CAPITAL","OF AUSTRALIA?"],"opts":["Sydney","Melbourne","Canberra","Perth"],"ok":2,"ans":"CANBERRA!","why":"It was built as a compromise between Sydney and Melbourne"},
+   {"field":"ANIMALS","lines":["WHERE IS A","SHRIMP'S HEART?"],"opts":["In its tail","In its head","In its legs","It has none"],"ok":1,"ans":"IN ITS HEAD!","why":"A shrimp's heart sits in the head region, behind the eyes"},
+   {"field":"HISTORY","lines":["CLEOPATRA LIVED CLOSER","IN TIME TO..."],"opts":["The pyramids being built","The Moon landing"],"ok":1,"ans":"THE MOON LANDING!","why":"The Great Pyramid was already ~2,500 years old in her lifetime"},
+   {"field":"MATHS","lines":["HOW MANY SQUARES ARE","ON A CHESSBOARD?"],"opts":["64","128","204","256"],"ok":2,"ans":"204!","why":"Count every size: 64 small + 49 + 36 + ... + 1 big one"},
+   {"field":"FOOD","lines":["WHICH OF THESE","IS A BERRY?"],"opts":["Strawberry","Raspberry","Banana","Blackberry"],"ok":2,"ans":"BANANA!","why":"Botanically, bananas are berries. Strawberries are not"},
+   {"field":"HISTORY","lines":["NINTENDO WAS FOUNDED","IN WHICH CENTURY?"],"opts":["1800s","1900s","1950s","1980s"],"ok":0,"ans":"THE 1800s!","why":"It started in 1889, making playing cards"},
+   {"field":"SPACE","lines":["WHICH PLANET IS","THE HOTTEST?"],"opts":["Mercury","Venus","Mars","Jupiter"],"ok":1,"ans":"VENUS!","why":"Its thick CO2 air traps heat, even though Mercury is closer"},
+   {"field":"GEOGRAPHY","lines":["WHICH COUNTRY HAS","THE MOST PYRAMIDS?"],"opts":["Egypt","Mexico","Sudan","Peru"],"ok":2,"ans":"SUDAN!","why":"Sudan has around 200 or more, Egypt about 120"},
+   {"field":"ANIMALS","lines":["WHICH ANIMAL MAKES","CUBE-SHAPED POOP?"],"opts":["Wombat","Koala","Sloth","Panda"],"ok":0,"ans":"WOMBAT!","why":"Its gut shapes the poop into little cubes"},
+   {"field":"GEOGRAPHY","lines":["WHAT IS THE LARGEST","DESERT ON EARTH?"],"opts":["Sahara","Gobi","Arabian","Antarctica"],"ok":3,"ans":"ANTARCTICA!","why":"A desert is about low rainfall, not heat"}
+  ]},
+  {"name": "ROUND 2", "sub": "GETTING HARDER", "qs": [
+   {"field":"GEOGRAPHY","lines":["WHAT IS THE SMALLEST","COUNTRY IN THE WORLD?"],"opts":["Monaco","Vatican City","San Marino","Malta"],"ok":1,"ans":"VATICAN CITY!","why":"About 0.44 square km, smaller than many city parks"},
+   {"field":"SPACE","lines":["WHICH PLANET HAS","THE MOST MOONS?"],"opts":["Jupiter","Saturn","Uranus","Neptune"],"ok":1,"ans":"SATURN!","why":"274 known moons since 2025, far ahead of Jupiter's 95"},
+   {"field":"ANIMALS","lines":["WHICH IS THE ONLY MAMMAL","THAT CAN TRULY FLY?"],"opts":["Flying squirrel","Bat","Sugar glider","Colugo"],"ok":1,"ans":"THE BAT!","why":"The others only glide. Bats flap and power their flight"},
+   {"field":"SPACE","lines":["HOW LONG DOES SUNLIGHT","TAKE TO REACH EARTH?"],"opts":["8 seconds","About 8 minutes","8 hours","8 days"],"ok":1,"ans":"8 MINUTES!","why":"About 8 minutes 20 seconds, across 150 million km"},
+   {"field":"BODY","lines":["HOW MANY BONES IN AN","ADULT HUMAN BODY?"],"opts":["106","206","306","406"],"ok":1,"ans":"206!","why":"Babies start with more; many fuse together as we grow"},
+   {"field":"BODY","lines":["WHICH BLOOD TYPE IS THE","UNIVERSAL DONOR?"],"opts":["AB positive","A negative","O negative","B positive"],"ok":2,"ans":"O NEGATIVE!","why":"Its red cells can be given to almost anyone in an emergency"},
+   {"field":"GEOGRAPHY","lines":["WHAT IS THE CAPITAL","OF CANADA?"],"opts":["Toronto","Vancouver","Montreal","Ottawa"],"ok":3,"ans":"OTTAWA!","why":"Toronto is bigger, but Ottawa is the capital"},
+   {"field":"MUSIC","lines":["HOW MANY KEYS ON A","STANDARD PIANO?"],"opts":["66","76","88","100"],"ok":2,"ans":"88!","why":"52 white keys and 36 black keys"},
+   {"field":"GEOGRAPHY","lines":["HOW MANY TIME ZONES","DOES RUSSIA HAVE?"],"opts":["5","7","9","11"],"ok":3,"ans":"11!","why":"From UTC+2 in Kaliningrad to UTC+12 in Kamchatka"},
+   {"field":"CHEMISTRY","lines":["MOST COMMON ELEMENT","IN THE UNIVERSE?"],"opts":["Oxygen","Carbon","Hydrogen","Helium"],"ok":2,"ans":"HYDROGEN!","why":"About three quarters of all normal matter is hydrogen"}
+  ]},
+  {"name": "ROUND 3", "sub": "GENIUS LEVEL", "qs": [
+   {"field":"BODY","lines":["WHERE IS THE SMALLEST","BONE IN YOUR BODY?"],"opts":["Toe","Finger","Ear","Nose"],"ok":2,"ans":"IN THE EAR!","why":"The stapes, deep in the ear, is about 3 mm long"},
+   {"field":"ANIMALS","lines":["HOW MANY EYES DOES","A HONEYBEE HAVE?"],"opts":["2","3","5","8"],"ok":2,"ans":"FIVE!","why":"2 big compound eyes plus 3 tiny ones on top of its head"},
+   {"field":"LANGUAGE","lines":["WHICH LETTER IS IN","NO US STATE NAME?"],"opts":["J","Q","X","Z"],"ok":1,"ans":"Q!","why":"J (New Jersey) and Z (Arizona) appear once. Q never does"},
+   {"field":"PHYSICS","lines":["ON TOP OF EVEREST,","WATER BOILS AT ABOUT..."],"opts":["100°C","90°C","70°C","50°C"],"ok":2,"ans":"ABOUT 70°C!","why":"Air pressure is about a third, so water boils far sooner"},
+   {"field":"SPACE","lines":["CAN YOU SEE THE GREAT WALL","FROM SPACE WITH YOUR EYES?"],"opts":["Yes, easily","Only at night","No","Only from the Moon"],"ok":2,"ans":"NO!","why":"Astronauts say it's too narrow to spot by eye, even from orbit"},
+   {"field":"ANIMALS","lines":["WHICH MAMMAL CAN LIVE","OVER 200 YEARS?"],"opts":["Elephant","Bowhead whale","Tortoise","Human"],"ok":1,"ans":"BOWHEAD WHALE!","why":"Tortoises aren't mammals. One bowhead was dated at about 211"},
+   {"field":"ANIMALS","lines":["HOW MANY HEARTS DOES","AN OCTOPUS HAVE?"],"opts":["1","2","3","4"],"ok":2,"ans":"THREE!","why":"Two pump blood to the gills, one to the rest of the body"},
+   {"field":"ANIMALS","lines":["WHICH CONTINENT HAS","NO SNAKES AT ALL?"],"opts":["Australia","Europe","Antarctica","South America"],"ok":2,"ans":"ANTARCTICA!","why":"It's far too cold for any reptile to live there"},
+   {"field":"SPACE","lines":["ONE DAY ON THE MOON,","SUNRISE TO SUNRISE, LASTS..."],"opts":["24 hours","1 week","About 29.5 days","1 year"],"ok":2,"ans":"29.5 DAYS!","why":"About two weeks of daylight, then two weeks of night"},
+   {"field":"SPACE","lines":["HOW MUCH OF THE SOLAR SYSTEM'S","MASS IS IN THE SUN?"],"opts":["50%","75%","90%","99.8%"],"ok":3,"ans":"99.8%!","why":"Everything else, Jupiter included, is the last 0.2%"}
+  ]}
+ ]
+}
