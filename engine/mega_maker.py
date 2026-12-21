@@ -220,6 +220,16 @@ def question(cr, t, ri, qn, q):
         a2 = eo(prog(t, CD1 + .7, CD1 + 1.0))
         ws = fit(cr, q["why"], "Inter", BOLD, 40, 1700)
         text(cr, q["why"], W / 2 + ax, cy + 80, ws, WHT, font="Inter", weight=BOLD, alpha=a2)
+        # like / subscribe nudges (Q1: like, end of round 1 and round 2: subscribe)
+        msg = None
+        if qn == 0: msg = ("GOT IT RIGHT? TAP LIKE", (1, 1, 1), DARK)
+        elif qn in (9, 19): msg = ("SUBSCRIBE FOR DAILY QUIZZES", (1, .17, .33), WHT)
+        if msg and t >= CD1 + 1.2:
+            n = eo(prog(t, CD1 + 1.2, CD1 + 1.5)) * (1 - prog(t, QLEN - .5, QLEN - .25))
+            label, bg, fg = msg
+            setfont(cr, "Anton", cairo.FONT_WEIGHT_NORMAL, 44); bw = cr.text_extents(label)[4] + 120
+            cr.set_source_rgba(*bg, .95 * n); rrect(cr, W - 60 - bw + ax, 120, bw, 76, 38); cr.fill()
+            text(cr, label, W - 60 - bw / 2 + ax, 158, 44, fg, alpha=n, shadow=False)
 
 
 def outro(cr, t):
