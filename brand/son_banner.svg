@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2560 1440" width="2560" height="1440">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#24104a"/><stop offset=".6" stop-color="#0f0626"/><stop offset="1" stop-color="#05020b"/></linearGradient>
+<linearGradient id="t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#7dd3fc"/></linearGradient>
+<linearGradient id="q" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe066"/><stop offset="1" stop-color="#ff9f1c"/></linearGradient>
+<pattern id="g" width="64" height="64" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="2" fill="#7dd3fc" opacity=".12"/></pattern>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff2d78" stop-opacity=".4"/><stop offset="1" stop-color="#ff2d78" stop-opacity="0"/></radialGradient></defs>
+<rect width="2560" height="1440" fill="url(#bg)"/><rect width="2560" height="1440" fill="url(#g)"/>
+<ellipse cx="1280" cy="720" rx="950" ry="320" fill="url(#glow)"/>
+<g font-family="Anton" fill="#ffd23f" opacity=".1" font-size="260"><text x="140" y="430">?</text><text x="2290" y="1180">?</text><text x="2240" y="400">?</text><text x="220" y="1260">?</text></g>
+<g transform="translate(1280 720)">
+<text x="0" y="-150" font-family="JetBrains Mono,DejaVu Sans Mono,monospace" font-size="38" fill="#7dd3fc" text-anchor="middle" letter-spacing="8">MOST PEOPLE GET #1 WRONG. DO YOU?</text>
+<text x="-70" y="55" font-family="Anton" font-size="190" fill="url(#t)" text-anchor="middle" style="filter:drop-shadow(0 0 30px rgba(125,211,252,.6))">SMARTY OR NOT</text>
+<text x="585" y="60" font-family="Anton" font-size="230" fill="url(#q)" text-anchor="middle" transform="rotate(10 585 -20)" style="filter:drop-shadow(0 0 30px rgba(255,210,63,.6))">?</text>
+<rect x="-520" y="95" width="1040" height="92" rx="46" fill="#ff2d78"/>
+<text x="0" y="159" font-family="Anton" font-size="54" fill="#fff" text-anchor="middle" letter-spacing="3">NEW QUIZ DAILY · MEGA QUIZ SUNDAYS</text>
+</g>
+</svg>
