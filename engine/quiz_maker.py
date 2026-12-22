@@ -275,7 +275,14 @@ def frame(cr, t):
 
 def sfx():
     """The Smarty or Not tune under the whole Short, plus a soft piano pluck on each reveal."""
-    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    here = os.path.dirname(os.path.abspath(__file__))
+    sys.path.insert(0, here)
+    # this file often travels alone: fetch the tune's two companion files when they are missing
+    for name in ("son_music.py", "son_loop.wav"):
+        dst = os.path.join(here, name)
+        if not os.path.exists(dst):
+            subprocess.run(["curl", "-fsSL", "--retry", "3", "-o", dst,
+                            "https://raw.githubusercontent.com/eanietey/shorts-videos/main/engine/" + name], check=True)
     import son_music
     son_music.mix(DUR, "sfx3.wav", reveals=[HOOK + qi * QLEN + CD1 for qi in range(len(QS))])
 
