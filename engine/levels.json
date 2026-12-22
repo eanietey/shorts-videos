@@ -1,0 +1,8 @@
+[
+ {"field": "ANIMALS", "lines": ["HOW MANY LEGS", "DOES A SPIDER HAVE?"], "hi": "SPIDER", "opts": ["6", "8", "10", "12"], "ok": 1, "ans": "8 LEGS", "why": ["Insects have 6. Spiders are arachnids."]},
+ {"field": "SPACE", "lines": ["WHAT IS THE BIGGEST", "PLANET IN OUR", "SOLAR SYSTEM?"], "hi": "BIGGEST", "opts": ["Saturn", "Jupiter", "Neptune", "Earth"], "ok": 1, "ans": "JUPITER", "why": ["More than 1,000 Earths could fit inside."]},
+ {"field": "SCIENCE", "lines": ["WHAT IS THE HARDEST", "NATURAL SUBSTANCE?"], "hi": "HARDEST", "opts": ["Gold", "Iron", "Diamond", "Quartz"], "ok": 2, "ans": "DIAMOND", "why": ["Only a diamond can scratch a diamond."]},
+ {"field": "ANIMALS", "lines": ["HOW MANY HEARTS", "DOES AN OCTOPUS HAVE?"], "hi": "HEARTS OCTOPUS", "opts": ["1", "2", "3", "4"], "ok": 2, "ans": "3 HEARTS", "why": ["Two pump blood to the gills, one to the body."]},
+ {"field": "GEOGRAPHY", "lines": ["WHICH COUNTRY HAS", "THE MOST TIME ZONES?"], "hi": "MOST", "opts": ["Russia", "USA", "France", "China"], "ok": 2, "ans": "FRANCE", "why": ["Its overseas territories span 12 time zones."]},
+ {"field": "USA", "lines": ["WHICH LETTER IS IN", "NO U.S. STATE NAME?"], "hi": "NO", "opts": ["J", "Q", "Z", "X"], "ok": 1, "ans": "THE LETTER Q", "why": ["J: New Jersey. Z: Arizona. X: New Mexico."]}
+]
