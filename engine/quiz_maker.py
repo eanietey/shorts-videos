@@ -272,25 +272,10 @@ def frame(cr, t):
     if fl > 0: cr.set_source_rgba(*BG1, fl); cr.paint()
 
 def sfx():
-    sr = 44100; buf = [0.0] * int(sr * DUR)
-    def add(t0, dur, fn):
-        s0 = int(t0 * sr)
-        for i in range(int(dur * sr)):
-            if s0 + i < len(buf): buf[s0 + i] += fn(i / sr)
-    for k in range(int(DUR * 2)):
-        add(k * .5, .18, lambda x: .3 * math.sin(2 * math.pi * (120 - 300 * x) * x) * math.exp(-x * 22))
-    add(0, .4, lambda x: .5 * math.sin(2 * math.pi * (220 + 600 * x) * x) * math.exp(-x * 8))
-    for qi in range(len(QS)):
-        b = HOOK + qi * QLEN
-        add(b, .3, lambda x: .4 * math.sin(2 * math.pi * (300 + 900 * x) * x) * math.exp(-x * 9))
-        for k in range(int(CD1 - CD0)):
-            add(b + CD0 + k, .07, lambda x: .45 * math.sin(2 * math.pi * 1500 * x) * math.exp(-x * 60))
-        add(b + CD1, .9, lambda x: .35 * (math.sin(2 * math.pi * 880 * x) + math.sin(2 * math.pi * 1320 * x)) * math.exp(-x * 4))
-    add(HOOK + QLEN * len(QS), .3, lambda x: .4 * math.sin(2 * math.pi * (300 + 900 * x) * x) * math.exp(-x * 9))
-    peak = max(abs(v) for v in buf) or 1
-    with wave.open("sfx3.wav", "wb") as w:
-        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
-        w.writeframes(b"".join(struct.pack("<h", int(v / peak * .85 * 32767)) for v in buf))
+    """The Smarty or Not tune under the whole Short, plus a soft piano pluck on each reveal."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import son_music
+    son_music.mix(DUR, "sfx3.wav", reveals=[HOOK + qi * QLEN + CD1 for qi in range(len(QS))])
 
 def run(out, stills=None):
     surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); cr = cairo.Context(surf)

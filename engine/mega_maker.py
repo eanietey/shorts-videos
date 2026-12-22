@@ -293,58 +293,10 @@ def frame(cr, t):
 
 
 def audio(path):
-    sr = 44100
-    n = int(DUR * sr) + sr
-    out = np.zeros(n, np.float32)
-    tt = np.arange(n) / sr
-    # soft music bed: Am - F - C - G, 4 s per chord, warm pad + gentle plucks
-    roots = [220.0, 174.61, 261.63, 196.0]
-    thirds = [261.63, 220.0, 329.63, 246.94]
-    fifths = [329.63, 261.63, 392.0, 293.66]
-    bar = 4.0
-    idx = ((tt // bar) % 4).astype(int)
-    ph = (tt % bar) / bar
-    env = np.minimum(1, ph * 6) * np.minimum(1, (1 - ph) * 6)
-    pad = np.zeros(n, np.float32)
-    for arr, amp in ((roots, .5), (thirds, .35), (fifths, .35)):
-        f = np.array(arr)[idx]
-        pad += amp * (np.sin(2 * np.pi * f * tt) + .5 * np.sin(2 * np.pi * f * 1.003 * tt))
-    pad *= env * .5
-    # plucks on eighth notes: arpeggio of chord tones an octave up
-    step = .5
-    pl = np.zeros(n, np.float32)
-    seq = [0, 1, 2, 1]
-    for k in range(int(DUR / step)):
-        t0 = k * step; ci = int(t0 // bar) % 4
-        f = [roots, thirds, fifths][seq[k % 4]][ci] * 2
-        s0 = int(t0 * sr); L = int(.45 * sr)
-        x = np.arange(L) / sr
-        seg = .35 * np.sin(2 * np.pi * f * x) * np.exp(-x * 9)
-        pl[s0:s0 + L] += seg[:max(0, min(L, n - s0))]
-    bed = (pad + pl) * .22
-    # duck the bed while the countdown/reveal plays
-    def add(t0, seg):
-        s0 = int(t0 * sr); e = min(n, s0 + len(seg)); out[s0:e] += seg[:e - s0]
-    def tone(dur, fn):
-        x = np.arange(int(dur * sr)) / sr; return fn(x).astype(np.float32)
-    whoosh = tone(.35, lambda x: .35 * np.sin(2 * np.pi * (300 + 900 * x) * x) * np.exp(-x * 9))
-    tick = tone(.07, lambda x: .45 * np.sin(2 * np.pi * 1500 * x) * np.exp(-x * 60))
-    ding = tone(1.0, lambda x: .35 * (np.sin(2 * np.pi * 880 * x) + np.sin(2 * np.pi * 1320 * x)) * np.exp(-x * 4))
-    big = tone(1.2, lambda x: .5 * np.sin(2 * np.pi * (180 + 500 * x) * x) * np.exp(-x * 3))
-    for st, kind, p in TL:
-        if kind == "q":
-            add(st, whoosh)
-            for k in range(int(CD1 - CD0)): add(st + CD0 + k, tick)
-            add(st + CD1, ding)
-        elif kind in ("round", "intro", "outro"):
-            add(st, big)
-    mix = bed + out
-    fade = np.minimum(1, tt / 1.0) * np.minimum(1, np.maximum(0, (DUR - tt) / 1.5))
-    mix *= fade
-    mix /= max(1e-6, np.abs(mix).max()) / .85
-    with wave.open(path, "wb") as w:
-        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
-        w.writeframes((mix * 32767).astype("<i2").tobytes())
+    """The Smarty or Not tune, a little lower under the long quiz, plus a soft pluck on each reveal."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import son_music
+    son_music.mix(DUR, path, reveals=[st + CD1 for st, kind, p in TL if kind == "q"], gain_db=-4)
 
 
 def run(out):
