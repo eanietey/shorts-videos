@@ -234,11 +234,15 @@ def ending(cr, t):
     # last 1.4 s: cross-fade back into the opening teaser so the replay is seamless
     lf = eo(prog(t, END - 1.4, END - .8))
     if lf > 0:
-        cr.push_group(); background(cr, 0.0, RED); teaser(cr, 2.0); cr.pop_group_to_source(); cr.paint_with_alpha(lf)
+        cr.save(); cr.identity_matrix(); cr.push_group(); background(cr, 0.0, RED); _safe(cr); teaser(cr, 2.0); cr.restore(); cr.pop_group_to_source(); cr.paint_with_alpha(lf); cr.restore()
+
+SAFE_S, SAFE_X, SAFE_Y = 0.80, 495, 94   # keep clear of TikTok/Shorts buttons (right), tabs (top) and caption (bottom)
+def _safe(cr):
+    cr.save(); cr.translate(SAFE_X - W / 2 * SAFE_S, SAFE_Y); cr.scale(SAFE_S, SAFE_S)
 
 def frame(cr, t):
     if t < INTRO:
-        background(cr, t, RED); teaser(cr, t)
+        background(cr, t, RED); _safe(cr); teaser(cr, t); cr.restore()
         ex = prog(t, INTRO - .25, INTRO)
         if ex > 0: cr.set_source_rgba(1, 1, 1, .8 * (1 - abs(ex * 2 - 1))); cr.paint()  # white flash cut
         return
@@ -248,10 +252,10 @@ def frame(cr, t):
         pulse = math.exp(-((lt - CD0) % 1.0) * 6) if CD0 <= lt < c1 else 0
         danger = 1 if qi >= 4 else 0
         background(cr, t, LVCOL[qi], pulse, danger)
-        question(cr, lt, qi)
+        _safe(cr); question(cr, lt, qi); cr.restore()
         return
     background(cr, t, None)
-    ending(cr, t - STARTS[5] - LAST)
+    _safe(cr); ending(cr, t - STARTS[5] - LAST); cr.restore()
 
 def sfx(path="sfx_levels.wav"):
     sr = 44100; buf = [0.0] * int(sr * DUR)

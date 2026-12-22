@@ -265,9 +265,11 @@ def frame(cr, t):
     lt = (t - HOOK - qi * QLEN) if qi is not None else 0
     pulse = math.exp(-((lt - CD0) % 1.0) * 6) if qi is not None and CD0 <= lt < CD1 else 0
     background(cr, t, QS[qi]["color"] if qi is not None else None, pulse)
+    cr.save(); cr.translate(495 - W / 2 * .80, 94); cr.scale(.80, .80)   # safe frame: clear of the app's buttons and caption
     if t < HOOK: hook(cr, t)
     if qi is not None: question(cr, lt, qi)
     else: cta(cr, t - HOOK - QLEN * len(QS))
+    cr.restore()
     fl = prog(t, DUR - .25, DUR)
     if fl > 0: cr.set_source_rgba(*BG1, fl); cr.paint()
 
