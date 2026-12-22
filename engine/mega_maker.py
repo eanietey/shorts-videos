@@ -1,4 +1,4 @@
-"""quizSnak Mega Quiz renderer: 1920x1080, 30 questions in 3 rounds, ~8 min.
+"""Smarty or Not Mega Quiz renderer: 1920x1080, 30 questions in 3 rounds, ~8 min.
 Usage: MEGA_JSON=mega1.json [MEGA_OUT=out.mp4] python3 mega_maker.py stills|full
 """
 import cairocffi as cairo, subprocess, math, sys, os, json, random, wave
@@ -97,7 +97,7 @@ def background(cr, t, tint=None, pulse=0):
 
 
 def topbar(cr, label, right, frac):
-    text(cr, f"QUIZSNAK MEGA QUIZ #{EP}", 60, 52, 30, (.8, .85, .95), font="Inter", weight=BOLD, align="l", shadow=False, alpha=.9)
+    text(cr, f"SMARTY OR NOT · MEGA QUIZ #{EP}", 60, 52, 30, (.8, .85, .95), font="Inter", weight=BOLD, align="l", shadow=False, alpha=.9)
     text(cr, right, W - 60, 52, 30, (.8, .85, .95), font="Inter", weight=BOLD, align="r", shadow=False, alpha=.9)
     cr.new_path(); cr.set_source_rgba(1, 1, 1, .10); rrect(cr, 60, 1040, W - 120, 10, 5); cr.fill()
     if frac > 0:
@@ -108,7 +108,7 @@ def intro(cr, t):
     s1 = back(prog(t, 0, .4)) if t < .4 else 1 + .02 * math.sin(t * 6)
     out = eo(prog(t, INTRO - .5, INTRO))
     dy = -out * 700
-    text(cr, "QUIZSNAK", W / 2, 230 + dy, 90, CYA, scale=s1)
+    text(cr, "SMARTY OR NOT?", W / 2, 230 + dy, 90, CYA, scale=s1)
     text(cr, f"MEGA QUIZ #{EP}", W / 2, 380 + dy, 190, YEL, scale=s1)
     a = eo(prog(t, .6, 1.0))
     text(cr, f"{NQ} QUESTIONS  ·  {len(ROUNDS)} ROUNDS  ·  EASY TO GENIUS", W / 2, 540 + dy, 56, WHT, alpha=a)
