@@ -29,6 +29,8 @@ def make(ST,LN):
         if s0>CUT[2]-1 and s0<D-6:
             for q in range(4): u=n(.09);add(rg.normal(0,1,len(u))*np.exp(-u*70),s0+(q+.5)*bt,.010,.62);
     # effects
+    if os.environ.get('MUSIC'):   # the music on its own, to listen to
+        m=np.stack([L,R],1);ir=rg.normal(0,1,(int(1.9*SR),2))*np.exp(-np.arange(int(1.9*SR))/SR*3.2)[:,None];ir/=np.sqrt((ir**2).sum(0));m=m*.8+.33*np.stack([fftconvolve(m[:,i],ir[:,i])[:N] for i in(0,1)],1);m*=(np.clip((D-tt)/2.5,0,1)*np.clip(tt/.05,0,1))[:,None];sf.write(os.environ['MUSIC'],m/abs(m).max()*.9,SR);return
     def whoosh(s=.5): u=n(s);x=rg.normal(0,1,len(u));x=sosfilt(butter(2,[350,2600],'band',fs=SR,output='sos'),x);return x*np.sin(np.pi*u/s)**2
     def chime(m): u=n(1.8);return sum(np.sin(2*np.pi*hz(m)*r*u)*np.exp(-u*q)*g for r,q,g in((1,2.6,1),(2.0,4,.4),(3.01,6,.2)))*(1-np.exp(-u*500))
     def pop(f=420): u=n(.13);return np.sin(2*np.pi*(f*u+f*1.8*u*u))*np.exp(-u*26)
