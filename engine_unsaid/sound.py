@@ -17,17 +17,8 @@ def make(ST,LN):
         x=x[:N-i];L[i:i+len(x)]+=x*g*(1-p)*1.4;R[i:i+len(x)]+=x*g*p*1.4
     n=lambda s:np.arange(int(s*SR))/SR
     def keys(m,s=2.6): u=n(s);f=hz(m);return (np.sin(2*np.pi*f*u+1.1*np.exp(-u*5)*np.sin(2*np.pi*f*2*u))*np.exp(-u*1.7)+.18*np.sin(2*np.pi*f*3*u)*np.exp(-u*5))*(1-np.exp(-u*300))
-    # music: warm electric keys at 80 bpm, soft pad and a round bass
-    K=1-(ST.get('speed',.93)-.93)*.625;bt=60/80;ch=[(50,57,61,64,66),(47,54,57,61,64),(43,50,54,57,61),(45,52,57,59,64)];bar=4*bt
-    for b in range(int(D/bar)+1):
-        c=ch[b%4];s0=b*bar;lift=1+.35*(s0>D*.80)
-        for m in c[1:]:
-            u=n(bar+1.2);en=np.clip(u/1.0,0,1)*np.clip((bar+1.2-u)/1.2,0,1)
-            for d,p in((-.7,.25),(.7,.75)): add(np.sin(2*np.pi*(hz(m)+d*.4)*u)*en,s0,.022*lift,p)
-        u=n(bar);add(np.sin(2*np.pi*hz(c[0]-12)*u)*np.clip(u/.03,0,1)*np.exp(-u*.7),s0,.13)
-        for q,o in((0,1),(1.5,3),(2.5,2),(3.5,4)): add(keys(c[o]+12*(o>2)*(b%2)),s0+q*bt+rr.uniform(-.01,.02),.050*lift,.35+.3*rr.random())
-        if s0>CUT[2]-1 and s0<D-6:
-            for q in range(4): u=n(.09);add(rg.normal(0,1,len(u))*np.exp(-u*70),s0+(q+.5)*bt,.010,.62);
+    # music: one of the five tunes, in turn (or "tune": 1-5 in the story)
+    import tunes;K=1-(ST.get('speed',.93)-.93)*.625;tn=int(os.environ.get('TUNE') or ST.get('tune') or tunes.pick(os.environ.get('STORY','001')));L,R=tunes.tune(tn,D,CUT[2]-1);L=L[:N].copy();R=R[:N].copy();print('tune',tn,tunes.NAMES[tn-1])
     # effects
     if os.environ.get('MUSIC'):   # the music on its own, to listen to
         m=np.stack([L,R],1);ir=rg.normal(0,1,(int(1.9*SR),2))*np.exp(-np.arange(int(1.9*SR))/SR*3.2)[:,None];ir/=np.sqrt((ir**2).sum(0));m=m*.8+.33*np.stack([fftconvolve(m[:,i],ir[:,i])[:N] for i in(0,1)],1);m*=(np.clip((D-tt)/2.5,0,1)*np.clip(tt/.05,0,1))[:,None];sf.write(os.environ['MUSIC'],m/abs(m).max()*.9,SR);return

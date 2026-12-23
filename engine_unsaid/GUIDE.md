@@ -5,5 +5,6 @@ A separate brand. Never mix with Smarty or Not or The Wiser Dark. The owner's ma
 - Words: warm, calm, a little mysterious. "often", "can", "tend to"; never "this proves". Real studies only, named on screen; say when something is an everyday observation. No diagnosis words, no tricks to manipulate people.
 - First frame: the full promise readable, something already moving. Line two gives a reason to stay.
 - Voice, music and effects: sound.py (own voice blend; everything else made from scratch).
+- Music: five original tunes in tunes.py take turns by film number (001 = tune 1 Almost Said, 2 Second Glance, 3 Read at 2am, 4 Closer, 5 Quiet Kind, 006 = tune 1 again). "tune": 1-5 in a story overrides it. Never add outside songs.
 - Make one: write stories/NNN.json, then `STORY=... python unsaid.py voice`, `stills`, look, fix, `full out.mp4`, `cover cover.png`. Work in a folder outside the repo. New scenes go in unsaid.py as `def name(c,u,t,at,d)` plus `SC["name"]` and `SKY["name"]`.
 - Keep text and buttons between y 180 and 1520 so TikTok's own buttons do not cover them.
