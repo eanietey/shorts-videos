@@ -19,7 +19,11 @@ EP = os.environ.get("QUIZ_EP", "").strip()
 TEASER = os.environ.get("QUIZ_TEASER", "").strip().upper()
 HOOKTXT = (os.environ.get("QUIZ_HOOK", "").strip() or "ONLY 1% GET ALL 3 RIGHT").upper()
 CD0, CD1 = 2.6, 6.6          # countdown window inside each question (4 s)
-DUR = HOOK + QLEN * len(QS) + CTA
+GATE = 3.0 if len(QS) > 1 else 0.0      # "follow before the last question" screen
+QST = [HOOK + i * QLEN + (GATE if i == len(QS) - 1 else 0) for i in range(len(QS))]   # start of each question
+GT0 = QST[-1] - GATE
+QEND = QST[-1] + QLEN
+DUR = QEND + CTA
 N = int(DUR * FPS)
 
 def clamp(x, a=0, b=1): return max(a, min(b, x))
@@ -201,17 +205,29 @@ def question(cr, t, qi):
         cr.close_path(); cr.fill()
         text(cr, "GOT IT RIGHT? TAP LIKE", 40, 4, 50, DARK, alpha=n, shadow=False)
         cr.restore()
-    # mid-video follow nudge, right after Q2's answer
-    if qi == 1 and len(QS) > 2 and t >= CD1 + 1.1:
-        n = eo(prog(t, CD1 + 1.1, CD1 + 1.4)) * (1 - prog(t, QLEN - .45, QLEN - .2))
-        sc = back(prog(t, CD1 + 1.1, CD1 + 1.45)) if t < CD1 + 1.45 else 1 + .03 * math.sin((t - CD1) * 8)
-        sc = max(sc, .02)
-        cx, cy, bw, bh = W / 2 + ax, 1765, 920, 118
+def gate(cr, t):
+    """Right before the last question: follow first. A 3-2-1 countdown, then the question comes by itself."""
+    a = eo(prog(t, 0, .22)); out = eo(prog(t, GATE - .25, GATE)); ax = (1 - a) * W - out * W
+    n = len(QS) - 1
+    text(cr, f"GOT {n}/{n} SO FAR?", W / 2 + ax, 330, 84, (.8, .85, .95))
+    s1 = back(prog(t, .1, .45)) if t < .45 else 1
+    text(cr, "LAST QUESTION", W / 2 + ax, 520, 172, WHT, scale=max(s1, .01))
+    text(cr, "FOLLOW BEFORE IT STARTS", W / 2 + ax, 700, 96, YEL, scale=max(.01, back(prog(t, .3, .65)) if t < .65 else 1))
+    b = eo(prog(t, .5, .75))
+    if b > 0:
+        done = t > 1.75; tap = prog(t, 1.55, 1.7) - prog(t, 1.7, 1.9)
+        sc = b * (1 + .04 * math.sin(t * 9)) * (1 - .08 * tap); cx, cy, bw, bh = W / 2 + ax, 930, 680, 170
         cr.save(); cr.translate(cx, cy); cr.scale(sc, sc)
-        cr.set_source_rgba(1, .17, .33, .95 * n); rrect(cr, -bw / 2, -bh / 2, bw, bh, bh / 2); cr.fill()
-        text(cr, "GOT 2/2? SMARTER THAN 90%", 0, -14, 46, WHT, alpha=n, shadow=False)
-        text(cr, "TAP FOLLOW FOR TOMORROW'S QUIZ", 0, 30, 30, WHT, font="Inter", weight=BOLD, alpha=n, shadow=False)
-        cr.restore()
+        cr.set_source_rgba(*((.18, .9, .42) if done else (1, .17, .33)), 1); rrect(cr, -bw / 2, -bh / 2, bw, bh, bh / 2); cr.fill()
+        text(cr, "FOLLOWING" if done else "+ FOLLOW", 0, 4, 96, DARK if done else WHT, shadow=False); cr.restore()
+        if 1.55 < t < 2.2:
+            rp = prog(t, 1.65, 2.2)
+            cr.new_path(); cr.set_line_width(8); cr.set_source_rgba(1, 1, 1, .8 * (1 - rp)); cr.arc(cx + 170, cy + 24, 30 + 100 * rp, 0, 2 * math.pi); cr.stroke()
+    cx, cy, rr = W / 2 + ax, 1260, 120; fr = clamp(1 - t / GATE)
+    cr.new_path(); cr.set_line_width(24); cr.set_source_rgba(1, 1, 1, .15); cr.arc(cx, cy, rr, 0, 2 * math.pi); cr.stroke()
+    cr.new_path(); cr.set_source_rgba(*YEL, 1); cr.arc(cx, cy, rr, -math.pi / 2, -math.pi / 2 + 2 * math.pi * fr); cr.stroke()
+    text(cr, str(max(1, math.ceil(GATE - t))), cx, cy + 4, 140, YEL, scale=1 + .35 * math.exp(-(t % 1.0) * 9))
+    text(cr, "NEW QUIZ EVERY DAY", W / 2 + ax, 1470, 48, WHT, font="Inter", weight=BOLD, alpha=b)
 
 def cta(cr, t):
     # 1) score call-out
@@ -261,14 +277,16 @@ def cta(cr, t):
         text(cr, "New quiz every day. Tomorrow's is harder.", W / 2, 1400, 44, WHT, font="Inter", weight=BOLD, alpha=a4)
 
 def frame(cr, t):
-    qi = int((t - HOOK) // QLEN) if HOOK <= t < HOOK + QLEN * len(QS) else None
-    lt = (t - HOOK - qi * QLEN) if qi is not None else 0
+    qi = next((k for k, b in enumerate(QST) if b <= t < b + QLEN), None)
+    ingate = GATE and GT0 <= t < QST[-1]
+    lt = t - QST[qi] if qi is not None else 0
     pulse = math.exp(-((lt - CD0) % 1.0) * 6) if qi is not None and CD0 <= lt < CD1 else 0
-    background(cr, t, QS[qi]["color"] if qi is not None else None, pulse)
+    background(cr, t, QS[qi]["color"] if qi is not None else YEL if ingate else None, pulse)
     cr.save(); cr.translate(495 - W / 2 * .80, 94); cr.scale(.80, .80)   # safe frame: clear of the app's buttons and caption
     if t < HOOK: hook(cr, t)
     if qi is not None: question(cr, lt, qi)
-    else: cta(cr, t - HOOK - QLEN * len(QS))
+    elif ingate: gate(cr, t - GT0)
+    else: cta(cr, t - QEND)
     cr.restore()
     fl = prog(t, DUR - .25, DUR)
     if fl > 0: cr.set_source_rgba(*BG1, fl); cr.paint()
@@ -284,7 +302,7 @@ def sfx():
             subprocess.run(["curl", "-fsSL", "--retry", "3", "-o", dst,
                             "https://raw.githubusercontent.com/eanietey/shorts-videos/main/engine/" + name], check=True)
     import son_music
-    son_music.mix(DUR, "sfx3.wav", reveals=[HOOK + qi * QLEN + CD1 for qi in range(len(QS))])
+    son_music.mix(DUR, "sfx3.wav", reveals=[b + CD1 for b in QST])
 
 def run(out, stills=None):
     surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); cr = cairo.Context(surf)
@@ -300,6 +318,6 @@ def run(out, stills=None):
 
 if __name__ == "__main__":
     if sys.argv[1] == "stills":
-        run(None, [0.0, 4.5, 8.6, 14.5, 18.6, 31.0, 34.2])
+        run(None, [0.0, 4.5, 8.6, 14.5, 18.6, 21.4, 22.4, 34.0, 37.2])
     else:
         sfx(); sys.exit(run(os.environ.get("QUIZ_OUT", "tmp_quiz3.mp4")))

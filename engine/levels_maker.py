@@ -17,8 +17,9 @@ QS = json.load(open(os.environ.get("LEVELS_JSON", "levels.json")))
 assert len(QS) == 6
 INTRO, QLEN, LAST, END = 2.6, 9.0, 11.0, 5.0
 CD0, CD1, CD1L = 1.7, 6.7, 8.7          # 5 s timer, 7 s on level 6
-STARTS = [INTRO + i * QLEN for i in range(6)]
-DUR = INTRO + 5 * QLEN + LAST + END
+GATE = 3.0                              # "follow before the last level" screen
+STARTS = [INTRO + i * QLEN + (GATE if i == 5 else 0) for i in range(6)]
+DUR = STARTS[5] + LAST + END
 N = int(DUR * FPS)
 
 def clamp(x, a=0, b=1): return max(a, min(b, x))
@@ -201,7 +202,7 @@ def question(cr, t, qi):
             text(cr, ln, W / 2 + ax, by + 150 + li * 58, 42, WHT, font="Inter", weight=BOLD, alpha=a2)
         if not last:
             a3 = eo(prog(t, c1 + 1.0, c1 + 1.3)) * (1 - prog(t, ql - .5, ql - .3))
-            text(cr, f"STILL ALIVE? → LEVEL {qi + 2}", W / 2 + ax, by + 240, 54, LVCOL[qi + 1], alpha=a3)
+            text(cr, f"STILL ALIVE? → LEVEL {qi + 2}" if qi < 4 else "ONE LEVEL LEFT", W / 2 + ax, by + 240, 54, LVCOL[qi + 1], alpha=a3)
     # shake-up flashes at the start of level 4 and level 5
     if qi in (3, 4) and t < 1.3:
         f = eo(prog(t, 0, .15)) * (1 - prog(t, 1.0, 1.3))
@@ -210,6 +211,28 @@ def question(cr, t, qi):
         sc = back(prog(t, 0, .3)) if t < .3 else 1 + .02 * math.sin(t * 20)
         text(cr, big, W / 2, 860, 190, c, alpha=f, scale=sc)
         text(cr, small, W / 2, 1020, 70, WHT, alpha=f)
+
+def gate(cr, t):
+    """Right before Level 6: follow first. A 3-2-1 countdown, then the level comes by itself."""
+    a = eo(prog(t, 0, .22)); out = eo(prog(t, GATE - .25, GATE)); ax = (1 - a) * W - out * W
+    text(cr, "STILL ALIVE?", W / 2 + ax, 330, 84, (.8, .85, .95))
+    text(cr, "LAST LEVEL", W / 2 + ax, 520, 190, WHT, scale=max(.01, back(prog(t, .1, .45)) if t < .45 else 1))
+    text(cr, "FOLLOW BEFORE IT STARTS", W / 2 + ax, 700, 96, YEL, scale=max(.01, back(prog(t, .3, .65)) if t < .65 else 1))
+    b = eo(prog(t, .5, .75))
+    if b > 0:
+        done = t > 1.75; tap = prog(t, 1.55, 1.7) - prog(t, 1.7, 1.9)
+        sc = b * (1 + .04 * math.sin(t * 9)) * (1 - .08 * tap); cx, cy, bw, bh = W / 2 + ax, 930, 680, 170
+        cr.save(); cr.translate(cx, cy); cr.scale(sc, sc)
+        cr.set_source_rgba(*((.18, .9, .42) if done else (1, .17, .33)), 1); rrect(cr, -bw / 2, -bh / 2, bw, bh, bh / 2); cr.fill()
+        text(cr, "FOLLOWING" if done else "+ FOLLOW", 0, 4, 96, DARK if done else WHT, shadow=False); cr.restore()
+        if 1.55 < t < 2.2:
+            rp = prog(t, 1.65, 2.2)
+            cr.new_path(); cr.set_line_width(8); cr.set_source_rgba(1, 1, 1, .8 * (1 - rp)); cr.arc(cx + 170, cy + 24, 30 + 100 * rp, 0, 2 * math.pi); cr.stroke()
+    cx, cy, rr = W / 2 + ax, 1260, 120; fr = clamp(1 - t / GATE)
+    cr.new_path(); cr.set_line_width(24); cr.set_source_rgba(1, 1, 1, .15); cr.arc(cx, cy, rr, 0, 2 * math.pi); cr.stroke()
+    cr.new_path(); cr.set_source_rgba(*YEL, 1); cr.arc(cx, cy, rr, -math.pi / 2, -math.pi / 2 + 2 * math.pi * fr); cr.stroke()
+    text(cr, str(max(1, math.ceil(GATE - t))), cx, cy + 4, 140, YEL, scale=1 + .35 * math.exp(-(t % 1.0) * 9))
+    text(cr, "NEW LEVELS EVERY DAY", W / 2 + ax, 1470, 48, WHT, font="Inter", weight=BOLD, alpha=b)
 
 def ending(cr, t):
     a = eo(prog(t, 0, .3)); s1 = back(prog(t, 0, .35)) if t < .35 else 1
@@ -248,8 +271,11 @@ def frame(cr, t):
         ex = prog(t, INTRO - .25, INTRO)
         if ex > 0: cr.set_source_rgba(1, 1, 1, .8 * (1 - abs(ex * 2 - 1))); cr.paint()  # white flash cut
         return
+    if STARTS[5] - GATE <= t < STARTS[5]:
+        background(cr, t, YEL); _safe(cr); gate(cr, t - STARTS[5] + GATE); cr.restore()
+        return
     if t < STARTS[5] + LAST:
-        qi = min(5, int((t - INTRO) // QLEN)); lt = t - STARTS[qi]
+        qi = 5 if t >= STARTS[5] else int((t - INTRO) // QLEN); lt = t - STARTS[qi]
         c1 = CD1L if qi == 5 else CD1
         pulse = math.exp(-((lt - CD0) % 1.0) * 6) if CD0 <= lt < c1 else 0
         danger = 1 if qi >= 4 else 0
