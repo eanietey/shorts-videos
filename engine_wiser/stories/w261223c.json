@@ -1,0 +1,17 @@
+{"title":"The Best Revenge Is Not Becoming Them","music":"em","scenes":[
+{"type":"cast","lines":[
+ {"t":"You're starting to sound like them.","cap":[["You’re starting","to sound like *them.*"]],"pause":0.45},
+ {"t":"The one person, you swore you'd never be.","cap":[["The one person","you swore","you’d *never* be."]],"pause":0.8}]},
+{"type":"phone","p":{"time":"00:12","msgs":[["l","You’re too sensitive."],["r","You’re just cruel."]]},"lines":[
+ {"t":"It's midnight.","cap":[["It’s *midnight.*"]],"pause":0.4},
+ {"t":"You're writing the reply, that will make it even.","cap":[["You’re writing the reply"],["that will make it *even.*"]],"pause":0.9}]},
+{"type":"columns","lines":[
+ {"t":"A Roman emperor could have answered with an army. In his private notes, he wrote this.","cap":[["A Roman *emperor*","could have answered"],["with an *army.*"],["In his private notes,","he wrote *this.*"]],"pause":0.8}]},
+{"type":"quote","p":{"name":"Marcus Aurelius","size":54,"track":9},"source":"Meditations 6.6, translated by George Long","lines":[
+ {"t":"The best way of avenging thyself, is not to become like the wrong doer.","cap":[["“The best way of","*avenging* thyself"],["is not to *become*","like the wrong doer.”"]],"pause":1.1}]},
+{"type":"sea","lines":[
+ {"t":"It doesn't say they were right. It doesn't say, let them back in.","cap":[["It doesn’t say","they were *right.*"],["It doesn’t say","let them back *in.*"]],"pause":0.9}]},
+{"type":"cast","p":{"calm":0},"lines":[
+ {"t":"Only this. Don't let them make another one, out of you.","cap":[["Only *this.*"],["Don’t let them","make *another* one","out of you."]],"pause":1.2}]},
+{"type":"final","p":{"invite":"Follow, if you never sent that message.","obj":"candle"},"lines":[
+ {"t":"They chose the wound. You still choose, who walks away from it.","cap":[["They chose","the wound.","You still choose *who*","walks away from it."]],"pause":0.7}]}]}

@@ -1,0 +1,20 @@
+def cast(c,u,t,p,at):   # a quiet person by a candle; their shadow on the wall swells into somebody else's talking face. p: calm=line (the face shrinks back into the person's own shadow)
+    c.set_source_rgb(.030,.026,.034);c.paint();b=1085;fl=1+.035*math.sin(t*8.3)+.02*math.sin(t*13.1)
+    k=1-ss(at(p['calm'])-.1,at(p['calm'])+2.0,u) if 'calm' in p else ss(.1,1.3,u)
+    glow(c,600,600,1050,AM,.85*fl);glow(c,600,640,600,(1,.80,.50),.55*fl)
+    floor(c,b,.7);pool(c,250,b+40,520,.5*fl)
+    c.save();c.rectangle(0,0,W,b);c.clip()
+    own=1-ss(.12,.62,k)
+    if own>0: c.push_group();person(c,480+60*k,b+18,500+260*k,1,0,0);c.pop_group_to_source();c.paint_with_alpha(.88*own)
+    a=ss(.18,.75,k)
+    if a>0:
+        o=(.5+.5*math.sin(t*7.3)*math.sin(t*3.1+1))*(1 if 'calm' not in p else k)   # the mouth moves
+        q=list(P);q[18]=(q[18][0]-.11*o,q[18][1]+.01*o)
+        for i,d in((17,-.01),(19,.05),(20,.055),(21,.06),(22,.06),(23,.06),(24,.055),(25,.04)): q[i]=(q[i][0]-(.02*o if i>18 else 0),q[i][1]+d*o)
+        s=430+270*k;x=740;y=b-1.24*s;c.push_group();c.new_path()
+        for i,(m,n) in enumerate(cat(q)): (c.move_to if i==0 else c.line_to)(x-m*s,y+n*s)
+        c.curve_to(x-.14*s,y+1.72*s,x-.52*s,y+1.72*s,x-.66*s,y+2.3*s);c.line_to(x+.95*s,y+2.3*s);c.curve_to(x+.86*s,y+1.66*s,x+.34*s,y+1.78*s,x+.26*s,y+1.5*s);c.close_path();c.set_source_rgb(.014,.016,.024);c.fill()
+        c.pop_group_to_source();c.paint_with_alpha(.90*a)
+    c.restore()
+    person(c,270,b+40,400,1,0,-.9);candle(c,112,b+56,120,50,t)
+SC['cast']=cast
