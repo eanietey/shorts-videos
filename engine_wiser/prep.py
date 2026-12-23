@@ -10,7 +10,7 @@ def mk(src,w,fam,it=False):
         if n.nameID==6: n.string=fam.replace(' ','')
     f['OS/2'].usWeightClass=400; f['OS/2'].fsSelection=(1 if it else 64); f['head'].macStyle=2 if it else 0
     os.makedirs('/root/.fonts',exist_ok=True); f.save('/root/.fonts/'+fam.replace(' ','')+('I' if it else '')+'.ttf')
-g=sorted(glob.glob('f/*')); print(g)
+g=sorted(glob.glob('f/*')); 
 mk([x for x in g if 'EBGaramond' in x][0],600,'Wise Serif')
 mk([x for x in g if 'Italic' in x][0],600,'Wise Ital',False)
-mk([x for x in g if 'CormorantGaramond%' in x or 'CormorantGaramond-VF' in x][0],700,'Wise Cor')
+mk([x for x in g if 'CormorantGaramond-VF' in x][0],700,'Wise Cor')

@@ -1,0 +1,149 @@
+{
+ "title": "You Miss Who You Were",
+ "music": "cm",
+ "scenes": [
+  {
+   "type": "chairs",
+   "p": {
+    "leave": 0
+   },
+   "lines": [
+    {
+     "t": "Sometimes, you don't miss the person.",
+     "cap": [
+      [
+       "Sometimes, you don’t",
+       "miss the *person.*"
+      ]
+     ],
+     "pause": 0.75
+    }
+   ]
+  },
+  {
+   "type": "mirror",
+   "lines": [
+    {
+     "t": "You miss who you were, around them.",
+     "cap": [
+      [
+       "You miss who *you*",
+       "were around them."
+      ]
+     ],
+     "pause": 0.95
+    }
+   ]
+  },
+  {
+   "type": "building",
+   "p": {
+    "n": 3
+   },
+   "lines": [
+    {
+     "t": "The one who sang in the kitchen.",
+     "cap": [
+      [
+       "The one who *sang*",
+       "in the kitchen."
+      ]
+     ],
+     "pause": 0.45
+    },
+    {
+     "t": "The one who picked up the phone, already laughing.",
+     "cap": [
+      [
+       "The one who",
+       "picked up the phone"
+      ],
+      [
+       "already *laughing.*"
+      ]
+     ],
+     "pause": 0.45
+    },
+    {
+     "t": "The one who wasn't tired yet.",
+     "cap": [
+      [
+       "The one who",
+       "wasn’t *tired* yet."
+      ]
+     ],
+     "pause": 0.9
+    }
+   ]
+  },
+  {
+   "type": "window",
+   "lines": [
+    {
+     "t": "So you keep looking back at them, hoping to find yourself.",
+     "cap": [
+      [
+       "So you keep",
+       "looking back at *them,*"
+      ],
+      [
+       "hoping to find",
+       "*yourself.*"
+      ]
+     ],
+     "pause": 0.85
+    }
+   ]
+  },
+  {
+   "type": "mirror",
+   "p": {
+    "merge": 1
+   },
+   "lines": [
+    {
+     "t": "But they never took that person with them.",
+     "cap": [
+      [
+       "But they never took",
+       "that person",
+       "with *them.*"
+      ]
+     ],
+     "pause": 0.6
+    },
+    {
+     "t": "That person was you.",
+     "cap": [
+      [
+       "That person",
+       "was *you.*"
+      ]
+     ],
+     "pause": 1.3
+    }
+   ]
+  },
+  {
+   "type": "final",
+   "p": {
+    "obj": "chairs"
+   },
+   "lines": [
+    {
+     "t": "You are not waiting for someone to come back. You are waiting for you.",
+     "cap": [
+      [
+       "You are not waiting",
+       "for someone",
+       "to come back.",
+       "You are waiting",
+       "for *you.*"
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  }
+ ]
+}
