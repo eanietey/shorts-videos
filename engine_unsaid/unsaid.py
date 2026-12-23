@@ -56,31 +56,50 @@ def bpts(p,q,l,bend,f=.42):   # a real elbow or knee: two straight bones with a 
     for i in range(25):
         u=i/24;o.append(tuple((1-u)**2*a[k]+2*u*(1-u)*m[k]+u*u*b[k] for k in(0,1)))
     return o+[mix(b,e,i/12) for i in range(1,13)]
-def taper(c,o,w0,w1,col,u0=0,u1=1,wm=None):   # a limb that narrows from w0 to w1, drawn between u0 and u1 of its length
+def taper(c,o,w0,w1,col,u0=0,u1=1,wm=None,vol=1,side=1):   # a limb that narrows from w0 to w1, drawn between u0 and u1 of its length
     n=len(o)-1;L=[];R=[]
     for i in range(int(u0*n),max(int(u0*n)+1,round(u1*n))+1):
         a,b=o[max(0,i-1)],o[min(n,i+1)];d=math.hypot(b[0]-a[0],b[1]-a[1]) or 1;u=i/n;w=(w0+(w1-w0)*u if wm is None else (mix(w0,wm,u/.5) if u<.5 else mix(wm,w1,(u-.5)/.5)))/2;nx,ny=-(b[1]-a[1])/d*w,(b[0]-a[0])/d*w
         L.append((o[i][0]+nx,o[i][1]+ny,w));R.append((o[i][0]-nx,o[i][1]-ny))
+    i0=int(u0*n);m=max(w0,w1,wm or 0)
+    if vol:
+        xs=[z[0] for z in L]+[z[0] for z in R];ys=[z[1] for z in L]+[z[1] for z in R];c.save();c.rectangle(min(xs)-m,min(ys)-m,max(xs)-min(xs)+2*m,max(ys)-min(ys)+2*m);c.clip();c.push_group()
     c.new_path();[c.line_to(z[0],z[1]) for z in L];[c.line_to(*z) for z in R[::-1]];c.close_path();c.set_source_rgb(*col);c.fill()
-    for i,z in((int(u0*n),L[0]),(min(n,int(u0*n)+len(L)-1),L[-1])): c.new_path();c.arc(o[i][0],o[i][1],z[2],0,7);c.fill()
+    for i,z in((i0,L[0]),(min(n,i0+len(L)-1),L[-1])): c.new_path();c.arc(o[i][0],o[i][1],z[2],0,7);c.fill()
+    if vol:   # smooth light and shade so limbs look round
+        c.set_operator(C.OPERATOR_ATOP);M=[o[i0+i] for i in range(len(L))]
+        def ext(k):
+            P=[(a[0]+(z[0]-a[0])*k*side,a[1]+(z[1]-a[1])*k*side) for a,z in zip(M,L)]
+            d0=math.hypot(M[1][0]-M[0][0],M[1][1]-M[0][1]) or 1;d1=math.hypot(M[-1][0]-M[-2][0],M[-1][1]-M[-2][1]) or 1
+            return [(P[0][0]-(M[1][0]-M[0][0])/d0*m,P[0][1]-(M[1][1]-M[0][1])/d0*m)]+P+[(P[-1][0]+(M[-1][0]-M[-2][0])/d1*m,P[-1][1]+(M[-1][1]-M[-2][1])/d1*m)]
+        dk_=mix(col,(.14,.04,.18),.8)
+        for k0,k1,cc,al in [(-.10+q*.11,1.3,dk_,.050) for q in range(9)]+[(-.44-q*.055,-.44+q*.055,(1,.93,.84),.026) for q in range(1,8)]:
+            c.new_path();[c.line_to(*z) for z in ext(k0)];[c.line_to(*z) for z in ext(k1)[::-1]];c.close_path();c.set_source_rgba(*cc,al);c.fill()
+        c.pop_group_to_source();c.paint();c.restore()
 def person(c,x,gy,h,P,t,lean=0,tilt=0,look=0,lookv=0,smile=.3,brow=0,blush=0,hl=None,hr=None,fl=-.05,fr=.05,drop=0,glowh=0,sit=0,shade=0,lids=0,shadow=1,mouth_o=0,face=1,bl=1,br=-1):
     """hl/hr: hands from the shoulder, in heights (+x right, +y down). glowh: light of the heart. look -1..1. sit 0..1"""
     F=P['h']=='bob';S=lambda q,k=1:mix(q,(.08,.08,.16),shade*k)
-    r=.096*h;w=.050*h;bre=math.sin(t*1.9+x*.01)*.0035*h;col=S(P['col']);dk=S(P['dk']);sk=S(P['skin'],.85);skd=mix(sk,(.45,.16,.16),.26);hrc=S(P['hair'],.5);hhi=mix(hrc,P.get('sheen',(.6,.6,.7)),.42);pants=S(P.get('pants',P['dk']));shoe=S(P.get('shoe',(.14,.12,.2)));tee=S(P.get('tee',(.75,.75,.8)))
+    r=.099*h;w=.050*h;bre=math.sin(t*1.9+x*.01)*.0035*h;col=S(P['col']);dk=S(P['dk']);sk=S(P['skin'],.85);skd=mix(sk,(.45,.16,.16),.26);hrc=S(P['hair'],.5);hhi=mix(hrc,P.get('sheen',(.6,.6,.7)),.42);pants=S(P.get('pants',P['dk']));shoe=S(P.get('shoe',(.14,.12,.2)));tee=S(P.get('tee',(.75,.75,.8)))
     if shadow: glow(c,x+(.10*h if sit else 0),gy+4,.24*h*(1+.3*sit),(0,0,.04),.62*shadow,.14)
     hip=(x,gy-(.405-.165*sit)*h+drop*h);nk=(hip[0]+math.sin(lean)*.335*h,hip[1]-math.cos(lean)*.335*h+bre);sh=(nk[0]-math.sin(lean)*.030*h,nk[1]+.040*h);ha=lean+tilt;hd=(nk[0]+math.sin(ha)*r*1.25,nk[1]-math.cos(ha)*r*1.25)
-    hl=hl or (-.075+.01*math.sin(t*1.3),.334);hr=hr or (.075+.01*math.sin(t*1.3+1),.334);sw=.040 if F else .055;dirx=1 if look>=0 else -1
+    hl=hl or (-.075+.01*math.sin(t*1.3),.334);hr=hr or (.075+.01*math.sin(t*1.3+1),.334);sw=.052 if F else .076;dirx=1 if look>=0 else -1
     if sit: fl,fr=(.20,.25) if sit>0 else (fl,fr)
     def arm(s,H,b,cl,sd):
         p=(sh[0]+s*sw*h,sh[1]);q=(sh[0]+H[0]*h,sh[1]+H[1]*h);o=bpts(p,q,.170*h,b);a,e=o[-3],o[-1];an=math.atan2(e[1]-a[1],e[0]-a[0]);ks=mix(sk,skd,.55) if sd else sk
-        if F: taper(c,o,w*.62,w*.40,ks);taper(c,o,w*.80,w*.70,cl,0,.30)
-        else: taper(c,o,w*.98,w*.66,cl,0,.93)
-        c.save();c.translate(*e);c.rotate(an);k=w*(.30 if F else .37);c.new_path();c.save();c.scale(1.45,1);c.arc(.25*k,0,k,0,7);c.restore();c.set_source_rgb(*ks);c.fill();c.set_line_width(k*.62);c.set_line_cap(1);c.move_to(k*.1,-k*.45*b);c.line_to(k*.95,-k*.98*b);c.stroke();c.restore();return e
+        if F: taper(c,o,w*.92,w*.50,ks,wm=w*.74);taper(c,o,w*1.12,w*1.02,cl,0,.32)
+        else: taper(c,o,w*1.38,w*.88,cl,0,.94,wm=w*1.16);taper(c,o,w*.94,w*.92,mix(cl,INK,.22),.88,.95,vol=0)
+        c.save();c.translate(*e);c.rotate(an);k=w*(.36 if F else .47)
+        c.set_source_rgb(*ks);c.new_path();c.move_to(-k*.5,-k*.62);c.curve_to(k*.3,-k*1.0,k*1.0,-k*.95,k*1.25,-k*.72);c.line_to(k*1.25,k*.72);c.curve_to(k*.9,k*.95,k*.2,k*.9,-k*.5,k*.62);c.close_path();c.fill()
+        c.set_line_width(k*.46);c.set_line_cap(1)
+        for f_,(yy,ln) in enumerate(((-.55,2.05),(-.18,2.30),(.20,2.20),(.55,1.85))): c.new_path();c.move_to(k*.9,yy*k);c.curve_to(k*1.5,yy*k*1.02,k*1.8,yy*k-.10*k*b,k*ln,yy*k*.80-.30*k*b*-1);c.stroke()
+        c.set_line_width(k*.07);c.set_source_rgba(*mix(ks,(.35,.10,.12),.6),.55)
+        for yy in(-.37,.01,.38): c.new_path();c.move_to(k*1.15,yy*k);c.line_to(k*1.85,yy*k*.9+.12*k*b);c.stroke()
+        c.set_line_width(k*.50);c.set_source_rgb(*ks);c.new_path();c.move_to(k*.15,-k*.55*b);c.curve_to(k*.6,-k*1.10*b,k*1.0,-k*1.15*b,k*1.35,-k*1.05*b);c.stroke();c.restore();return e
     def leg(s,f,cl,sd):
-        q=(x+f*h,gy-.030*h);o=bpts((hip[0]+s*(.020 if F else .024)*h,hip[1]),q,.2055*h,-1 if sit else (.6 if f<0 else -.6)*.35,.40);e=o[-1];d=dirx if not sit else 1
-        if F: taper(c,o,w*.98,w*.40,mix(sk,skd,.6) if sd else sk,wm=w*.66)
-        else: taper(c,o,w*1.16,w*.74,cl,wm=w*.96)
-        sc=mix(shoe,INK,.25) if sd else shoe;c.save();c.translate(e[0],gy);c.scale(d*h,h);c.new_path()
+        q=(x+f*h,gy-.030*h);o=bpts((hip[0]+s*(.031 if F else .034)*h,hip[1]),q,.2055*h,-1 if sit else (.6 if f<0 else -.6)*.22,.40);e=o[-1];d=dirx if not sit else 1
+        if F: taper(c,o,w*1.45,w*.50,mix(sk,skd,.6) if sd else sk,wm=w*1.08)
+        else: taper(c,o,w*1.62,w*1.02,cl,wm=w*1.30)
+        sc=mix(shoe,INK,.25) if sd else shoe;c.save();c.translate(e[0],gy);c.scale(d*h*(1.12 if F else 1.32),h*(1.05 if F else 1.18));c.new_path()
         if F: c.move_to(-.022,-.040);c.curve_to(-.026,-.02,-.024,-.006,-.022,0);c.line_to(-.014,0);c.line_to(-.010,-.014);c.curve_to(.010,-.004,.020,0,.052,0);c.curve_to(.056,-.012,.030,-.018,.014,-.034);c.curve_to(.002,-.024,-.012,-.026,-.022,-.040)
         else: c.move_to(-.022,-.036);c.line_to(-.024,0);c.line_to(.058,0);c.curve_to(.062,-.020,.034,-.022,.018,-.036)
         c.close_path();c.set_source_rgb(*sc);c.fill()
@@ -92,28 +111,36 @@ def person(c,x,gy,h,P,t,lean=0,tilt=0,look=0,lookv=0,smile=.3,brow=0,blush=0,hl=
         c.save();c.translate(*hd);c.rotate(ha*.6);c.scale(r,r);c.new_path();c.move_to(0,-1.24);c.curve_to(1.05,-1.26,1.36,-.45,1.24,.35);c.curve_to(1.16,.95,1.50,1.45,1.28+sway,2.10);c.curve_to(1.20+sway,2.55,.75+sway,2.72,.45+sway,2.50);c.curve_to(.2,2.3,-.2,2.3,-.45+sway,2.55);c.curve_to(-.85+sway,2.78,-1.32+sway,2.50,-1.32+sway,2.02);c.curve_to(-1.46,1.45,-1.12,.95,-1.24,.35);c.curve_to(-1.36,-.45,-1.05,-1.26,0,-1.24);c.close_path();g=C.LinearGradient(0,-1,0,2.6);g.add_color_stop_rgb(0,*hrc);g.add_color_stop_rgb(.55,*mix(hrc,hhi,.35));g.add_color_stop_rgb(1,*mix(hrc,hhi,.75));c.set_source(g);c.fill();c.restore()
     leg(-1,fl,mix(pants,INK,.28),1);arm(-1,hl,bl,dk,1);o=leg(1,fr,pants,0)
     # neck, then clothes
-    c.new_path();c.move_to(nk[0]+.0*h,nk[1]+.035*h);c.line_to(*hd);c.set_line_width(w*(.62 if F else .86));c.set_line_cap(1);c.set_source_rgb(*skd);c.stroke()
+    c.new_path();c.move_to(nk[0]+.0*h,nk[1]+.035*h);c.line_to(*hd);c.set_line_width(w*(.84 if F else 1.22));c.set_line_cap(1);c.set_source_rgb(*skd);c.stroke()
     c.save();c.translate(*hip);c.rotate(lean);c.scale(h,h);T=-.335-bre/h*-1
     if F:
-        c.new_path();c.move_to(-.020,T+.022);c.curve_to(-.046,T+.024,-.052,T+.050,-.047,T+.085);c.curve_to(-.050,T+.12,-.034,-.165,-.029,-.140);c.curve_to(-.030,-.09,-.050,-.05,-.052,0)
-        if sit<=.5: c.restore();c.save();fw=math.sin(t*1.6+x*.01)*.004;yb=(gy-hip[1])/h-.185;c.translate(*hip);c.scale(h,h);c.curve_to(-.062,.06,-.076,yb*.7,-.086+fw+min(0,fl+.05)*.4,yb);c.curve_to(-.04,yb+.014,.04,yb+.014,.086+fw+max(0,fr-.05)*.4,yb);c.curve_to(.076,yb*.7,.062,.06,.052,0)
-        else: c.curve_to(-.04,.035,.04,.035,.052,0)
+        c.new_path();c.move_to(-.027,T+.016);c.curve_to(-.050,T+.022,-.068,T+.034,-.062,T+.085);c.curve_to(-.068,T+.135,-.046,-.165,-.040,-.140);c.curve_to(-.042,-.095,-.068,-.055,-.071,0)
+        if sit<=.5: c.restore();c.save();fw=math.sin(t*1.6+x*.01)*.004;yb=(gy-hip[1])/h-.185;c.translate(*hip);c.scale(h,h);c.curve_to(-.078,.06,-.082,yb*.7,-.094+fw+min(0,fl+.05)*.4,yb);c.curve_to(-.05,yb+.016,.05,yb+.016,.094+fw+max(0,fr-.05)*.4,yb);c.curve_to(.082,yb*.7,.078,.06,.071,0)
+        else: c.curve_to(-.06,.050,.06,.050,.071,0)
         c.restore();c.save();c.translate(*hip);c.rotate(lean);c.scale(h,h)
-        c.curve_to(.050,-.05,.030,-.09,.029,-.140);c.curve_to(.034,-.165,.050,T+.12,.047,T+.085);c.curve_to(.052,T+.050,.046,T+.024,.020,T+.022);c.curve_to(.012,T+.062,-.012,T+.062,-.020,T+.022);c.close_path()
+        c.curve_to(.068,-.055,.042,-.095,.040,-.140);c.curve_to(.046,-.165,.068,T+.135,.062,T+.085);c.curve_to(.068,T+.034,.050,T+.022,.027,T+.016);c.curve_to(.016,T+.068,-.016,T+.068,-.027,T+.016);c.close_path()
         g=C.LinearGradient(-.07,0,.08,0);g.add_color_stop_rgb(0,*mix(col,dk,.75));g.add_color_stop_rgb(.55,*col);g.add_color_stop_rgb(1,*mix(col,(1,.86,.76),.22*(1-shade)));c.set_source(g);c.fill()
-        c.new_path();c.move_to(-.030,-.138);c.curve_to(-.01,-.130,.01,-.130,.030,-.138);c.set_line_width(.009);c.set_source_rgb(*mix(col,dk,.8));c.stroke()
-        c.new_path();c.move_to(-.0205,T+.018);c.curve_to(-.012,T+.063,.012,T+.063,.0205,T+.018);c.close_path();c.set_source_rgb(*mix(sk,skd,.35));c.fill()
-        if P['key']=='a': c.new_path();c.move_to(-.020,T+.020);c.curve_to(-.012,T+.050,.012,T+.050,.020,T+.020);c.set_line_width(.003);c.set_source_rgba(*S(GOLD),.95);c.stroke()
+        c.new_path();c.move_to(-.040,-.139);c.curve_to(-.012,-.130,.012,-.130,.040,-.139);c.set_line_width(.011);c.set_source_rgb(*mix(col,dk,.85));c.stroke()
+        c.set_line_width(.0035);c.set_source_rgba(*dk,.55)
+        for z in((-.030,-.120,-.040,-.07,-.034,-.02),(.018,-.120,.030,-.07,.026,-.01)): c.new_path();c.move_to(z[0],z[1]);c.curve_to(z[2],z[3],z[2],z[3],z[4],z[5]);c.stroke()
+        if sit<=.5:
+            for a_,b_ in((-.036,-.050),(.010,.016),(.044,.062)): c.new_path();c.move_to(a_,.05);c.curve_to(a_,.10,b_,.13,b_,(gy-hip[1])/h-.195);c.stroke()
+        c.new_path();c.move_to(-.0275,T+.013);c.curve_to(-.016,T+.069,.016,T+.069,.0275,T+.013);c.close_path();c.set_source_rgb(*mix(sk,skd,.35));c.fill()
+        if P['key']=='a': c.new_path();c.move_to(-.022,T+.016);c.curve_to(-.013,T+.050,.013,T+.050,.022,T+.016);c.set_line_width(.003);c.set_source_rgba(*S(GOLD),.95);c.stroke()
     else:
         def body(a=1):
-            c.new_path();c.move_to(-.022,T+.014);c.curve_to(-.050,T+.020,-.076,T+.026,-.074,T+.070);c.curve_to(-.070,T+.14,-.056,-.12,-.052,.012);c.line_to(.052,.012);c.curve_to(.056,-.12,.070,T+.14,.074,T+.070);c.curve_to(.076,T+.026,.050,T+.020,.022,T+.014);c.close_path()
+            c.new_path();c.move_to(-.030,T+.004);c.curve_to(-.060,T+.014,-.104,T+.018,-.102,T+.075);c.curve_to(-.098,T+.15,-.078,-.13,-.074,.018);c.curve_to(-.03,.026,.03,.026,.074,.018);c.curve_to(.078,-.13,.098,T+.15,.102,T+.075);c.curve_to(.104,T+.018,.060,T+.014,.030,T+.004);c.close_path()
         body();g=C.LinearGradient(-.07,0,.08,0);g.add_color_stop_rgb(0,*mix(col,dk,.75));g.add_color_stop_rgb(.6,*col);g.add_color_stop_rgb(1,*mix(col,(1,1,1),.14*(1-shade)));c.set_source(g);c.fill()
-        c.save();body();c.clip();k=look*.010;c.new_path();c.move_to(-.022+k,T+.010);c.curve_to(-.020+k,T+.1,-.030+k,-.1,-.026+k,.004);c.line_to(.026+k,.004);c.curve_to(.030+k,-.1,.020+k,T+.1,.022+k,T+.010);c.close_path();c.set_source_rgb(*tee);c.fill()
-        c.new_path();c.arc(k*.6,T+.012,.021,0,3.1416);c.close_path();c.set_source_rgb(*skd);c.fill()
-        for q in(-1,1): c.new_path();c.move_to(q*.021+k,T+.008);c.line_to(q*.047+k,T+.055);c.line_to(q*.034+k,T+.066);c.line_to(q*.040+k,T+.078);c.line_to(q*.022+k,T+.150);c.close_path();c.set_source_rgb(*mix(col,dk,.55 if q>0 else .95));c.fill()
+        c.save();body();c.clip();k=look*.010;c.new_path();c.move_to(-.030+k,T);c.curve_to(-.030+k,T+.1,-.042+k,-.1,-.036+k,.03);c.line_to(.036+k,.03);c.curve_to(.042+k,-.1,.030+k,T+.1,.030+k,T);c.close_path();c.set_source_rgb(*tee);c.fill()
+        c.set_line_width(.0035);c.set_source_rgba(*mix(tee,(.45,.35,.45),.6),.5)
+        for z in((-.026,-.115,-.012,-.090,-.020,-.040),(.028,-.095,.010,-.070,.020,-.020)): c.new_path();c.move_to(z[0]+k,z[1]);c.curve_to(z[2]+k,z[3],z[2]+k,z[3],z[4]+k,z[5]);c.stroke()
+        c.new_path();c.arc(k*.6,T+.002,.030,0,3.1416);c.close_path();c.set_source_rgb(*mix(sk,skd,.75));c.fill()
+        for q in(-1,1): c.new_path();c.move_to(q*.030+k,T-.004);c.line_to(q*.066+k,T+.060);c.line_to(q*.050+k,T+.074);c.line_to(q*.058+k,T+.088);c.line_to(q*.033+k,T+.175);c.close_path();c.set_source_rgb(*mix(col,dk,.50 if q>0 else .95));c.fill()
+        c.set_source_rgba(*mix(dk,INK,.2),.55);c.set_line_width(.0035)
+        for q in(-1,1): c.new_path();c.move_to(q*.058+k,-.055);c.line_to(q*.076,-.060);c.stroke()
         c.restore()
     c.restore()
-    if F and sit>.5: n=len(o);taper(c,[(z[0],z[1]-.004*h) for z in o[:int(n*.62)]],w*1.95,w*1.55,col)
+    if F and sit>.5: n=len(o);taper(c,[(z[0],z[1]-.004*h) for z in o[:int(n*.62)]],w*2.75,w*2.05,col)
     hp=(nk[0]-math.sin(lean)*.10*h+.004*h,nk[1]+.10*h)
     if glowh>0:
         b=1+.09*max(0,math.sin(t*5.2))**6;glow(c,*hp,.20*h*b,GOLD,.55*glowh);heart(c,hp[0],hp[1],.036*h*b,CREAM if F else (1,.80,.42),min(1,glowh))
