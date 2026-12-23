@@ -84,18 +84,20 @@ def background(cr, t, tint=None, pulse=0, danger=0):
 def teaser(cr, t, a=1):
     """Level 6 flash: used as the opening AND as the last frames, so the video loops."""
     q = QS[5]
-    s = back(prog(t, 0, .35)) if t < .35 else 1 + .02 * math.sin(t * 8)
+    cr.save(); cr.translate(0, 190)      # centred, so the cover survives TikTok's grid crop
+    s = 1.06 - .06 * eo(prog(t, 0, .35)) if t < .35 else 1 + .02 * math.sin(t * 8)
     cr.set_source_rgba(*RED, .95 * a); rrect(cr, W / 2 - 330, 250, 660, 110, 55); cr.fill()
     text(cr, "LEVEL 6 · GENIUS", W / 2, 305, 64, WHT, alpha=a, shadow=False)
     size = min(fit(cr, ln, "Anton", cairo.FONT_WEIGHT_NORMAL, 120, 940) for ln in q["lines"])
     for li, ln in enumerate(q["lines"]):
         text(cr, ln, W / 2, 560 + li * size * 1.2, size, WHT, alpha=a, scale=s)
-    a2 = eo(prog(t, .5, .85)) * a
-    text(cr, "ONLY 1% GET HERE", W / 2, 1000, 130, YEL, alpha=a2, scale=back(prog(t, .5, .9)) if t < .9 else 1)
-    a3 = eo(prog(t, 1.1, 1.4)) * a
+    a2 = a
+    text(cr, "ONLY 1% GET HERE", W / 2, 1000, 130, YEL, alpha=a2, scale=1 + .12 * math.sin(math.pi * prog(t, .5, .9)))
+    a3 = a
     text(cr, "START AT LEVEL 1. YOU HAVE 3 LIVES.", W / 2, 1160, 46, WHT, font="Inter", weight=BOLD, alpha=a3)
     for k in range(3):
         heart(cr, W / 2 - 120 + k * 120, 1290, 34, (1, .17, .33), a3)
+    cr.restore()
 
 def hud(cr, qi, t, ax):
     text(cr, "SMARTY OR NOT · LEVELS", W / 2 + ax, 70, 36, (.8, .85, .95), font="Inter", weight=BOLD, alpha=.9, shadow=False)
