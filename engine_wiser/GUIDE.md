@@ -2,12 +2,23 @@
 YouTube @TheWiserDark (UCIhDf7NVdnAcwh89AJj3F7g). Short vertical films about psychology, philosophy, old wisdom and relationships. Dark rooms, one warm light. One calm voice.
 Never mix with Smarty or Not (other channel, other Metricool brand, other app collections).
 
-## The film (30 to 50 seconds, never over 58)
+## The film (28 to 42 seconds is best, never over 58)
 1. Hook, first line, under 10 words, spoken within the first second: a private feeling said out loud, or a line that makes people argue with it. Never "Did you know", never a greeting.
 2. One idea only. A scene people recognise from their own life, then the study / quote / proverb / image that explains it, then a turn that changes how the viewer sees it.
 3. Closing saying: one original sentence, 8 to 18 words, plain words, worth saving. Scene type `final`.
 Write like a wise friend talking at night: short sentences, concrete things (a phone, a door, a kitchen), no jargon, no preaching, no lists, no "embrace", "journey", "unlock", "remember that". 65 to 105 spoken words in total, 5 to 7 scenes, 7 to 11 lines.
 Commas in the spoken text `t` make the voice breathe; spell hard names the way they sound (San-ko-fah) in `t` and correctly in `cap`.
+
+## The first three seconds (the owner asked for stronger openings, 2026-12-23)
+People swipe within a second or two, so this part decides the film. Check it before anything else.
+- First line: 3 to 8 words, a full thought by itself, said straight to the viewer. It names a private feeling, accuses gently, or says something that sounds wrong. "Nine people praised you." "They liked you more than you think." Never set the scene first, never start with a year, a name or a study.
+- Write five different first lines, read them as a stranger half asleep would, and keep the one you could not swipe past. Say the losers in no other place.
+- Second line answers or twists the first within 4 seconds. Pause after line 1: 0.35 to 0.6, not longer.
+- Something must visibly happen before second 2: a light goes out, a figure turns, a door opens, a message arrives, one window lights up. Use scenes whose change is tied to line 0 or 1 (spotlight reveal, ten dim, phone msgs, door, birds turn, chairs leave), or draw one that moves. The engine adds a fast pull-in on the first scene by itself.
+- First frame: brightest and simplest picture of the film, one clear subject, the first line readable. Never an empty dark room.
+- Cut to a new picture by second 5 at the latest, then every 4 to 7 seconds.
+- Do not promise in the first line what the film does not give.
+In `stills`, always look at 0, 0.6, 1.5, 3 and 5 seconds.
 
 ## Truth rules (strict)
 - Studies: open the paper's abstract or a reliable summary first. Name authors and year on screen (`source` on that scene) and in the description. Say only what it found, with honest size ("about a quarter"). If a finding failed to replicate or is disputed, say so in the film or choose another idea.

@@ -322,7 +322,8 @@ def layer(k,t):
     sc=ST['scenes'][k];s=C.ImageSurface(C.FORMAT_RGB24,W,H);c=C.Context(s);SC[sc['type']](c,t-CUT[k],t,sc.get('p',{}),AT[k])
     if sc.get('source'): txt(c,sc['source'],520,1575,33,(.80,.79,.78),.85*ss(.7,1.5,t-CUT[k]),'Wise Serif')
     a=np.frombuffer(s.get_data(),np.uint8).reshape(H,W,4)[:,:,:3]
-    if sc['type']!='final': z=1+.011*max(0,t-CUT[k]);a=cv2.warpAffine(a,np.float32([[z,0,540*(1-z)],[0,z,760*(1-z)]]),(W,H),flags=cv2.INTER_LINEAR)
+    if sc['type']!='final': z=1+.011*max(0,t-CUT[k])+(.13*(1-min(1,t/1.1))**3+.05*ss(.6,3.2,t) if k==0 else 0);   # the opening pulls you in
+    if sc['type']!='final':a=cv2.warpAffine(a,np.float32([[z,0,540*(1-z)],[0,z,760*(1-z)]]),(W,H),flags=cv2.INTER_LINEAR)
     return a
 def frame(n):
     t=n/FPS;k=max(i for i in range(len(ST['scenes'])) if t>=CUT[i]);a=layer(k,t)
