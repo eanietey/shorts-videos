@@ -3,13 +3,24 @@ TikTok @theunsaid836. Short animated films about relationships and what people f
 A separate brand: never mix it with Smarty or Not or The Wiser Dark. The owner's master plan (2026-12-23) applies to every film.
 
 ## The film: 63 to 69 seconds, never under 62 (TikTok only pays over one minute)
-1. Hook, line 0, spoken in the first second: the exact promise of the video, numbered when it is a list ("Five signs someone misses you, but won't say it."). It is also the title on screen (`hook`: three short rows).
+1. Hook (see the hook section below), line 0, spoken in the first second: the promise of the video, numbered when it is a list ("Five signs someone misses you, but won't say it."). It is also the title on screen (`hook`: three short rows).
 2. Line 1: one reason to stay to the end, true for this film ("The fourth one is easy to mistake for nothing.").
 3. Optional 3 second scene that names a feeling people recognise.
 4. Four or five insights (`n`: 1, 2, 3...). Each: name it in under 9 words, show it in one concrete everyday moment, then one line that makes people send it to a friend ("It was never about the egg.").
 5. Payoff scene: honest and warm. One sign proves nothing, or what to do with it. End on one small brave action or one new way to see it.
 6. The signature, always the last scene, never changed: "Understand people. Understand yourself. Follow for more." (`type` sign, copy it from any story).
 About 170 to 190 spoken words, 7 to 9 scenes. Short sentences, concrete things (a phone, a chair, a cup, a charger). Warm, calm, a little mysterious.
+
+## The hook: always very strong (the owner's rule, 2026-12-23). No film goes out with an ordinary one
+The hook is the first two lines plus the first picture. Most people decide within two seconds.
+- Write **eight** different openings (line 0 and line 1 together) before anything else is written. Read each as a tired stranger mid-swipe would. Keep the one you could not swipe past, then make it shorter.
+- Line 0: under 11 words, no warm-up, heard inside the first second. A particular person should come to mind at once. It may be a numbered promise, a "why", or a plain statement that touches a nerve ("They don't hate you. They got scared."). Do not use the same kind of opening more than twice in a row.
+- Line 1: a twist, not a description. It takes away the obvious answer or points at one exact moment later in the film. Strong: "And none of them is your face." "There's no fight. That's why almost nobody notices." Weak: "Number three will surprise you." "Stay to the end."
+- The idea's title in the app is only a starting point: rewrite it whenever a stronger one exists.
+- Test it, all must be yes: is it clear with the sound off? does it name a feeling most people have had? does it leave one question open? does the film really answer that question? is it different from the last six hooks? One no: write it again.
+- Second 0 to 2 in the picture: the feeling already happening between two people (a hand pulling back, a phone turned face down, a heart going dim), big and bright, faces readable, moving from the first frame, the title readable at a glance. A sound lands with the first word. Look at the stills at 0, 0.5, 1 and 2 seconds and compare them with the last film's: it must look like a different video.
+- Learn from the numbers: before writing, put the posted films in order of views, watched-to-the-end and shares, look at the hooks of the top ones, and lean that way without copying them.
+- Strong never means false: no made-up numbers, no shock, no fear, no promise that the film does not keep.
 
 ## Truth and care (strict)
 - "often", "can", "tends to". Never "this proves", never "always". Never invent a study, a number or an expert.
