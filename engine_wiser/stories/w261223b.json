@@ -1,0 +1,20 @@
+{"title":"Familiar Is Not the Same as Safe","music":"am","scenes":[
+{"type":"street","p":{"lit":1},"lines":[
+ {"t":"You didn't choose them.","cap":[["You didn’t","*choose* them."]],"pause":0.45},
+ {"t":"You recognized them.","cap":[["You *recognized*","them."]],"pause":0.8}]},
+{"type":"talk","lines":[
+ {"t":"It felt like you had known them, for years.","cap":[["It felt like","you had known them"],["for *years.*"]],"pause":0.7}]},
+{"type":"phone","p":{"time":"01:47","msgs":[["r","Did you get home?"],["r","Did I do something?"],["l","busy, talk later"]]},"lines":[
+ {"t":"Maybe you had.","cap":[["*Maybe* you had."]],"pause":0.5},
+ {"t":"The slow replies.","cap":[["The *slow* replies."]],"pause":0.4},
+ {"t":"The feeling, that you had to earn it.","cap":[["The feeling that","you had to *earn* it."]],"pause":0.9}]},
+{"type":"pair","source":"Brumbaugh and Fraley, 2006","lines":[
+ {"t":"In a 2006 study, people were told about two possible dates.","cap":[["In a 2006 study,","people were told"],["about *two*","possible dates."]],"pause":0.4},
+ {"t":"One was made to resemble someone, from their past.","cap":[["One was made","to resemble someone"],["from their *past.*"]],"pause":0.7},
+ {"t":"With that one, they tended to feel less guarded. And, more anxious.","cap":[["With that one,","they tended to feel","less *guarded.*"],["And more *anxious.*"]],"pause":1.0}]},
+{"type":"street","p":{"steps":0},"lines":[
+ {"t":"That pull is not always a sign. Sometimes, it's an old address.","cap":[["That *pull*","is not always a sign."],["Sometimes it’s","an old *address.*"]],"pause":0.9}]},
+{"type":"door","p":{"time":3.2},"lines":[
+ {"t":"Someone gentle may feel strange at first. You have never lived there.","cap":[["Someone *gentle*","may feel strange","at first."],["You have never","*lived* there."]],"pause":1.2}]},
+{"type":"final","p":{"obj":"person"},"lines":[
+ {"t":"The heart often walks home to the wrong house, because it knows the way.","cap":[["The heart often","walks home to the","*wrong* house, because","it knows the way."]],"pause":0.7}]}]}
