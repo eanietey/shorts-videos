@@ -16,5 +16,5 @@
  {"t":"That pull is not always a sign. Sometimes, it's an old address.","cap":[["That *pull*","is not always a sign."],["Sometimes it’s","an old *address.*"]],"pause":0.9}]},
 {"type":"door","p":{"time":3.2},"lines":[
  {"t":"Someone gentle may feel strange at first. You have never lived there.","cap":[["Someone *gentle*","may feel strange","at first."],["You have never","*lived* there."]],"pause":1.2}]},
-{"type":"final","p":{"obj":"person"},"lines":[
+{"type":"final","p":{"invite":"Follow, if you know that house.","obj":"person"},"lines":[
  {"t":"The heart often walks home to the wrong house, because it knows the way.","cap":[["The heart often","walks home to the","*wrong* house, because","it knows the way."]],"pause":0.7}]}]}

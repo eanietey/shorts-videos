@@ -11,5 +11,5 @@
  {"t":"Perhaps because, long ago, missing a danger cost more, than missing a kindness.","cap":[["Perhaps because,","long ago,"],["missing a *danger*","cost more"],["than missing","a *kindness.*"]],"pause":0.9}]},
 {"type":"ten","p":{"start":"cold","back":0},"lines":[
  {"t":"So the tenth voice was not wiser. It was only louder. The nine, are still there.","cap":[["So the tenth voice","was not *wiser.*"],["It was only *louder.*"],["The *nine*","are still there."]],"pause":1.2}]},
-{"type":"final","p":{"obj":"candle"},"lines":[
+{"type":"final","p":{"invite":"Follow, if you still hear the tenth voice.","obj":"candle"},"lines":[
  {"t":"One cold word can outweigh nine warm ones. It still isn't the truth.","cap":[["One cold word","can outweigh","nine warm ones.","It still isn’t the *truth.*"]],"pause":0.7}]}]}

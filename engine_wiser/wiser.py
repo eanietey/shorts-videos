@@ -265,11 +265,43 @@ def final(c,u,t,p,at):   # the closing saying. p: obj = candle | bird | chairs |
     elif o=='chairs': chair(c,445,b,150,1,(.42,.27,.15));candle(c,630,b,130,46,t)
     elif o=='person': person(c,455,b,190,1,0,1);candle(c,610,b,130,46,t)
     else: candle(c,540,b,180,64,t)
-    txt(c,"Follow, if this one was about you.",520,1472,48,AM,.95*ss(at(-1)-.5,at(-1)+.3,u),'Wise Serif')
-    txt(c,"THE WISER DARK",520,1532,34,CW,.8*ss(at(-1)+.1,at(-1)+.9,u),'Wise Serif',track=9)
+    txt(c,p.get("invite","Follow, if this one was about you."),520,1472,48,AM,.95*ss(at(-1)-.5,at(-1)+.3,u),'Wise Serif')
+    if not SIGN: txt(c,"THE WISER DARK",520,1532,34,CW,.8*ss(at(-1)+.1,at(-1)+.9,u),'Wise Serif',track=9)
+SIGN=True
+ROOM=[(-128,8,78,24,.0),(136,4,84,25,.12),(-242,-26,60,19,.24),(250,-30,58,18,.34),(-58,-52,46,14,.42),(66,-56,44,14,.5),(-172,-64,40,12,.6),(180,-68,38,12,.68),(-300,-74,34,11,.78),(310,-78,33,10,.84),(-356,-20,50,16,.92),(362,-16,52,16,1.0)]
+def bell(c,x,y,s,col,a,w):   # small outlined bell, w = swing
+    c.save();c.translate(x,y-s*.5);c.rotate(w);c.translate(0,s*.5);c.set_source_rgba(*col,a);c.set_line_width(s*.11);c.set_line_join(1);c.set_line_cap(1)
+    c.new_path();c.move_to(-s*.46,s*.28);c.curve_to(-s*.28,s*.1,-s*.34,-s*.5,0,-s*.5);c.curve_to(s*.34,-s*.5,s*.28,s*.1,s*.46,s*.28);c.close_path();c.stroke()
+    c.arc(0,s*.40,s*.11,0,7);c.fill();c.restore()
+def sign(c,u,t,p,at):   # the channel's signature, on every film: the candle stays, others light up around it
+    c.set_source_rgb(.013,.014,.021);c.paint();b=1385;w=at(2);e=at(-1);g=ss(w-.1,w+1.5,u)
+    glow(c,540,b-80,560+300*g,AM,.26+.10*g)
+    q=C.LinearGradient(300-160*g,0,780+160*g,0);q.add_color_stop_rgba(0,1,.7,.4,0);q.add_color_stop_rgba(.5,1,.7,.4,.5);q.add_color_stop_rgba(1,1,.7,.4,0);c.set_source(q);c.rectangle(300-160*g,b,480+320*g,2);c.fill()
+    for dx,dy,h,wd,d in sorted(ROOM,key=lambda r:r[1]):
+        a=ss(w-.15+d*1.1,w+.35+d*1.1,u)
+        if a>0: candle(c,540+dx,b+dy,h,wd,t,a*(.62 if dy<-40 else .85))
+    candle(c,540,b,180,64,t)
+    dim=1-.32*ss(w,w+.6,u)
+    for i,(l,r,y) in enumerate((('See ','deeper.',420),('Think ','wiser.',545))):
+        a=ss(at(i)-.1,at(i)+.45,u)*dim;c.select_font_face('Wise Cor');c.set_font_size(108);wl=c.text_extents(l)[4];x=520-(wl+c.text_extents(r)[4])/2;yy=y+(1-ss(at(i)-.1,at(i)+.6,u))*12
+        txt(c,l,x,yy,108,CW,a,'Wise Cor','l');txt(c,r,x+wl,yy,108,AM,a,'Wise Cor','l')
+    txt(c,'Welcome to',520,752,58,CW,.85*ss(w-.1,w+.4,u),'Wise Ital')
+    a=ss(w+.25,w+1.0,u);trk=13+5*(1-ss(w+.25,w+2.2,u));c.select_font_face('Wise Serif');c.set_font_size(82);full=sum(c.text_extents(z)[4]+trk for z in 'THE WISER DARK.')-trk;sz=82*min(1,850/full)
+    txt(c,'THE WISER DARK.',520,862,sz,CW,a,'Wise Serif',track=trk*sz/82)
+    # subscribe: a quiet amber outline that is pressed once and stays lit
+    a=ss(w+.5,w+1.0,u);pr=max(e-.15,w+1.6);on=ss(pr,pr+.18,u);k=1-.06*max(0,1-abs(u-pr)/.12);hw,hh=(222,46)
+    if a>0:
+        c.save();c.translate(520,1478);c.scale(k,k);glow(c,0,0,330,AM,.30*on*a,.4);wrect(c,-hw,-hh,2*hw,2*hh,hh);c.set_source_rgba(.95,.64,.30,(.06+.94*on)*a);c.fill_preserve();c.set_source_rgba(1,.76,.46,.95*a);c.set_line_width(3);c.stroke()
+        col=tuple(CW[i]*(1-on)+(.09,.06,.03)[i]*on for i in range(3));c.select_font_face('Wise Serif');c.set_font_size(48);lab='Subscribed' if on>.5 else 'Subscribe';tw=c.text_extents(lab)[4]
+        txt(c,lab,-tw/2-28,15,48,col,a,'Wise Serif','l');bell(c,tw/2+16,-1,38,col,a,.42*math.sin((u-pr)*22)*math.exp(-max(0,u-pr)*3.2) if u>pr else 0);c.restore()
+SC['sign']=sign
 # ---------------------------------------------------------------- story, voice, music, film
 if os.path.exists('custom.py'): exec(open('custom.py').read())
-ST=json.load(open(os.environ.get('STORY','story.json')));LN=[(i,l) for i,s in enumerate(ST['scenes']) for l in s['lines']]
+ST=json.load(open(os.environ.get('STORY','story.json')));SIGN=ST.get('sign',True)
+if SIGN and ST['scenes'][-1]['type']!='sign':   # the signature ending is added to every film by itself; never write it in story.json
+    ST['scenes'][-1]['lines'][-1]['pause']=1.15
+    ST['scenes'].append({'type':'sign','lines':[{'t':'See deeper.','cap':[['See deeper.']],'pause':.26},{'t':'Think wiser.','cap':[['Think wiser.']],'pause':.34},{'t':'Welcome to The Wiser Dark.','cap':[['Welcome to The Wiser Dark.']],'pause':1.9}]})
+LN=[(i,l) for i,s in enumerate(ST['scenes']) for l in s['lines']]
 def voice():
     from kokoro_onnx import Kokoro
     import soundfile as sf
@@ -277,7 +309,7 @@ def voice():
     M=os.environ.get('WISER_MODEL',HERE);k=Kokoro(M+'/kokoro-v1.0.onnx',M+'/voices-v1.0.bin');S=k.get_voice_style;sr=48000;rg=np.random.default_rng(5);st=S('bm_george')*.7+S('bm_lewis')*.3;p=.94   # the channel's voice: never change it
     ir=rg.normal(0,1,int(.9*sr))*np.exp(-np.arange(int(.9*sr))/sr*7);ir/=np.sqrt((ir**2).sum());seg=[np.zeros(int(.12*sr))];T=[];t=.12
     for i,(_,l) in enumerate(LN):
-        a,_=k.create(l['t'],voice=st,speed=.87/p,lang='en-gb');a=resample_poly(np.asarray(a,float),200,int(100*p));z=np.where(abs(a)>.01)[0];a=a[max(0,z[0]-900):z[-1]+4500];pa=l.get('pause',.7) if i<len(LN)-1 else 3.1
+        a,_=k.create(l['t'],voice=st,speed=.87/p,lang='en-gb');a=resample_poly(np.asarray(a,float),200,int(100*p));z=np.where(abs(a)>.01)[0];a=a[max(0,z[0]-900):z[-1]+4500];pa=l.get('pause',.7) if i<len(LN)-1 else (1.6 if SIGN else 3.1)
         T.append((t,t+len(a)/sr));seg+=[a,np.zeros(int(pa*sr))];t+=len(a)/sr+pa
     a=np.concatenate(seg);a=sosfilt(butter(2,70,'high',fs=sr,output='sos'),a);lo=sosfilt(butter(1,200,fs=sr,output='sos'),a);hi=sosfilt(butter(1,5500,'high',fs=sr,output='sos'),a);a=a+.5*lo+.2*hi;a/=abs(a).max()
     e=np.sqrt(np.convolve(a*a,np.ones(1200)/1200,'same'))+1e-4;a*=np.minimum(1,(.16/e)**.4);a=np.tanh(1.4*a)/np.tanh(1.4);a=a+.08*fftconvolve(a,ir)[:len(a)];v=a/abs(a).max();D=len(v)/sr;json.dump({'T':T,'end':D},open('t.json','w'))
@@ -298,16 +330,17 @@ def voice():
 def load():
     global T,END,CUT,CH_,AT
     j=json.load(open('t.json'));T=j['T'];END=j['end'];CUT=[];n=0
-    for s in ST['scenes']: CUT.append(0 if n==0 else max(0,T[n][0]-(.7 if s['type']=='final' else .36)));n+=len(s['lines'])
+    for s in ST['scenes']: CUT.append(0 if n==0 else max(0,T[n][0]-({'final':.7,'sign':.75}.get(s['type'],.36))));n+=len(s['lines'])
     CUT.append(END+1);CH_=[]
     for (a,b),(_,l) in zip(T,LN):
         cp=l['cap'];n=[sum(len(r.replace('*','')) for r in ch) for ch in cp];tot=sum(n);p=0
         for ch,m in zip(cp,n): CH_.append([a+(b-a)*p/tot,a+(b-a)*(p+m)/tot,ch]);p+=m
     for i in range(len(CH_)-1): CH_[i].append(min(CH_[i+1][0]-.04,CH_[i][1]+.9))
     CH_[-1].append(END+1);AT=[];n=0
+    if SIGN: CH_=[x for x in CH_ if x[0]<T[-3][0]-.01];CH_[-1][3]=CUT[-2]+.1
     for i,s in enumerate(ST['scenes']): AT.append(lambda q,n=n,k=len(s['lines']),z=CUT[i]:(T[n+k-1][1] if q==-1 else T[n+min(q,k-1)][0])-z);n+=len(s['lines'])
 def caption(c,t):
-    fin=CUT[-2]
+    fin=CUT[-3] if SIGN else CUT[-2]
     for i,(a,b,rows,off) in enumerate(CH_):
         if t<a-.12 or t>off+.22: continue
         last=a>=fin;size=(100 if last else (112 if i==0 else 92));lh=size*1.12;out=1-ss(off,off+.22,t);y0=(750 if last else 1330)-lh*(len(rows)-1)/2;tot=sum(len(r) for r in rows);p=0;c.select_font_face('Wise Cor')
@@ -323,14 +356,15 @@ def layer(k,t):
     sc=ST['scenes'][k];s=C.ImageSurface(C.FORMAT_RGB24,W,H);c=C.Context(s);SC[sc['type']](c,t-CUT[k],t,sc.get('p',{}),AT[k])
     if sc.get('source'): txt(c,sc['source'],520,1575,33,(.80,.79,.78),.85*ss(.7,1.5,t-CUT[k]),'Wise Serif')
     a=np.frombuffer(s.get_data(),np.uint8).reshape(H,W,4)[:,:,:3]
-    if sc['type']!='final': z=1+.011*max(0,t-CUT[k])+(.13*(1-min(1,t/1.1))**3+.05*ss(.6,3.2,t) if k==0 else 0);   # the opening pulls you in
-    if sc['type']!='final':a=cv2.warpAffine(a,np.float32([[z,0,540*(1-z)],[0,z,760*(1-z)]]),(W,H),flags=cv2.INTER_LINEAR)
+    if sc['type'] not in('final','sign'): z=1+.011*max(0,t-CUT[k])+(.13*(1-min(1,t/1.1))**3+.05*ss(.6,3.2,t) if k==0 else 0);   # the opening pulls you in
+    if sc['type'] not in('final','sign'):a=cv2.warpAffine(a,np.float32([[z,0,540*(1-z)],[0,z,760*(1-z)]]),(W,H),flags=cv2.INTER_LINEAR)
     return a
 def frame(n):
     t=n/FPS;k=max(i for i in range(len(ST['scenes'])) if t>=CUT[i]);a=layer(k,t)
-    if k and t-CUT[k]<.4: u=ss(0,.4,t-CUT[k]);a=cv2.addWeighted(layer(k-1,t),1-u,a,u,0)
+    xf=.8 if ST['scenes'][k]['type']=='sign' else .4
+    if k and t-CUT[k]<xf: u=ss(0,xf,t-CUT[k]);a=cv2.addWeighted(layer(k-1,t),1-u,a,u,0)
     f=a.astype(np.float32)*VG;g=GR[n%5];o=(n*13)%40;f+=g[o:o+H,(o*3)%40:(o*3)%40+W,None];f=np.clip(f,0,255).astype(np.uint8);b=np.dstack([f,np.full((H,W),255,np.uint8)]);s=C.ImageSurface.create_for_data(bytearray(b.tobytes()),C.FORMAT_RGB24,W,H);c=C.Context(s)
-    if ST['scenes'][k]['type']!='final': g=C.LinearGradient(0,1080,0,1500);g.add_color_stop_rgba(0,0,0,0,0);g.add_color_stop_rgba(.5,0,0,0,.42);g.add_color_stop_rgba(1,0,0,0,0);c.set_source(g);c.rectangle(0,1080,W,420);c.fill()
+    if ST['scenes'][k]['type'] not in('final','sign'): g=C.LinearGradient(0,1080,0,1500);g.add_color_stop_rgba(0,0,0,0,0);g.add_color_stop_rgba(.5,0,0,0,.42);g.add_color_stop_rgba(1,0,0,0,0);c.set_source(g);c.rectangle(0,1080,W,420);c.fill()
     caption(c,t);r=np.frombuffer(s.get_data(),np.uint8).reshape(H,W,4)[:,:,:3];fd=1-ss(END-.7,END-.05,t);return (r*fd).astype(np.uint8) if fd<1 else r
 def part(a,b,out):
     p=subprocess.Popen(['ffmpeg','-nostdin','-loglevel','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s','1080x1920','-r','30','-i','-','-c:v','libx264','-crf','18','-preset','ultrafast','-pix_fmt','yuv420p',out],stdin=subprocess.PIPE)

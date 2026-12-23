@@ -2,12 +2,22 @@
 YouTube @TheWiserDark (UCIhDf7NVdnAcwh89AJj3F7g). Short vertical films about psychology, philosophy, old wisdom and relationships. Dark rooms, one warm light. One calm voice.
 Never mix with Smarty or Not (other channel, other Metricool brand, other app collections).
 
-## The film (28 to 42 seconds is best, never over 58)
+## The film (35 to 48 seconds with the signature is best, never over 58)
 1. Hook, first line, under 10 words, spoken within the first second: a private feeling said out loud, or a line that makes people argue with it. Never "Did you know", never a greeting.
 2. One idea only. A scene people recognise from their own life, then the study / quote / proverb / image that explains it, then a turn that changes how the viewer sees it.
-3. Closing saying: one original sentence, 8 to 18 words, plain words, worth saving. Scene type `final`.
-Write like a wise friend talking at night: short sentences, concrete things (a phone, a door, a kitchen), no jargon, no preaching, no lists, no "embrace", "journey", "unlock", "remember that". 65 to 105 spoken words in total, 5 to 7 scenes, 7 to 11 lines.
+3. Closing saying: one original sentence, 8 to 18 words, plain words, worth saving. Scene type `final`. It is the emotional last word on this film's own subject.
+4. The signature (added by the engine, see below).
+Write like a wise friend talking at night: short sentences, concrete things (a phone, a door, a kitchen), no jargon, no preaching, no lists, no "embrace", "journey", "unlock", "remember that". 60 to 95 spoken words (the signature comes on top), 5 to 7 scenes, 7 to 11 lines.
 Commas in the spoken text `t` make the voice breathe; spell hard names the way they sound (San-ko-fah) in `t` and correctly in `cap`.
+
+## The signature ending (owner's master instruction, 2026-12-23: on every film, never changed)
+"See deeper. Think wiser. Welcome to The Wiser Dark."
+- wiser.py adds it by itself after the `final` scene: the same British voice, calm and unhurried, about 5 seconds of speech; the words appear, the one candle becomes a room full of candles on "Welcome", THE WISER DARK. in plain capitals, and beneath it a Subscribe button that is pressed once and turns to Subscribed; the music carries on underneath. Never write it in story.json, never reword, translate, shorten or skip it, never change its look in one film only. It must be exactly the same every time, so people come to know it.
+- What it is for: the viewer should feel they have joined people who want to understand themselves and others, not that they were asked for something. So the voice never says like, subscribe, follow, comment, share or "don't forget". The button and the small line do that silently.
+- The step before it is yours to write. In the `final` scene, `p` takes "invite": a small silent line under the candle, tied to THIS film's subject, that says who belongs here. It starts with "Follow, if" and has at most 42 characters. Good: "Follow, if you still hear the tenth voice." "Follow, if you know that house." Bad: "Follow for more videos." Never the same invite twice. Without one, the engine shows "Follow, if this one was about you."
+- Leave the viewer slightly unfinished: the closing saying should open a thought, not close it. Never promise a next film that is not planned.
+- Always look at the last 8 seconds in `stills` too: saying, invite, "See deeper.", "Think wiser.", THE WISER DARK., Subscribed. Nothing may sit lower than y 1530 (YouTube's title and buttons cover it).
+- `saying`, `script` and `scenes` in the app hold the film's own words only, without the signature.
 
 ## The first three seconds (the owner asked for stronger openings, 2026-12-23)
 People swipe within a second or two, so this part decides the film. Check it before anything else.
@@ -39,7 +49,7 @@ Where the story needs a picture the engine lacks, draw ONE new scene in custom.p
 story.json = {"title","music": am|dm|em|cm|fmaj,"scenes":[{"type","p":{...},"source":"small text at the bottom, optional","lines":[{"t":"spoken words","cap":[["row","*amber* row"],["next caption"]],"pause":0.7}]}]}
 - `cap` = the same words as shown, split into captions of 1 to 3 rows (max about 24 characters a row, 4 rows only in `final`). *word* = amber, 1 per caption; every highlighted word needs its own stars. Use ’ not '.
 - pause: .4 quick, .7 normal, 1.2 before a turn. A line index in `p` means "when that line of this scene starts".
-Scenes and their p: faces{widen} · mind{thoughts[8 short],flip,fade} · talk · candles{left,right,a,b (0..1),grow:line} · phone{time,msgs[["l"/"r",text max 22 chars]]} · columns · quote{name,size,track,bird} · walker{stop:line} · door{time,x} · window · spotlight{others,reveal:line} · count{total:12,guess,real,g:line,r:line} · spotlights · birds{turn:line,word,wline} · chairs{leave:line or null} · mirror{merge:line} · building{n: windows} · sea · tree{span} · clock{speed} · final{obj: candle|bird|chairs|person|boat}
+Scenes and their p: faces{widen} · mind{thoughts[8 short],flip,fade} · talk · candles{left,right,a,b (0..1),grow:line} · phone{time,msgs[["l"/"r",text max 22 chars]]} · columns · quote{name,size,track,bird} · walker{stop:line} · door{time,x} · window · spotlight{others,reveal:line} · count{total:12,guess,real,g:line,r:line} · spotlights · birds{turn:line,word,wline} · chairs{leave:line or null} · mirror{merge:line} · building{n: windows} · sea · tree{span} · clock{speed} · final{obj: candle|bird|chairs|person|boat, invite: "Follow, if ..."}
 Examples: stories/*.json. Extra scenes to copy from: `ten` (ten people with lights, one cold) and `pans` (a balance) in stories/w261223a.custom.py. If the words name a number, the picture must show exactly that number.
 New scene: custom.py in the film folder, `def name(c,u,t,p,at): ...` then `SC["name"]=name` (c = cairo context 1080x1920, u = seconds in the scene, t = film time, at(i) = start of its line i). Helpers: bg, glow, cone, pool, floor, person, head, rim, flame, candle, chair, bust, rain, txt, wrect, ss. Pictures live between y 200 and 1130, captions at 1230 to 1450. Keep it slow, dark, one amber light, INK silhouettes.
 After a good new scene: save it as stories/<id>.custom.py, story.json as stories/<id>.json, and commit both with the video.
@@ -49,5 +59,5 @@ The voice is fixed forever (the owner chose it). Never change it. Never use Open
 - title: under 60 characters plus " #shorts", the hook or the feeling, sentence with capitals like "Nobody Was Watching You #shorts". No emoji, no clickbait that the film does not answer.
 - description: 1 to 3 plain sentences; "Source: ..." line if there is one; then exactly
   "The Wiser Dark: short films about the mind, old wisdom and the things we carry. Three a day.\nFollow for more. Subscribe if you like to think at night."; then 6 hashtags ending in #shorts (topic first, e.g. #psychology #overthinking).
-- "Follow for more." must be in every description, word for word (owner's rule, 2026-12-23). The engine also draws a quiet "Follow, if this one was about you." under the last line of every film: leave it in, and never have the voice say it.
+- "Follow for more." must be in every description, word for word (owner's rule, 2026-12-23). 
 - tags: 8 to 10 lowercase, comma-separated, ending in "the wiser dark".
