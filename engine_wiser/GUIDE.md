@@ -14,7 +14,7 @@ Commas in the spoken text `t` make the voice breathe; spell hard names the way t
 - Quotes: only with an exact work and passage, in a public-domain translation (translator died before 1956 or published before 1929), under 20 words. Never a quote "attributed to". No lyrics, no modern authors' lines.
 - Proverbs: name the people or place it belongs to, and confirm it with a source from there where possible.
 - "Original saying" films: the saying must be ours. Search the exact sentence in quotes; if it exists, rewrite it.
-- No medical or therapy claims, no diagnosis words for people ("narcissist"), no advice to cut people off, no politics, no religion as doctrine, no real living person. Nothing about suicide, self-harm, eating or drugs. Never use heights, bridges with someone at the edge, blades or pills as images.
+- No medical or therapy claims, no diagnosis words for people ("narcissist"), no advice to cut people off, no politics, no religion as doctrine, no real living person. Nothing about suicide, self-harm, eating or drugs, and no studies where people hurt themselves (viewers may be watching on a hard night). Never use heights, bridges with someone at the edge, blades or pills as images.
 
 ## Never the same film twice
 Before writing, read every doc in `wd_videos` (title, saying, source, script). No repeated saying, study, quote or hook. Compare with the last 6 films: different format from the last film, a different opening scene type from the last 3, at most 3 scene types in common with the last film, a different `music`. YouTube does not pay for films that look like copies of each other.
@@ -29,7 +29,7 @@ story.json = {"title","music": am|dm|em|cm|fmaj,"scenes":[{"type","p":{...},"sou
 - `cap` = the same words as shown, split into captions of 1 to 3 rows (max about 24 characters a row, 4 rows only in `final`). *word* = amber, 1 per caption; every highlighted word needs its own stars. Use ’ not '.
 - pause: .4 quick, .7 normal, 1.2 before a turn. A line index in `p` means "when that line of this scene starts".
 Scenes and their p: faces{widen} · mind{thoughts[8 short],flip,fade} · talk · candles{left,right,a,b (0..1),grow:line} · phone{time,msgs[["l"/"r",text max 22 chars]]} · columns · quote{name,size,track,bird} · walker{stop:line} · door{time,x} · window · spotlight{others,reveal:line} · count{total:12,guess,real,g:line,r:line} · spotlights · birds{turn:line,word,wline} · chairs{leave:line or null} · mirror{merge:line} · building{n: windows} · sea · tree{span} · clock{speed} · final{obj: candle|bird|chairs|person|boat}
-Examples: stories/*.json.
+Examples: stories/*.json. Extra scenes to copy from: `ten` (ten people with lights, one cold) and `pans` (a balance) in stories/w261223a.custom.py. If the words name a number, the picture must show exactly that number.
 New scene: custom.py in the film folder, `def name(c,u,t,p,at): ...` then `SC["name"]=name` (c = cairo context 1080x1920, u = seconds in the scene, t = film time, at(i) = start of its line i). Helpers: bg, glow, cone, pool, floor, person, head, rim, flame, candle, chair, bust, rain, txt, wrect, ss. Pictures live between y 200 and 1130, captions at 1230 to 1450. Keep it slow, dark, one amber light, INK silhouettes.
 After a good new scene: save it as stories/<id>.custom.py, story.json as stories/<id>.json, and commit both with the video.
 The voice is fixed forever (the owner chose it). Never change it. Never use OpenArt or any paid generator.

@@ -1,0 +1,15 @@
+{"title":"Why Criticism Is Louder","music":"dm","scenes":[
+{"type":"ten","p":{"dim":1},"lines":[
+ {"t":"Nine people praised you.","cap":[["Nine people","*praised* you."]],"pause":0.55},
+ {"t":"You went home, with the tenth.","cap":[["You went home","with the *tenth.*"]],"pause":0.9}]},
+{"type":"mind","p":{"thoughts":["What did they mean?","Was it that bad?","I should have said…","Maybe they’re right.","Everyone agreed.","One sentence.","Say it again.","Why that word?"],"flip":1},"lines":[
+ {"t":"You argued with them, in the shower. You won. You still couldn't sleep.","cap":[["You argued with them","in the *shower.*"],["You won."],["You still","couldn’t *sleep.*"]],"pause":0.8}]},
+{"type":"pans","p":{"tip":1},"source":"Baumeister, Bratslavsky, Finkenauer and Vohs, 2001","lines":[
+ {"t":"In 2001, four psychologists went through years of studies, and kept meeting the same pattern.","cap":[["In 2001,","four *psychologists*"],["went through","years of studies"],["and kept meeting","the same pattern."]],"pause":0.5},
+ {"t":"Bad, is stronger, than good.","cap":[["*Bad* is stronger","than good."]],"pause":0.9}]},
+{"type":"window","lines":[
+ {"t":"Perhaps because, long ago, missing a danger cost more, than missing a kindness.","cap":[["Perhaps because,","long ago,"],["missing a *danger*","cost more"],["than missing","a *kindness.*"]],"pause":0.9}]},
+{"type":"ten","p":{"start":"cold","back":0},"lines":[
+ {"t":"So the tenth voice was not wiser. It was only louder. The nine, are still there.","cap":[["So the tenth voice","was not *wiser.*"],["It was only *louder.*"],["The *nine*","are still there."]],"pause":1.2}]},
+{"type":"final","p":{"obj":"candle"},"lines":[
+ {"t":"One cold word can outweigh nine warm ones. It still isn't the truth.","cap":[["One cold word","can outweigh","nine warm ones.","It still isn’t the *truth.*"]],"pause":0.7}]}]}
