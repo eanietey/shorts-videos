@@ -377,6 +377,7 @@ def sign(c,u,t,at,d):   # the same ending on every film
         c.save();c.translate(540,1452);c.scale(max(.02,e*pr),max(.02,e*pr));rr(c,-205,-52,410,104,52);c.set_source_rgba(*mix(CREAM,(.26,.13,.27),on),1);c.fill();txt(c,'Following' if on>.5 else 'Follow for more',0,17,48,mix((.26,.13,.27),CREAM,on),1,'Uns Sans');c.restore()
 SC['sign']=sign
 exec(compile(open(HERE+'/scenes_b.py').read(),'scenes_b.py','exec'))   # the wider library of scenes
+if os.path.exists('custom.py'): exec(compile(open('custom.py').read(),'custom.py','exec'))   # new scenes drawn for this film only
 # ---------------------------------------------------------------- story and timing
 SP=os.environ.get('STORY',HERE+'/stories/001_five_signs.json');ST=json.load(open(SP));K=1-(ST.get('speed',.93)-.93)*.625   # a faster voice makes every gesture faster too
 LN=[(i,l) for i,s in enumerate(ST['scenes']) for l in s['lines']]

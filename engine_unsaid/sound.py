@@ -4,7 +4,7 @@ from scipy.signal import butter,sosfilt,resample_poly,fftconvolve
 SR=48000
 def make(ST,LN):
     from kokoro_onnx import Kokoro
-    M=os.environ.get('MODEL','/home/claude/wisdom');k=Kokoro(M+'/kokoro-v1.0.onnx',M+'/voices-v1.0.bin');S=k.get_voice_style;st=S('bf_emma')*.65+S('af_heart')*.35   # this channel's own voice
+    H=os.path.dirname(os.path.abspath(__file__));M=os.environ.get('MODEL') or (H if os.path.exists(H+'/kokoro-v1.0.onnx') else '/home/claude/wisdom');k=Kokoro(M+'/kokoro-v1.0.onnx',M+'/voices-v1.0.bin');S=k.get_voice_style;st=S('bf_emma')*.65+S('af_heart')*.35   # this channel's own voice
     rg=np.random.default_rng(3);seg=[np.zeros(int(.10*SR))];t=.10;T=[];CUT=[]
     for i,(si,l) in enumerate(LN):
         a,sr=k.create(l['t'],voice=st,speed=ST.get('speed',.93),lang='en-gb');a=resample_poly(np.asarray(a,float),2,1);z=np.where(abs(a)>.01)[0];a=a[max(0,z[0]-700):z[-1]+3800];T.append((t,t+len(a)/SR));seg+=[a,np.zeros(int(l['pause']*SR))];t+=len(a)/SR+l['pause']
