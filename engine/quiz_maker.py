@@ -18,6 +18,12 @@ HOOK, QLEN, CTA = 0.0, 10.0, 5.0
 EP = os.environ.get("QUIZ_EP", "").strip()
 TEASER = os.environ.get("QUIZ_TEASER", "").strip().upper()
 HOOKTXT = (os.environ.get("QUIZ_HOOK", "").strip() or "ONLY 1% GET ALL 3 RIGHT").upper()
+# science quizzes can reach TikTok's fact-checked STEM feed: no made-up statistics on screen there
+STEM = {"SCIENCE","SPACE","BODY","HUMAN BODY","ANIMALS","BIOLOGY","PHYSICS","CHEMISTRY","OCEANS","OCEAN","NATURE","PLANTS","EARTH","WEATHER","TECH","TECHNOLOGY","ENGINEERING","MATHS","MATH","EVERYDAY SCIENCE"}
+if sum(q["field"].upper() in STEM for q in QS) >= 2:
+    import re
+    _n = re.search(r"#(\d)", HOOKTXT)
+    if "%" in HOOKTXT or "NOBODY" in HOOKTXT: HOOKTXT = f"BET YOU MISS #{_n.group(1)}" if _n else "CAN YOU GET ALL 3?"
 CD0, CD1 = 2.6, 6.6          # countdown window inside each question (4 s)
 GATE = 3.0 if len(QS) > 1 else 0.0      # "follow before the last question" screen
 QST = [HOOK + i * QLEN + (GATE if i == len(QS) - 1 else 0) for i in range(len(QS))]   # start of each question

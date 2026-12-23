@@ -93,7 +93,7 @@ def teaser(cr, t, a=1):
     for li, ln in enumerate(q["lines"]):
         text(cr, ln, W / 2, 560 + li * size * 1.2, size, WHT, alpha=a, scale=s)
     a2 = a
-    text(cr, "ONLY 1% GET HERE", W / 2, 1000, 130, YEL, alpha=a2, scale=1 + .12 * math.sin(math.pi * prog(t, .5, .9)))
+    text(cr, "CAN YOU GET HERE?", W / 2, 1000, 130, YEL, alpha=a2, scale=1 + .12 * math.sin(math.pi * prog(t, .5, .9)))
     a3 = a
     text(cr, "START AT LEVEL 1. YOU HAVE 3 LIVES.", W / 2, 1160, 46, WHT, font="Inter", weight=BOLD, alpha=a3)
     for k in range(3):
@@ -207,7 +207,7 @@ def question(cr, t, qi):
     if qi in (3, 4) and t < 1.3:
         f = eo(prog(t, 0, .15)) * (1 - prog(t, 1.0, 1.3))
         cr.set_source_rgba(0, 0, 0, .55 * f); cr.paint()
-        big, small, c = ("HALFWAY", "STILL ALIVE?", YEL) if qi == 3 else ("DANGER ZONE", "ONLY 10% MAKE IT PAST HERE", RED)
+        big, small, c = ("HALFWAY", "STILL ALIVE?", YEL) if qi == 3 else ("DANGER ZONE", "THIS IS WHERE IT GETS HARD", RED)
         sc = back(prog(t, 0, .3)) if t < .3 else 1 + .02 * math.sin(t * 20)
         text(cr, big, W / 2, 860, 190, c, alpha=f, scale=sc)
         text(cr, small, W / 2, 1020, 70, WHT, alpha=f)
