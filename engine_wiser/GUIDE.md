@@ -48,5 +48,6 @@ The voice is fixed forever (the owner chose it). Never change it. Never use Open
 ## Words around the film
 - title: under 60 characters plus " #shorts", the hook or the feeling, sentence with capitals like "Nobody Was Watching You #shorts". No emoji, no clickbait that the film does not answer.
 - description: 1 to 3 plain sentences; "Source: ..." line if there is one; then exactly
-  "The Wiser Dark: short films about the mind, old wisdom and the things we carry. Three a day.\nSubscribe if you like to think at night."; then 6 hashtags ending in #shorts (topic first, e.g. #psychology #overthinking).
+  "The Wiser Dark: short films about the mind, old wisdom and the things we carry. Three a day.\nFollow for more. Subscribe if you like to think at night."; then 6 hashtags ending in #shorts (topic first, e.g. #psychology #overthinking).
+- "Follow for more." must be in every description, word for word (owner's rule, 2026-12-23). The engine also draws a quiet "Follow, if this one was about you." under the last line of every film: leave it in, and never have the voice say it.
 - tags: 8 to 10 lowercase, comma-separated, ending in "the wiser dark".

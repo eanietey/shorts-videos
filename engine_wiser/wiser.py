@@ -260,12 +260,13 @@ def clock(c,u,t,p,at):   # p: speed
     c.arc(x,y,16,0,7);c.fill()
 @scene
 def final(c,u,t,p,at):   # the closing saying. p: obj = candle | bird | chairs | person | boat
-    c.set_source_rgb(.013,.014,.021);c.paint();b=1500;o=p.get('obj','candle');glow(c,540,b-60,520,AM,.28);q=C.LinearGradient(300,0,780,0);q.add_color_stop_rgba(0,1,.7,.4,0);q.add_color_stop_rgba(.5,1,.7,.4,.5);q.add_color_stop_rgba(1,1,.7,.4,0);c.set_source(q);c.rectangle(300,b,480,2);c.fill()
+    c.set_source_rgb(.013,.014,.021);c.paint();b=1385;o=p.get('obj','candle');glow(c,540,b-60,520,AM,.28);q=C.LinearGradient(300,0,780,0);q.add_color_stop_rgba(0,1,.7,.4,0);q.add_color_stop_rgba(.5,1,.7,.4,.5);q.add_color_stop_rgba(1,1,.7,.4,0);c.set_source(q);c.rectangle(300,b,480,2);c.fill()
     if o=='bird': bird(c,470,b-82,102);candle(c,660,b,130,46,t)
     elif o=='chairs': chair(c,445,b,150,1,(.42,.27,.15));candle(c,630,b,130,46,t)
     elif o=='person': person(c,455,b,190,1,0,1);candle(c,610,b,130,46,t)
     else: candle(c,540,b,180,64,t)
-    txt(c,"THE WISER DARK",520,1650,36,CW,.8*ss(at(-1)+.1,at(-1)+.9,u),'Wise Serif',track=9)
+    txt(c,"Follow, if this one was about you.",520,1472,48,AM,.95*ss(at(-1)-.5,at(-1)+.3,u),'Wise Serif')
+    txt(c,"THE WISER DARK",520,1532,34,CW,.8*ss(at(-1)+.1,at(-1)+.9,u),'Wise Serif',track=9)
 # ---------------------------------------------------------------- story, voice, music, film
 if os.path.exists('custom.py'): exec(open('custom.py').read())
 ST=json.load(open(os.environ.get('STORY','story.json')));LN=[(i,l) for i,s in enumerate(ST['scenes']) for l in s['lines']]
@@ -309,7 +310,7 @@ def caption(c,t):
     fin=CUT[-2]
     for i,(a,b,rows,off) in enumerate(CH_):
         if t<a-.12 or t>off+.22: continue
-        last=a>=fin;size=(100 if last else (112 if i==0 else 92));lh=size*1.12;out=1-ss(off,off+.22,t);y0=(860 if last else 1330)-lh*(len(rows)-1)/2;tot=sum(len(r) for r in rows);p=0;c.select_font_face('Wise Cor')
+        last=a>=fin;size=(100 if last else (112 if i==0 else 92));lh=size*1.12;out=1-ss(off,off+.22,t);y0=(750 if last else 1330)-lh*(len(rows)-1)/2;tot=sum(len(r) for r in rows);p=0;c.select_font_face('Wise Cor')
         for k,r in enumerate(rows):
             c.set_font_size(size);ws=r.split(' ');sp=size*.25;wid=[c.text_extents(w.replace('*',''))[4] for w in ws];full=sum(wid)+sp*(len(ws)-1);sc=min(1,860/full);c.set_font_size(size*sc);x=520-full*sc/2
             for w,wd in zip(ws,wid):
