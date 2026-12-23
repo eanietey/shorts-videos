@@ -1,0 +1,224 @@
+{
+ "title": "5 subtle signs someone secretly has feelings for you",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    {
+     "t": "Five subtle signs someone secretly has feelings for you.",
+     "cap": [],
+     "pause": 0.22
+    },
+    {
+     "t": "And the fifth one looks like they don't care at all.",
+     "cap": [
+      "And the *fifth* one",
+      "looks like they",
+      "*don’t* *care* at all."
+     ],
+     "pause": 0.42
+    }
+   ]
+  },
+  {
+   "type": "leak",
+   "lines": [
+    {
+     "t": "When someone is afraid to say it, it leaks out in small ways.",
+     "cap": [
+      "When someone is",
+      "*afraid* to say it,",
+      "it *leaks* *out*",
+      "in small ways."
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "gaze",
+   "n": 1,
+   "lines": [
+    {
+     "t": "One. You look up... and they've just looked away.",
+     "cap": [
+      "*One.* You look up…",
+      "and they’ve just",
+      "looked *away.*"
+     ],
+     "pause": 0.28
+    },
+    {
+     "t": "We tend to look longer at people we like. Getting caught is the scary part.",
+     "cap": [
+      "We tend to look *longer*",
+      "at people we like.",
+      "Getting *caught*",
+      "is the scary part."
+     ],
+     "pause": 0.42
+    }
+   ],
+   "src": "Montoya, Kershaw & Prosser, 2018"
+  },
+  {
+   "type": "near",
+   "n": 2,
+   "lines": [
+    {
+     "t": "Two. They keep ending up near you.",
+     "cap": [
+      "*Two.* They keep",
+      "ending up *near* you."
+     ],
+     "pause": 0.25
+    },
+    {
+     "t": "The next chair. The same side of the room. The distance just keeps getting smaller.",
+     "cap": [
+      "The next chair.",
+      "The same side",
+      "of the room.",
+      "The distance just",
+      "keeps getting *smaller.*"
+     ],
+     "pause": 0.42
+    }
+   ],
+   "src": "Montoya, Kershaw & Prosser, 2018"
+  },
+  {
+   "type": "mirror",
+   "n": 3,
+   "lines": [
+    {
+     "t": "Three. They become your mirror.",
+     "cap": [
+      "*Three.* They become",
+      "your *mirror.*"
+     ],
+     "pause": 0.25
+    },
+    {
+     "t": "You lean in, they lean in. You lift your cup, so do they. Most people don't even notice they're doing it.",
+     "cap": [
+      "You lean in,",
+      "*they* lean in.",
+      "You lift your cup,",
+      "so do *they.*",
+      "Most people don’t even",
+      "*notice* they’re doing it."
+     ],
+     "pause": 0.42
+    }
+   ],
+   "src": "Montoya, Kershaw & Prosser, 2018"
+  },
+  {
+   "type": "words",
+   "n": 4,
+   "lines": [
+    {
+     "t": "Four. They ask the second question.",
+     "cap": [
+      "*Four.* They ask",
+      "the *second* question."
+     ],
+     "pause": 0.25
+    },
+    {
+     "t": "Anyone can ask, how was your day? They ask, did your sister ever call you back?",
+     "cap": [
+      "Anyone can ask,",
+      "how was your day?",
+      "*They* ask,",
+      "did your sister ever",
+      "*call* you back?"
+     ],
+     "pause": 0.25
+    },
+    {
+     "t": "They carried your words home.",
+     "cap": [
+      "They carried",
+      "your *words* home."
+     ],
+     "pause": 0.45
+    }
+   ]
+  },
+  {
+   "type": "wall",
+   "n": 5,
+   "lines": [
+    {
+     "t": "And five. They go quiet, just when it gets close.",
+     "cap": [
+      "And *five.*",
+      "They go *quiet,*",
+      "just when it",
+      "gets close."
+     ],
+     "pause": 0.28
+    },
+    {
+     "t": "It can look like they don't care. But fear of being turned down can hide the clearest signs.",
+     "cap": [
+      "It can look like",
+      "they don’t care.",
+      "But *fear* of being",
+      "turned down can hide",
+      "the *clearest* signs."
+     ],
+     "pause": 0.55
+    }
+   ],
+   "src": "Montoya, Kershaw & Prosser, 2018"
+  },
+  {
+   "type": "crowd",
+   "lines": [
+    {
+     "t": "Now, one sign proves nothing. Some people are simply kind.",
+     "cap": [
+      "Now, one sign",
+      "proves *nothing.*",
+      "Some people are",
+      "simply *kind.*"
+     ],
+     "pause": 0.35
+    },
+    {
+     "t": "So don't watch what they do. Watch what they do... only with you.",
+     "cap": [
+      "So don’t watch",
+      "what they do.",
+      "Watch what they do…",
+      "*only* *with* *you.*"
+     ],
+     "pause": 0.75
+    }
+   ]
+  },
+  {
+   "type": "sign",
+   "lines": [
+    {
+     "t": "Understand people.",
+     "cap": [],
+     "pause": 0.2
+    },
+    {
+     "t": "Understand yourself.",
+     "cap": [],
+     "pause": 0.28
+    },
+    {
+     "t": "Follow for more.",
+     "cap": [],
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
