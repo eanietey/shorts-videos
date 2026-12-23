@@ -17,8 +17,8 @@ def make(ST,LN):
         x=x[:N-i];L[i:i+len(x)]+=x*g*(1-p)*1.4;R[i:i+len(x)]+=x*g*p*1.4
     n=lambda s:np.arange(int(s*SR))/SR
     def keys(m,s=2.6): u=n(s);f=hz(m);return (np.sin(2*np.pi*f*u+1.1*np.exp(-u*5)*np.sin(2*np.pi*f*2*u))*np.exp(-u*1.7)+.18*np.sin(2*np.pi*f*3*u)*np.exp(-u*5))*(1-np.exp(-u*300))
-    # music: warm electric keys at 72 bpm, soft pad and a round bass
-    bt=60/72;ch=[(50,57,61,64,66),(47,54,57,61,64),(43,50,54,57,61),(45,52,57,59,64)];bar=4*bt
+    # music: warm electric keys at 80 bpm, soft pad and a round bass
+    K=1-(ST.get('speed',.93)-.93)*.625;bt=60/80;ch=[(50,57,61,64,66),(47,54,57,61,64),(43,50,54,57,61),(45,52,57,59,64)];bar=4*bt
     for b in range(int(D/bar)+1):
         c=ch[b%4];s0=b*bar;lift=1+.35*(s0>D*.80)
         for m in c[1:]:
@@ -45,19 +45,19 @@ def make(ST,LN):
         while x<b: add(thump(),x,g);add(thump(),x+.20,g*.6);x+=1.12
     beats(.4,2.2,.16)
     if 'leak' in first:
-        a=first['leak'][0][0]-.3
+        a=first['leak'][0][0]-K*.3
         for j in range(12): add(brick(),a+.04+j*.055,.05,.3+.04*j)
         add(whoosh(1.4),a+1.6,.05)
-    if 'gaze' in first: add(pop(620),first['gaze'][0][0]+1.40,.10,.7);beats(first['gaze'][1][0]+1.9,first['gaze'][1][1],.15)
+    if 'gaze' in first: add(pop(620),first['gaze'][0][0]+K*1.40,.10,.7);beats(first['gaze'][1][0]+K*1.9,first['gaze'][1][1],.15)
     if 'near' in first:
-        for d_ in(.45,1.55,3.05): add(brick(),first['near'][1][0]+d_,.10,.6)
-    if 'mirror' in first: add(pop(520),first['mirror'][1][0]+.3,.05,.3);add(pop(520),first['mirror'][1][0]+.72,.05,.7);add(chime(88),first['mirror'][1][0]+2.3,.02,.3);add(chime(88),first['mirror'][1][0]+2.72,.02,.7)
-    if 'words' in first: add(pop(330),first['words'][1][0]+.62,.08,.6);add(pop(560),first['words'][1][0]+2.1,.11,.55);add(chime(90),first['words'][2][0]+.3,.04,.6)
+        for d_ in(.45,1.55,3.05): add(brick(),first['near'][1][0]+K*d_,.10,.6)
+    if 'mirror' in first: add(pop(520),first['mirror'][1][0]+K*.3,.05,.3);add(pop(520),first['mirror'][1][0]+K*.72,.05,.7);add(chime(88),first['mirror'][1][0]+K*2.3,.02,.3);add(chime(88),first['mirror'][1][0]+K*2.72,.02,.7)
+    if 'words' in first: add(pop(330),first['words'][1][0]+K*.62,.08,.6);add(pop(560),first['words'][1][0]+K*2.1,.11,.55);add(chime(90),first['words'][2][0]+K*.3,.04,.6)
     if 'wall' in first:
-        a=first['wall'][0][0]+1.0
+        a=first['wall'][0][0]+K*1.0
         for j in range(12): add(brick(),a+.1+j*.055,.085,.5)
-        beats(first['wall'][1][0]+1.6,first['wall'][1][1]+.4,.24)
-    if 'crowd' in first: add(chime(81),first['crowd'][1][0]+2.2,.07);add(chime(86),first['crowd'][1][0]+2.45,.05,.7)
-    if 'sign' in first: add(chime(78),first['sign'][0][0]-.1,.05,.4);add(pop(520),first['sign'][2][0]+.74,.12)
+        beats(first['wall'][1][0]+K*1.6,first['wall'][1][1]+K*.4,.24)
+    if 'crowd' in first: add(chime(81),first['crowd'][1][0]+K*2.2,.07);add(chime(86),first['crowd'][1][0]+K*2.45,.05,.7)
+    if 'sign' in first: add(chime(78),first['sign'][0][0]-K*.1,.05,.4);add(pop(520),first['sign'][2][0]+K*.74,.12)
     ir=rg.normal(0,1,(int(1.9*SR),2))*np.exp(-np.arange(int(1.9*SR))/SR*3.2)[:,None];ir/=np.sqrt((ir**2).sum(0));m=np.stack([L,R],1);m=m*.8+.33*np.stack([fftconvolve(m[:,i],ir[:,i])[:N] for i in(0,1)],1)
     e=np.convolve(abs(v),np.ones(9600)/9600,'same');duck=1-.42*np.clip(e/.06,0,1);x=v[:,None]*.80+.022*np.stack([fftconvolve(v,ir[:,i])[:N] for i in(0,1)],1)+m*.95*duck[:,None];x*=(np.clip((D-tt)/.9,0,1)*np.clip(tt/.02,0,1))[:,None];sf.write('mix.wav',x/abs(x).max()*.9,SR);print('length %.1f s'%D,'music/voice rms',round(float(np.sqrt((m**2).mean())/np.sqrt((v**2).mean())),3))

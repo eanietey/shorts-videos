@@ -256,7 +256,8 @@ def gaze(c,u,t,at,d):
     a=person(c,262,GY,650,A,t,look=mix(-.35,.9,up)*(1-again*.9)-again*.35,lookv=mix(.9,-.05,up)*(1-again)+again*.8,smile=.15+.2*up,tilt=mix(.10,0,up),hl=(.05,.21),hr=(.135,.185),bl=1,br=1)
     # a small book in A's hands
     bx,by=262+92,a['sh'][1]+.185*650;c.save();c.translate(bx,by);c.rotate(-.12);rr(c,-58,-46,54,84,6);c.set_source_rgb(.93,.86,.74);c.fill();rr(c,-2,-46,54,84,6);c.set_source_rgb(.99,.94,.84);c.fill();c.restore()
-    b=person(c,820,GY,650,B,t,look=lk,lookv=-.35*sn*(1-again),smile=.30-.25*sn*(1-again),blush=ss(aw-.2,aw+.4,u),mouth_o=0,tilt=.03+.05*sn,hl=(-.02,.28),hr=mix((.08,.33),(.055,-.085),sn*(1-again)),br=mix(-1.0,1.0,sn*(1-again)))
+    sm=ss(at(2)-.15,at(2)+.45,u)
+    b=person(c,820,GY,650,B,t,look=lk,lookv=-.35*sn*(1-again),smile=mix(.30-.25*sn*(1-again),.55,sm),blush=ss(aw-.2,aw+.4,u),mouth_o=0,tilt=.03+.05*sn,hl=(-.02,.28),hr=mix((.08,.33),(.055,-.085),sn*(1-again)*(1-sm)),br=mix(-1.0,1.0,sn*(1-again)*(1-sm)))
     v=ss(.05,.5,u)*(1-sn)+again*.9   # the look itself, as a beam of light
     if v>.02:
         ex,ey=b['head'][0]-34,b['head'][1]+8;tx,ty=a['head'][0]+60,a['head'][1]+10;g=C.LinearGradient(ex,ey,tx,ty);g.add_color_stop_rgba(0,*GOLD,.62*v);g.add_color_stop_rgba(1,*GOLD,.16*v);c.set_source(g);c.new_path();c.move_to(ex,ey-8);c.line_to(tx,ty-92);c.line_to(tx,ty+92);c.line_to(ex,ey+8);c.close_path();c.fill()
@@ -376,7 +377,8 @@ def sign(c,u,t,at,d):   # the same ending on every film
         c.save();c.translate(540,1452);c.scale(max(.02,e*pr),max(.02,e*pr));rr(c,-205,-52,410,104,52);c.set_source_rgba(*mix(CREAM,(.26,.13,.27),on),1);c.fill();txt(c,'Following' if on>.5 else 'Follow for more',0,17,48,mix((.26,.13,.27),CREAM,on),1,'Uns Sans');c.restore()
 SC['sign']=sign
 # ---------------------------------------------------------------- story and timing
-SP=os.environ.get('STORY',HERE+'/stories/001_five_signs.json');ST=json.load(open(SP));LN=[(i,l) for i,s in enumerate(ST['scenes']) for l in s['lines']]
+SP=os.environ.get('STORY',HERE+'/stories/001_five_signs.json');ST=json.load(open(SP));K=1-(ST.get('speed',.93)-.93)*.625   # a faster voice makes every gesture faster too
+LN=[(i,l) for i,s in enumerate(ST['scenes']) for l in s['lines']]
 def load():
     global T,END,CUT,AT,CAP,NB
     j=json.load(open('t.json'));T=j['T'];END=j['end'];CUT=[];n=0;AT=[]
@@ -430,8 +432,8 @@ def frame(n,ui=1):
     key=lambda i:SKY[sc[i]['type']]
     cs=[list(q) for q in key(k)]
     warm=0
-    if sc[k]['type']=='crowd': o=AT[k](1)+2.15;warm=ss(o,o+.7,u);cs=[mix(tuple(p),tuple(q),warm*.85) for p,q in zip(cs,SKY['sign'])]
-    if sc[k]['type']=='wall': o=AT[k](1)+1.35;warm=ss(o,o+1.3,u);cs=[mix(tuple(p),tuple(q),warm*.55) for p,q in zip(cs,SKY['words'])]
+    if sc[k]['type']=='crowd': o=AT[k](1)+2.15*K;warm=ss(o,o+.7,u);cs=[mix(tuple(p),tuple(q),warm*.85) for p,q in zip(cs,SKY['sign'])]
+    if sc[k]['type']=='wall': o=AT[k](1)+1.35*K;warm=ss(o,o+1.3,u);cs=[mix(tuple(p),tuple(q),warm*.55) for p,q in zip(cs,SKY['words'])]
     if e<1:
         pv=key(k-1)
         if sc[k-1]['type']=='crowd': pv=[mix(p,q,.85) for p,q in zip(pv,SKY['sign'])]
@@ -440,7 +442,7 @@ def frame(n,ui=1):
     g=np.repeat((sky(cs)*255)[:,None,:].astype(np.float32),W,1)+GR[n%4];buf=np.dstack([np.clip(g,0,255).astype(np.uint8),np.full((H,W),255,np.uint8)]).copy()
     s=C.ImageSurface.create_for_data(memoryview(buf).cast('B'),C.FORMAT_RGB24,W,H) if False else C.ImageSurface(C.FORMAT_RGB24,W,H);np.frombuffer(s.get_data(),np.uint8).reshape(H,W,4)[:]=buf;s.mark_dirty();c=C.Context(s)
     def draw(i,a,dx=0,dy=0,z=1):
-        c.save();c.push_group();c.translate(540+dx,960+dy);d=CUT[i+1]-CUT[i];uu=t-CUT[i];q=z*(1+.022*uu/max(1,d)*(sc[i]['type']!='sign'));c.scale(q,q);c.translate(-540,-960);Z=1.10 if sc[i]['type'] in('hook','gaze','mirror','words','wall') else 1.0;c.translate(540,GY);c.scale(Z,Z);c.translate(-540,-GY);SC[sc[i]['type']](c,uu,t,AT[i],d);c.pop_group_to_source();c.paint_with_alpha(a);c.restore()
+        c.save();c.push_group();c.translate(540+dx,960+dy);d=CUT[i+1]-CUT[i];uu=t-CUT[i];q=z*(1+.022*uu/max(1,d)*(sc[i]['type']!='sign'));c.scale(q,q);c.translate(-540,-960);Z=1.10 if sc[i]['type'] in('hook','gaze','mirror','words','wall') else 1.0;c.translate(540,GY);c.scale(Z,Z);c.translate(-540,-GY);SC[sc[i]['type']](c,uu/K,t,lambda q:AT[i](q)/K,d/K);c.pop_group_to_source();c.paint_with_alpha(a);c.restore()
     if e<1:
         m=k%3
         if m==0: draw(k-1,1-ss(0,.7,e),0,0,1+.35*e);draw(k,ss(.3,1,e),0,0,.82+.18*e)
