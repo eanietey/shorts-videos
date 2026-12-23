@@ -9,8 +9,8 @@ def back(a,b,x):
     u=min(1,max(0,(x-a)/(b-a)));return 1+2.4*(u-1)**3+1.4*(u-1)**2
 mix=lambda a,b,u:tuple(p+(q-p)*u for p,q in zip(a,b)) if isinstance(a,tuple) else a+(b-a)*u
 GOLD=(1.0,.80,.44); CREAM=(1.0,.965,.91); INK=(.09,.08,.15)
-A=dict(col=(.96,.47,.40),dk=(.72,.28,.27),skin=(.97,.79,.66),hair=(.23,.12,.14),h='bob',key='a')
-B=dict(col=(.47,.60,.98),dk=(.28,.37,.72),skin=(.66,.45,.34),hair=(.10,.08,.12),h='tuft',key='b')
+A=dict(col=(.96,.47,.40),dk=(.72,.28,.27),skin=(.97,.79,.66),hair=(.30,.13,.12),h='bob',key='a',sheen=(.86,.48,.34),eye=(.36,.52,.38),shoe=(.99,.80,.52))
+B=dict(col=(.47,.60,.98),dk=(.28,.37,.72),skin=(.66,.45,.34),hair=(.10,.08,.12),h='tuft',key='b',sheen=(.55,.45,.55),eye=(.40,.24,.14),pants=(.25,.28,.50),tee=(.97,.94,.90),shoe=(.82,.84,.95))
 G=lambda i:dict(col=[(.56,.58,.68),(.50,.53,.64),(.61,.62,.71)][i%3],dk=(.36,.38,.48),skin=[(.72,.72,.79),(.66,.66,.74),(.76,.75,.81)][i%3],hair=(.30,.31,.40),h=['bob','tuft','cap'][i%3],key='g%d'%i)
 SKY={'hook':((.075,.07,.20),(.33,.19,.42),(.93,.50,.42)),'leak':((.05,.05,.15),(.13,.12,.32),(.30,.20,.45)),'gaze':((.04,.15,.24),(.08,.31,.40),(.42,.56,.52)),'near':((.13,.09,.27),(.36,.20,.46),(.83,.47,.50)),'mirror':((.04,.10,.27),(.13,.25,.52),(.46,.53,.80)),'words':((.16,.07,.16),(.46,.18,.26),(.95,.56,.36)),'wall':((.03,.05,.13),(.09,.13,.27),(.20,.24,.42)),'crowd':((.10,.10,.17),(.23,.23,.35),(.42,.40,.52)),'sign':((.17,.11,.31),(.62,.31,.44),(1.0,.70,.48))}
 # ---------------------------------------------------------------- drawing helpers
@@ -51,50 +51,124 @@ def ik(p,q,l,bend):
 def limb(c,p,q,l,bend,w,col):
     m,e=ik(p,q,l,bend);k=(2*m[0]-(p[0]+e[0])/2,2*m[1]-(p[1]+e[1])/2);k=mix(m,k,.62)
     c.new_path();c.move_to(*p);c.curve_to(p[0]+(k[0]-p[0])*.67,p[1]+(k[1]-p[1])*.67,e[0]+(k[0]-e[0])*.67,e[1]+(k[1]-e[1])*.67,*e);c.set_line_width(w);c.set_line_cap(1);c.set_source_rgb(*col);c.stroke();return e
+def bpts(p,q,l,bend,f=.42):   # a real elbow or knee: two straight bones with a soft corner
+    m,e=ik(p,q,l,bend);a=mix(m,p,f);b=mix(m,e,f);o=[mix(p,a,i/12) for i in range(12)]
+    for i in range(25):
+        u=i/24;o.append(tuple((1-u)**2*a[k]+2*u*(1-u)*m[k]+u*u*b[k] for k in(0,1)))
+    return o+[mix(b,e,i/12) for i in range(1,13)]
+def taper(c,o,w0,w1,col,u0=0,u1=1,wm=None):   # a limb that narrows from w0 to w1, drawn between u0 and u1 of its length
+    n=len(o)-1;L=[];R=[]
+    for i in range(int(u0*n),max(int(u0*n)+1,round(u1*n))+1):
+        a,b=o[max(0,i-1)],o[min(n,i+1)];d=math.hypot(b[0]-a[0],b[1]-a[1]) or 1;u=i/n;w=(w0+(w1-w0)*u if wm is None else (mix(w0,wm,u/.5) if u<.5 else mix(wm,w1,(u-.5)/.5)))/2;nx,ny=-(b[1]-a[1])/d*w,(b[0]-a[0])/d*w
+        L.append((o[i][0]+nx,o[i][1]+ny,w));R.append((o[i][0]-nx,o[i][1]-ny))
+    c.new_path();[c.line_to(z[0],z[1]) for z in L];[c.line_to(*z) for z in R[::-1]];c.close_path();c.set_source_rgb(*col);c.fill()
+    for i,z in((int(u0*n),L[0]),(min(n,int(u0*n)+len(L)-1),L[-1])): c.new_path();c.arc(o[i][0],o[i][1],z[2],0,7);c.fill()
 def person(c,x,gy,h,P,t,lean=0,tilt=0,look=0,lookv=0,smile=.3,brow=0,blush=0,hl=None,hr=None,fl=-.05,fr=.05,drop=0,glowh=0,sit=0,shade=0,lids=0,shadow=1,mouth_o=0,face=1,bl=1,br=-1):
     """hl/hr: hands from the shoulder, in heights (+x right, +y down). glowh: light of the heart. look -1..1. sit 0..1"""
-    r=.108*h;w=.050*h;bre=math.sin(t*1.9+x*.01)*.0035*h;col=mix(P['col'],(.10,.10,.18),shade);dk=mix(P['dk'],(.07,.07,.14),shade);sk=mix(P['skin'],(.16,.15,.24),shade*.85);hrc=mix(P['hair'],(.05,.05,.1),shade*.5)
+    F=P['h']=='bob';S=lambda q,k=1:mix(q,(.08,.08,.16),shade*k)
+    r=.096*h;w=.050*h;bre=math.sin(t*1.9+x*.01)*.0035*h;col=S(P['col']);dk=S(P['dk']);sk=S(P['skin'],.85);skd=mix(sk,(.45,.16,.16),.26);hrc=S(P['hair'],.5);hhi=mix(hrc,P.get('sheen',(.6,.6,.7)),.42);pants=S(P.get('pants',P['dk']));shoe=S(P.get('shoe',(.14,.12,.2)));tee=S(P.get('tee',(.75,.75,.8)))
     if shadow: glow(c,x+(.10*h if sit else 0),gy+4,.24*h*(1+.3*sit),(0,0,.04),.62*shadow,.14)
-    hip=(x,gy-(.405-.165*sit)*h+drop*h);nk=(hip[0]+math.sin(lean)*.335*h,hip[1]-math.cos(lean)*.335*h+bre);sh=(nk[0]-math.sin(lean)*.030*h,nk[1]+.040*h);ha=lean+tilt;hd=(nk[0]+math.sin(ha)*r*1.18,nk[1]-math.cos(ha)*r*1.18)
-    hl=hl or (-.075+.01*math.sin(t*1.3),.334);hr=hr or (.075+.01*math.sin(t*1.3+1),.334)
-    # back limbs
-    kb=1 if look<0 else -1
+    hip=(x,gy-(.405-.165*sit)*h+drop*h);nk=(hip[0]+math.sin(lean)*.335*h,hip[1]-math.cos(lean)*.335*h+bre);sh=(nk[0]-math.sin(lean)*.030*h,nk[1]+.040*h);ha=lean+tilt;hd=(nk[0]+math.sin(ha)*r*1.25,nk[1]-math.cos(ha)*r*1.25)
+    hl=hl or (-.075+.01*math.sin(t*1.3),.334);hr=hr or (.075+.01*math.sin(t*1.3+1),.334);sw=.040 if F else .055;dirx=1 if look>=0 else -1
     if sit: fl,fr=(.20,.25) if sit>0 else (fl,fr)
-    limb(c,(hip[0]-.012*h,hip[1]),(x+fl*h,gy-.018*h),.2055*h,-1 if sit else (.6 if fl<0 else -.6)*.5,w*.92,dk)
-    limb(c,(sh[0]-.030*h,sh[1]),(sh[0]+hl[0]*h,sh[1]+hl[1]*h),.170*h,bl,w*.74,dk)
-    limb(c,(hip[0]+.012*h,hip[1]),(x+fr*h,gy-.018*h),.2055*h,-1 if sit else (.6 if fr<0 else -.6)*.5,w*.92,col)
-    # torso: a soft tapered shape
-    nx,ny=math.cos(lean),math.sin(lean);a1=.050*h;a2=.036*h
-    c.new_path();c.move_to(nk[0]-nx*a1*.55,nk[1]-ny*a1*.55);c.curve_to(nk[0]-nx*a1*1.5,nk[1]+.03*h,hip[0]-nx*a2*1.3,hip[1]-.12*h,hip[0]-nx*a2,hip[1]);c.arc_negative(hip[0],hip[1],a2,math.pi+lean,lean);c.curve_to(hip[0]+nx*a2*1.3,hip[1]-.12*h,nk[0]+nx*a1*1.5,nk[1]+.03*h,nk[0]+nx*a1*.55,nk[1]+ny*a1*.55);c.close_path()
-    g=C.LinearGradient(nk[0]-a1,0,nk[0]+a1*1.2,0);g.add_color_stop_rgb(0,*mix(col,dk,.45));g.add_color_stop_rgb(1,*col);c.set_source(g);c.fill()
-    c.new_path();c.move_to(nk[0],nk[1]+.01*h);c.line_to(hd[0],hd[1]);c.set_line_width(w*.7);c.set_source_rgb(*mix(sk,INK,.18));c.stroke()
+    def arm(s,H,b,cl,sd):
+        p=(sh[0]+s*sw*h,sh[1]);q=(sh[0]+H[0]*h,sh[1]+H[1]*h);o=bpts(p,q,.170*h,b);a,e=o[-3],o[-1];an=math.atan2(e[1]-a[1],e[0]-a[0]);ks=mix(sk,skd,.55) if sd else sk
+        if F: taper(c,o,w*.62,w*.40,ks);taper(c,o,w*.80,w*.70,cl,0,.30)
+        else: taper(c,o,w*.98,w*.66,cl,0,.93)
+        c.save();c.translate(*e);c.rotate(an);k=w*(.30 if F else .37);c.new_path();c.save();c.scale(1.45,1);c.arc(.25*k,0,k,0,7);c.restore();c.set_source_rgb(*ks);c.fill();c.set_line_width(k*.62);c.set_line_cap(1);c.move_to(k*.1,-k*.45*b);c.line_to(k*.95,-k*.98*b);c.stroke();c.restore();return e
+    def leg(s,f,cl,sd):
+        q=(x+f*h,gy-.030*h);o=bpts((hip[0]+s*(.020 if F else .024)*h,hip[1]),q,.2055*h,-1 if sit else (.6 if f<0 else -.6)*.35,.40);e=o[-1];d=dirx if not sit else 1
+        if F: taper(c,o,w*.98,w*.40,mix(sk,skd,.6) if sd else sk,wm=w*.66)
+        else: taper(c,o,w*1.16,w*.74,cl,wm=w*.96)
+        sc=mix(shoe,INK,.25) if sd else shoe;c.save();c.translate(e[0],gy);c.scale(d*h,h);c.new_path()
+        if F: c.move_to(-.022,-.040);c.curve_to(-.026,-.02,-.024,-.006,-.022,0);c.line_to(-.014,0);c.line_to(-.010,-.014);c.curve_to(.010,-.004,.020,0,.052,0);c.curve_to(.056,-.012,.030,-.018,.014,-.034);c.curve_to(.002,-.024,-.012,-.026,-.022,-.040)
+        else: c.move_to(-.022,-.036);c.line_to(-.024,0);c.line_to(.058,0);c.curve_to(.062,-.020,.034,-.022,.018,-.036)
+        c.close_path();c.set_source_rgb(*sc);c.fill()
+        if not F: c.rectangle(-.024,-.006,.083,.007);c.set_source_rgb(*S((.93,.92,.95)));c.fill()
+        c.restore();return o
+    # hair that falls behind the back
+    sway=math.sin(t*1.5+x*.01)*.07
+    if F:
+        c.save();c.translate(*hd);c.rotate(ha*.6);c.scale(r,r);c.new_path();c.move_to(0,-1.24);c.curve_to(1.05,-1.26,1.36,-.45,1.24,.35);c.curve_to(1.16,.95,1.50,1.45,1.28+sway,2.10);c.curve_to(1.20+sway,2.55,.75+sway,2.72,.45+sway,2.50);c.curve_to(.2,2.3,-.2,2.3,-.45+sway,2.55);c.curve_to(-.85+sway,2.78,-1.32+sway,2.50,-1.32+sway,2.02);c.curve_to(-1.46,1.45,-1.12,.95,-1.24,.35);c.curve_to(-1.36,-.45,-1.05,-1.26,0,-1.24);c.close_path();g=C.LinearGradient(0,-1,0,2.6);g.add_color_stop_rgb(0,*hrc);g.add_color_stop_rgb(.55,*mix(hrc,hhi,.35));g.add_color_stop_rgb(1,*mix(hrc,hhi,.75));c.set_source(g);c.fill();c.restore()
+    leg(-1,fl,mix(pants,INK,.28),1);arm(-1,hl,bl,dk,1);o=leg(1,fr,pants,0)
+    # neck, then clothes
+    c.new_path();c.move_to(nk[0]+.0*h,nk[1]+.035*h);c.line_to(*hd);c.set_line_width(w*(.62 if F else .86));c.set_line_cap(1);c.set_source_rgb(*skd);c.stroke()
+    c.save();c.translate(*hip);c.rotate(lean);c.scale(h,h);T=-.335-bre/h*-1
+    if F:
+        c.new_path();c.move_to(-.020,T+.022);c.curve_to(-.046,T+.024,-.052,T+.050,-.047,T+.085);c.curve_to(-.050,T+.12,-.034,-.165,-.029,-.140);c.curve_to(-.030,-.09,-.050,-.05,-.052,0)
+        if sit<=.5: c.restore();c.save();fw=math.sin(t*1.6+x*.01)*.004;yb=(gy-hip[1])/h-.185;c.translate(*hip);c.scale(h,h);c.curve_to(-.062,.06,-.076,yb*.7,-.086+fw+min(0,fl+.05)*.4,yb);c.curve_to(-.04,yb+.014,.04,yb+.014,.086+fw+max(0,fr-.05)*.4,yb);c.curve_to(.076,yb*.7,.062,.06,.052,0)
+        else: c.curve_to(-.04,.035,.04,.035,.052,0)
+        c.restore();c.save();c.translate(*hip);c.rotate(lean);c.scale(h,h)
+        c.curve_to(.050,-.05,.030,-.09,.029,-.140);c.curve_to(.034,-.165,.050,T+.12,.047,T+.085);c.curve_to(.052,T+.050,.046,T+.024,.020,T+.022);c.curve_to(.012,T+.062,-.012,T+.062,-.020,T+.022);c.close_path()
+        g=C.LinearGradient(-.07,0,.08,0);g.add_color_stop_rgb(0,*mix(col,dk,.75));g.add_color_stop_rgb(.55,*col);g.add_color_stop_rgb(1,*mix(col,(1,.86,.76),.22*(1-shade)));c.set_source(g);c.fill()
+        c.new_path();c.move_to(-.030,-.138);c.curve_to(-.01,-.130,.01,-.130,.030,-.138);c.set_line_width(.009);c.set_source_rgb(*mix(col,dk,.8));c.stroke()
+        c.new_path();c.move_to(-.0205,T+.018);c.curve_to(-.012,T+.063,.012,T+.063,.0205,T+.018);c.close_path();c.set_source_rgb(*mix(sk,skd,.35));c.fill()
+        if P['key']=='a': c.new_path();c.move_to(-.020,T+.020);c.curve_to(-.012,T+.050,.012,T+.050,.020,T+.020);c.set_line_width(.003);c.set_source_rgba(*S(GOLD),.95);c.stroke()
+    else:
+        def body(a=1):
+            c.new_path();c.move_to(-.022,T+.014);c.curve_to(-.050,T+.020,-.076,T+.026,-.074,T+.070);c.curve_to(-.070,T+.14,-.056,-.12,-.052,.012);c.line_to(.052,.012);c.curve_to(.056,-.12,.070,T+.14,.074,T+.070);c.curve_to(.076,T+.026,.050,T+.020,.022,T+.014);c.close_path()
+        body();g=C.LinearGradient(-.07,0,.08,0);g.add_color_stop_rgb(0,*mix(col,dk,.75));g.add_color_stop_rgb(.6,*col);g.add_color_stop_rgb(1,*mix(col,(1,1,1),.14*(1-shade)));c.set_source(g);c.fill()
+        c.save();body();c.clip();k=look*.010;c.new_path();c.move_to(-.022+k,T+.010);c.curve_to(-.020+k,T+.1,-.030+k,-.1,-.026+k,.004);c.line_to(.026+k,.004);c.curve_to(.030+k,-.1,.020+k,T+.1,.022+k,T+.010);c.close_path();c.set_source_rgb(*tee);c.fill()
+        c.new_path();c.arc(k*.6,T+.012,.021,0,3.1416);c.close_path();c.set_source_rgb(*skd);c.fill()
+        for q in(-1,1): c.new_path();c.move_to(q*.021+k,T+.008);c.line_to(q*.047+k,T+.055);c.line_to(q*.034+k,T+.066);c.line_to(q*.040+k,T+.078);c.line_to(q*.022+k,T+.150);c.close_path();c.set_source_rgb(*mix(col,dk,.55 if q>0 else .95));c.fill()
+        c.restore()
+    c.restore()
+    if F and sit>.5: n=len(o);taper(c,[(z[0],z[1]-.004*h) for z in o[:int(n*.62)]],w*1.95,w*1.55,col)
     hp=(nk[0]-math.sin(lean)*.10*h+.004*h,nk[1]+.10*h)
     if glowh>0:
-        b=1+.09*max(0,math.sin(t*5.2))**6;glow(c,*hp,.20*h*b,GOLD,.55*glowh);heart(c,hp[0],hp[1],.040*h*b,CREAM,min(1,glowh))
+        b=1+.09*max(0,math.sin(t*5.2))**6;glow(c,*hp,.20*h*b,GOLD,.55*glowh);heart(c,hp[0],hp[1],.036*h*b,CREAM if F else (1,.80,.42),min(1,glowh))
     # head
-    c.save();c.translate(*hd);c.rotate(ha*.8)
-    if P['h']=='bob':
-        c.new_path();c.arc(0,-r*.06,r*1.13,math.pi*.98,math.pi*2.02);c.curve_to(r*1.22,r*.55,r*1.10,r*1.02,r*.78,r*1.06);c.line_to(-r*.78,r*1.06);c.curve_to(-r*1.10,r*1.02,-r*1.22,r*.55,-r*1.12,-r*.02);c.close_path();c.set_source_rgb(*hrc);c.fill()
-    c.arc(0,0,r,0,7);g=C.RadialGradient(-r*.3,-r*.4,r*.1,0,0,r*1.1);g.add_color_stop_rgb(0,*mix(sk,(1,1,1),.16));g.add_color_stop_rgb(1,*mix(sk,INK,.12));c.set_source(g);c.fill()
-    lk=look*r*.34
-    if P['h']=='bob': c.save();c.arc(0,0,r*1.01,0,7);c.clip();c.new_path();c.move_to(-r*1.2,-r*.05);c.curve_to(-r*.75,-r*.42,-r*.2+lk,-r*.62,r*.15+lk,-r*.70);c.curve_to(r*.45,-r*.55,r*.85,-r*.35,r*1.2,-r*.02);c.line_to(r*1.2,-r*1.3);c.line_to(-r*1.2,-r*1.3);c.close_path();c.set_source_rgb(*hrc);c.fill();c.restore()
-    elif P['h']=='tuft': c.save();c.new_path();c.move_to(-r*1.03,-r*.02);c.curve_to(-r*1.25,-r*.9,-r*.55,-r*1.42,r*.18,-r*1.30);c.curve_to(r*.85,-r*1.38,r*1.18,-r*.75,r*1.02,-r*.10);c.curve_to(r*.85,-r*.48,r*.55,-r*.60,r*.15+lk*.6,-r*.58);c.curve_to(-r*.35,-r*.55,-r*.80,-r*.45,-r*1.03,-r*.02);c.close_path();c.set_source_rgb(*hrc);c.fill();c.restore()
-    else: c.save();c.arc(0,0,r*1.05,math.pi*1.05,math.pi*1.95);c.close_path();c.set_source_rgb(*hrc);c.fill();c.restore()
+    c.save();c.translate(*hd);c.rotate(ha*.8);c.scale(r,r);lk=look*.30;c.set_line_cap(1);c.set_line_join(1)
+    if not F:   # ear on the near side
+        c.new_path();c.save();c.translate(-dirx*.97,.12);c.scale(.17,.25);c.arc(0,0,1,0,7);c.restore();c.set_source_rgb(*mix(sk,skd,.6));c.fill()
+    def fp():
+        j=((.99,.46,.68,.86,.27),1.05) if F else ((.99,.52,.82,.92,.36),1.10);q,b=j;s=lk*.30;c.new_path();c.move_to(0,-1);c.curve_to(.62,-1,q[0],-.58,.97,-.08);c.curve_to(q[0]-.01,q[1],q[2]+s,q[3],q[4]+s,b);c.curve_to(q[4]*.5+s,b+.06,-q[4]*.5+s,b+.06,-q[4]+s,b);c.curve_to(-q[2]+s,q[3],-q[0]+.01,q[1],-.97,-.08);c.curve_to(-q[0],-.58,-.62,-1,0,-1);c.close_path()
+    fp();g=C.RadialGradient(lk*.6-.1,-.15,.1,lk*.4,0,1.25);g.add_color_stop_rgb(0,*mix(sk,(1,.95,.88),.20*(1-shade)));g.add_color_stop_rgb(.6,*sk);g.add_color_stop_rgb(1,*skd);c.set_source(g);c.fill()
+    if P['h']=='tuft':   # soft short beard line
+        c.save();fp();c.clip();c.new_path();c.move_to(-1.1,.18);c.curve_to(-.80+lk*.3,.70,-.55+lk,.80,-.40+lk*.95,.50);c.curve_to(-.15+lk,.40,.15+lk,.40,.40+lk*.95,.50);c.curve_to(.55+lk,.80,.80+lk*.3,.70,1.1,.18);c.line_to(1.1,1.3);c.line_to(-1.1,1.3);c.close_path();c.set_source_rgba(*hrc,.30);c.fill();c.restore()
     if face:
-        ik_=mix(INK,(.05,.05,.1),shade);bl=1 if ((t*.9+x*.0037)%3.1)>.13 else .08
-        ey=r*.10+lookv*r*.20;ex=r*.36
-        if blush>0:
-            for q in(-1,1): glow(c,q*r*.55+lk*1.1,r*.40,r*.34,(1,.32,.34),.72*blush)
+        ink=S((.13,.07,.10),.5);ey=.10+lookv*.08
+        cheek=.18 if F else .06
+        for q in(-1,1): glow(c,q*.54+lk*.9,.42,.36,(1,.32,.36),max(cheek*(1-shade),.62*blush))
+        bk=1 if ((t*.9+x*.0037)%3.1)>.13 else .06
         for q in(-1,1):
-            X=q*ex+lk*1.25;op=bl*(1-lids);c.save();c.translate(X,ey);c.scale(1,max(.08,op));c.arc(0,0,r*.118,0,7);c.restore();c.set_source_rgb(*ik_);c.fill()
-            if op>.5:c.arc(X+r*.04,ey-r*.045,r*.036,0,7);c.set_source_rgba(1,1,1,.9);c.fill()
-            c.new_path();c.move_to(X-r*.16,ey-r*(.30-brow*.10*q*-1)+(-q*brow*r*.07));c.line_to(X+r*.16,ey-r*.30-(-q*brow*r*.07));c.set_line_width(r*.062);c.set_line_cap(1);c.set_source_rgba(*ik_,.85);c.stroke()
-        my=r*.52+lookv*r*.08;mx=lk*1.35;mw=r*(.20+.05*abs(smile))
-        if mouth_o>0: c.save();c.translate(mx,my+r*.03);c.scale(1,1.15);c.arc(0,0,r*.10*mouth_o,0,7);c.restore();c.set_source_rgb(*ik_);c.fill()
-        else: c.new_path();c.move_to(mx-mw,my-smile*r*.06);c.curve_to(mx-mw*.45,my+smile*r*.22,mx+mw*.45,my+smile*r*.22,mx+mw,my-smile*r*.06);c.set_line_width(r*.075);c.set_source_rgb(*ik_);c.stroke()
+            far=max(0,q*look);X=q*.40+lk*1.05-q*far*.05;rx=(.215 if F else .195)*(1-.22*far);op=bk*(1-lids*.75);ry=(.165 if F else .142)*op
+            def almond(): c.new_path();c.move_to(X-rx,ey+.02);c.curve_to(X-rx*.6,ey-ry*1.35,X+rx*.6,ey-ry*1.35,X+rx,ey+.02);c.curve_to(X+rx*.55,ey+ry*1.05,X-rx*.55,ey+ry*1.05,X-rx,ey+.02);c.close_path()
+            if op>.15:
+                c.save();almond();c.set_source_rgb(*S((.99,.97,.96),.7));c.fill_preserve();c.clip();ix,iy=X+look*.085,ey+lookv*.075-.01;ir=.142 if F else .128
+                c.new_path();c.arc(ix,iy,ir,0,7);g=C.RadialGradient(ix,iy+.06,.02,ix,iy,ir);e=S(P.get('eye',(.4,.4,.5)),.5);g.add_color_stop_rgb(0,*mix(e,(1,.9,.7),.35));g.add_color_stop_rgb(.8,*e);g.add_color_stop_rgb(1,*mix(e,INK,.6));c.set_source(g);c.fill();c.arc(ix,iy,ir*.52,0,7);c.set_source_rgb(*ink);c.fill();c.arc(ix+.045,iy-.055,.040,0,7);c.set_source_rgba(1,1,1,.95);c.fill();c.arc(ix-.045,iy+.05,.018,0,7);c.set_source_rgba(1,1,1,.7);c.fill();c.restore()
+            c.new_path();c.move_to(X-rx,ey+.02);c.curve_to(X-rx*.6,ey-ry*1.35,X+rx*.6,ey-ry*1.35,X+rx,ey+.02);c.set_line_width(.062 if F else .050);c.set_source_rgb(*ink);c.stroke()
+            if F:
+                o_=X+q*rx;c.set_line_width(.040)
+                for a_,b_ in((.10,-.09),(.05,-.14)): c.new_path();c.move_to(o_-q*(.10-a_)*.7,ey-.0-ry*(.10-a_)*3.4);c.line_to(o_+q*a_*1.0,ey+b_*max(.4,op));c.stroke()
+            by=ey-(.36 if F else .32)-max(0,lookv)*-.03;iY=-brow*.12;c.new_path();c.move_to(X-q*rx*1.02,by+.05+iY);c.curve_to(X-q*rx*.3,by-.045+iY*.6,X+q*rx*.5,by-.075,X+q*rx*1.22,by+.045-iY*.3);c.set_line_width(.060 if F else .098);c.set_source_rgba(*mix(hrc,ink,.3),.92);c.stroke()
+        nx=lk*1.30;c.new_path();c.move_to(nx+dirx*.03,.26);c.curve_to(nx+dirx*.10,.36,nx+dirx*.12,.44,nx-dirx*.03,.45);c.set_line_width(.045);c.set_source_rgba(*mix(skd,(.3,.08,.1),.35),.75);c.stroke()
+        mx=lk*1.12;my=.72+lookv*.03;mw=(.24 if F else .25)+.06*abs(smile);lip=S((.83,.30,.34) if F else mix(P['skin'],(.55,.18,.20),.42));sc=smile*.16
+        if P['key'][0]=='g': lip=mix(skd,INK,.2)
+        if mouth_o>0: c.save();c.translate(mx,my);c.scale(.10*mouth_o,.12*mouth_o);c.arc(0,0,1,0,7);c.restore();c.set_source_rgb(*ink);c.fill()
+        elif smile>.40:   # an open, happy smile
+            c.new_path();c.move_to(mx-mw,my-.06);c.curve_to(mx-mw*.4,my+.01,mx+mw*.4,my+.01,mx+mw,my-.06);c.curve_to(mx+mw*.6,my+.20,mx-mw*.6,my+.20,mx-mw,my-.06);c.close_path();c.set_source_rgb(*S((.99,.97,.95),.7));c.fill_preserve();c.set_line_width(.060);c.set_source_rgb(*lip);c.stroke()
+        else:
+            yc=my-sc*.45;ym=my+sc*.55;c.new_path();c.move_to(mx-mw,yc);c.curve_to(mx-mw*.5,ym-.10,mx-.05,ym-.10,mx,ym-.065);c.curve_to(mx+.05,ym-.10,mx+mw*.5,ym-.10,mx+mw,yc);c.curve_to(mx+mw*.5,ym+.16,mx-mw*.5,ym+.16,mx-mw,yc);c.close_path();c.set_source_rgba(*lip,1 if F else .75);c.fill()
+            c.new_path();c.move_to(mx-mw,yc);c.curve_to(mx-mw*.4,ym+.03,mx+mw*.4,ym+.03,mx+mw,yc);c.set_line_width(.038);c.set_source_rgba(*mix(lip,ink,.65),.9);c.stroke()
+    # hair in front
+    if F:
+        p=.22+lk*.7
+        for q in(1,-1):
+            c.new_path();c.move_to(p,-.98);c.curve_to(p+q*.30,-1.30,q*1.10,-1.32,q*1.24,-.35);c.curve_to(q*1.32,.25,q*1.10,.65,q*1.22+sway*.5,1.25);c.curve_to(q*1.26+sway,1.75,q*1.02+sway,2.05,q*.92+sway,2.10);c.curve_to(q*.98+sway,1.70,q*.78,1.30,q*.86,.82);c.curve_to(q*.98,.40,q*.97,-.10,q*.80+lk*.12,-.34);c.curve_to(q*.62+lk*.3,-.62,p+q*.30,-.74,p,-.98);c.close_path();g=C.LinearGradient(0,-1.2,0,2.1);g.add_color_stop_rgb(0,*hrc);g.add_color_stop_rgb(.22,*mix(hrc,hhi,.55));g.add_color_stop_rgb(.40,*hrc);g.add_color_stop_rgb(1,*mix(hrc,hhi,.6));c.set_source(g);c.fill()
+            c.new_path();c.move_to(p+q*.12,-1.02);c.curve_to(q*.72,-1.06,q*1.06,-.55,q*1.10,-.05);c.curve_to(q*1.14,.45,q*.98,.8,q*1.06+sway*.6,1.35);c.set_line_width(.030);c.set_source_rgba(*hhi,.55);c.stroke()
+    elif P['h']=='tuft':
+        # a fade at the sides, soft curls on top
+        c.save();fp();c.clip();c.new_path();c.move_to(-1.1,.22);c.line_to(-.90+lk*.25,.20);c.curve_to(-.86+lk*.25,-.2,-.80+lk*.3,-.42,-.62+lk*.5,-.56);c.line_to(.62+lk*.5,-.56);c.curve_to(.80+lk*.3,-.42,.86+lk*.25,-.2,.90+lk*.25,.20);c.line_to(1.1,.22);c.line_to(1.1,-1.2);c.line_to(-1.1,-1.2);c.close_path();c.set_source_rgba(*hrc,.72);c.fill();c.restore()
+        c.set_source_rgb(*hrc);c.new_path();c.move_to(-.92,-.42);c.curve_to(-1.0,-1.0,-.5,-1.34,0,-1.32);c.curve_to(.5,-1.34,1.0,-1.0,.92,-.42);c.curve_to(.6,-.62,-.6,-.62,-.92,-.42);c.close_path();c.fill()
+        cu=[(-.86,-.62,.20),(-.76,-.92,.23),(-.48,-1.16,.25),(-.12,-1.28,.25),(.26,-1.26,.25),(.58,-1.10,.25),(.82,-.86,.22),(.90,-.58,.18),(-.62,-.62,.18),(-.34,-.68,.19),(-.04,-.70,.19),(.26,-.70,.19),(.55,-.64,.18)]
+        for a,b,s in cu: c.new_path();c.arc(a+(lk*.25 if b>-.75 else 0),b,s,0,7);c.fill()
+        c.set_line_width(.032);c.set_source_rgba(*hhi,.50)
+        for a,b,s in cu[1:7]+[(-.2,-.96,.2),(.18,-.98,.2),(.5,-.88,.18),(-.52,-.86,.18)]: c.new_path();c.arc(a,b,s*.55,3.6,5.6);c.stroke()
+    else:
+        c.new_path();c.move_to(-1.02,.05);c.curve_to(-1.18,-.85,-.60,-1.30,.05,-1.24);c.curve_to(.75,-1.30,1.16,-.80,1.02,.05);c.curve_to(.92,-.35,.70,-.50,.40+lk,-.60);c.curve_to(0+lk,-.48,-.55,-.48,-.82,-.40);c.curve_to(-.92,-.3,-.98,-.1,-1.02,.05);c.close_path();c.set_source_rgb(*hrc);c.fill()
     c.restore()
-    e=limb(c,(sh[0]+.030*h,sh[1]),(sh[0]+hr[0]*h,sh[1]+hr[1]*h),.170*h,br,w*.74,mix(col,(1,1,1),.05))
-    for z in(e,):c.arc(z[0],z[1],w*.42,0,7);c.set_source_rgb(*sk);c.fill()
+    e=arm(1,hr,br,mix(col,(1,1,1),.05*(1-shade)),0)
     return dict(heart=hp,head=hd,r=r,hand=e,handl=(sh[0]+hl[0]*h,sh[1]+hl[1]*h),sh=sh)
 def bubble(c,x,y,rows,size,fill,col,a,tail=0,face='Uns Sans',s=1):
     if a<=.01:return
