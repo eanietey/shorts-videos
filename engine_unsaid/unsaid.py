@@ -376,6 +376,7 @@ def sign(c,u,t,at,d):   # the same ending on every film
     if u>f-.05:
         c.save();c.translate(540,1452);c.scale(max(.02,e*pr),max(.02,e*pr));rr(c,-205,-52,410,104,52);c.set_source_rgba(*mix(CREAM,(.26,.13,.27),on),1);c.fill();txt(c,'Following' if on>.5 else 'Follow for more',0,17,48,mix((.26,.13,.27),CREAM,on),1,'Uns Sans');c.restore()
 SC['sign']=sign
+exec(compile(open(HERE+'/scenes_b.py').read(),'scenes_b.py','exec'))   # the wider library of scenes
 # ---------------------------------------------------------------- story and timing
 SP=os.environ.get('STORY',HERE+'/stories/001_five_signs.json');ST=json.load(open(SP));K=1-(ST.get('speed',.93)-.93)*.625   # a faster voice makes every gesture faster too
 LN=[(i,l) for i,s in enumerate(ST['scenes']) for l in s['lines']]
@@ -423,7 +424,8 @@ def beads(c,t):   # five lights on a thread: how far we are
 def title(c,t):   # the hook, readable in the very first frame
     o=1-ss(T[1][0]-.30,T[1][0]-.08,t)
     if o<=0:return
-    y=330;w=(tw(c,'5',240),);txt(c,'5 subtle signs',540,y,122,CREAM,o,sh=.4);txt(c,'someone secretly',540,y+112,92,CREAM,o,sh=.4);p=1+.02*math.sin(t*4);c.save();c.translate(540,y+232);c.scale(p,p);txt(c,'has feelings for you',0,0,98,GOLD,o,'Uns Ital',sh=.4);c.restore()
+    a_,b_,k_=ST.get('hook',['5 subtle signs','someone secretly','has feelings for you']);f=lambda x,z,q='Uns Serif':min(z,z*930/max(1,tw(c,x,z,q)))
+    y=330;txt(c,a_,540,y,f(a_,122),CREAM,o,sh=.4);txt(c,b_,540,y+112,f(b_,92),CREAM,o,sh=.4);p=1+.02*math.sin(t*4);c.save();c.translate(540,y+232);c.scale(p,p);txt(c,k_,0,0,f(k_,98,'Uns Ital'),GOLD,o,'Uns Ital',sh=.4);c.restore()
 yy=np.linspace(0,1,H)[:,None];_r=np.random.default_rng(2);GR=[_r.normal(0,1.6,(H,W,1)).astype(np.float32) for _ in range(4)]
 def sky(cs):
     a,b,d=[np.array(q[::-1]) for q in cs];u=np.where(yy<.55,yy/.55,(yy-.55)/.45);g=np.where(yy<.55,a+(b-a)*(u*u*(3-2*u)),b+(d-b)*(u*u));return g

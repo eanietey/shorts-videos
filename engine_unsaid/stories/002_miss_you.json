@@ -1,0 +1,457 @@
+{
+ "title": "5 signs someone misses you but won’t say it",
+ "speed": 1.09,
+ "hook": [
+  "5 signs",
+  "someone misses you",
+  "but won’t say it"
+ ],
+ "scenes": [
+  {
+   "type": "h_miss",
+   "lines": [
+    {
+     "t": "Five signs someone misses you, but won't say it.",
+     "cap": [],
+     "pause": 0.3
+    },
+    {
+     "t": "The fourth one is easy to mistake for nothing.",
+     "cap": [
+      "The *fourth* one is",
+      "easy to mistake",
+      "for *nothing.*"
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "typing",
+   "lines": [
+    {
+     "t": "They type it.",
+     "cap": [
+      "They *type* it."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "They delete it.",
+     "cap": [
+      "They *delete* it."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Then they send something small instead.",
+     "cap": [
+      "Then they send",
+      "something *small* instead."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Just to see your name light up.",
+     "cap": [
+      "Just to see your",
+      "name *light* *up.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     0.2,
+     "tick",
+     0.05
+    ],
+    [
+     0,
+     0.45,
+     "tick",
+     0.05
+    ],
+    [
+     0,
+     0.7,
+     "tick",
+     0.05
+    ],
+    [
+     1,
+     0.4,
+     "tick",
+     0.05
+    ],
+    [
+     1,
+     0.7,
+     "tick",
+     0.05
+    ],
+    [
+     2,
+     0.6,
+     "whoosh",
+     0.09
+    ],
+    [
+     2,
+     0.95,
+     "pop",
+     0.1
+    ]
+   ]
+  },
+  {
+   "type": "sends",
+   "n": 1,
+   "lines": [
+    {
+     "t": "One. They send you things.",
+     "cap": [
+      "*One.* They send",
+      "you things."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "A song. A photo.",
+     "cap": [
+      "A *song.* A *photo.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "This made me think of you.",
+     "cap": [
+      "This made me",
+      "think of *you.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "What they mean is... I wish you'd seen it with me.",
+     "cap": [
+      "What they mean is…",
+      "I wish you’d seen it",
+      "*with* *me.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0,
+     "whoosh",
+     0.08
+    ],
+    [
+     1,
+     0.9,
+     "whoosh",
+     0.08
+    ],
+    [
+     2,
+     -0.05,
+     "pop",
+     0.1
+    ]
+   ]
+  },
+  {
+   "type": "photo",
+   "n": 2,
+   "lines": [
+    {
+     "t": "Two. They bring up old times.",
+     "cap": [
+      "*Two.* They bring up",
+      "*old* times."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Remember that night?",
+     "cap": [
+      "Remember *that* night?"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Part of them never left it.",
+     "cap": [
+      "Part of them",
+      "never *left* it."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "And they want to know if you're still there too.",
+     "cap": [
+      "And they want to know",
+      "if *you’re* still there too."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     0.2,
+     "low",
+     0.08
+    ],
+    [
+     2,
+     0.2,
+     "chime",
+     0.04
+    ]
+   ]
+  },
+  {
+   "type": "asks",
+   "n": 3,
+   "lines": [
+    {
+     "t": "Three. They ask your friends how you are.",
+     "cap": [
+      "*Three.* They ask",
+      "your *friends* how you are."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Casually.",
+     "cap": [
+      "*Casually.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "A little too casually.",
+     "cap": [
+      "A little *too* casually."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "They already know. They just wanted to say your name.",
+     "cap": [
+      "They already *know.*",
+      "They just wanted to",
+      "say your *name.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     0.9,
+     "pop",
+     0.1
+    ],
+    [
+     2,
+     0.1,
+     "thump",
+     0.18
+    ],
+    [
+     2,
+     0.7,
+     "thump",
+     0.18
+    ]
+   ]
+  },
+  {
+   "type": "watch",
+   "n": 4,
+   "lines": [
+    {
+     "t": "Four. They see everything you post.",
+     "cap": [
+      "*Four.* They see",
+      "*everything* you post."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "And never say a word.",
+     "cap": [
+      "And never say",
+      "a *word.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Not a like. Not a comment. Just always the first to see it.",
+     "cap": [
+      "Not a like. Not a comment.",
+      "Just always the *first*",
+      "to see it."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     1.0,
+     "tick",
+     0.05
+    ],
+    [
+     1,
+     1.2,
+     "low",
+     0.1
+    ]
+   ]
+  },
+  {
+   "type": "reason",
+   "n": 5,
+   "lines": [
+    {
+     "t": "Five. They find tiny reasons to talk.",
+     "cap": [
+      "*Five.* They find *tiny*",
+      "reasons to talk."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "A lost charger.",
+     "cap": [
+      "A lost *charger.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "A question they could have looked up in seconds.",
+     "cap": [
+      "A question they could have",
+      "looked up in *seconds.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "It was never about the egg.",
+     "cap": [
+      "It was *never*",
+      "about the egg."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     -0.1,
+     "pop",
+     0.09
+    ],
+    [
+     2,
+     0,
+     "pop",
+     0.09
+    ],
+    [
+     2,
+     1.0,
+     "chime",
+     0.04
+    ]
+   ]
+  },
+  {
+   "type": "hello",
+   "lines": [
+    {
+     "t": "Now, one sign might mean nothing.",
+     "cap": [
+      "Now, one sign might",
+      "mean *nothing.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "But in studies, people underestimated how much a simple hello is appreciated.",
+     "cap": [
+      "But in studies, people",
+      "*underestimated*",
+      "how much a *simple* *hello*",
+      "is appreciated."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "So maybe... say it first.",
+     "cap": [
+      "So maybe…",
+      "say it *first.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "They might be hoping you will.",
+     "cap": [
+      "They might be *hoping*",
+      "you will."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "src": "Liu, Rim, Min & Min, 2023",
+   "sfx": [
+    [
+     2,
+     0.0,
+     "pop",
+     0.1
+    ],
+    [
+     2,
+     0.5,
+     "whoosh",
+     0.09
+    ],
+    [
+     2,
+     1.4,
+     "chime",
+     0.07
+    ]
+   ]
+  },
+  {
+   "type": "sign",
+   "lines": [
+    {
+     "t": "Understand people.",
+     "cap": [],
+     "pause": 0.17
+    },
+    {
+     "t": "Understand yourself.",
+     "cap": [],
+     "pause": 0.24
+    },
+    {
+     "t": "Follow for more.",
+     "cap": [],
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

@@ -51,6 +51,10 @@ def make(ST,LN):
         for j in range(12): add(brick(),a+.1+j*.055,.085,.5)
         beats(first['wall'][1][0]+K*1.6,first['wall'][1][1]+K*.4,.24)
     if 'crowd' in first: add(chime(81),first['crowd'][1][0]+K*2.2,.07);add(chime(86),first['crowd'][1][0]+K*2.45,.05,.7)
+    q=0
+    for sc_ in ST['scenes']:   # small sounds written in the story: [line, seconds after it starts, kind, loudness]
+        for ln,of,kd,g_ in sc_.get('sfx',[]): add({'pop':lambda:pop(560),'low':lambda:pop(330),'chime':lambda:chime(86),'thump':thump,'knock':brick,'whoosh':lambda:whoosh(.7),'tick':lambda:pop(1200)[:3000]}[kd](),T[q+ln][0]+of*K,g_)
+        q+=len(sc_['lines'])
     if 'sign' in first: add(chime(78),first['sign'][0][0]-K*.1,.05,.4);add(pop(520),first['sign'][2][0]+K*.74,.12)
     ir=rg.normal(0,1,(int(1.9*SR),2))*np.exp(-np.arange(int(1.9*SR))/SR*3.2)[:,None];ir/=np.sqrt((ir**2).sum(0));m=np.stack([L,R],1);m=m*.8+.33*np.stack([fftconvolve(m[:,i],ir[:,i])[:N] for i in(0,1)],1)
     e=np.convolve(abs(v),np.ones(9600)/9600,'same');duck=1-.42*np.clip(e/.06,0,1);x=v[:,None]*.80+.022*np.stack([fftconvolve(v,ir[:,i])[:N] for i in(0,1)],1)+m*.95*duck[:,None];x*=(np.clip((D-tt)/.9,0,1)*np.clip(tt/.02,0,1))[:,None];sf.write('mix.wav',x/abs(x).max()*.9,SR);print('length %.1f s'%D,'music/voice rms',round(float(np.sqrt((m**2).mean())/np.sqrt((v**2).mean())),3))
