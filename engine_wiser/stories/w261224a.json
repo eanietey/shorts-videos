@@ -1,0 +1,17 @@
+{"title":"Your Favorite Memory Has Been Edited","music":"cm","scenes":[
+{"type":"photo","p":{"edit":0},"lines":[
+ {"t":"Your favorite memory has been edited.","cap":[["Your favorite memory","has been *edited.*"]],"pause":0.5},
+ {"t":"By you.","cap":[["By *you.*"]],"pause":0.7}]},
+{"type":"talk","lines":[
+ {"t":"You've told it for years. The porch. The light. The goodbye.","cap":[["You’ve told it","for *years.*"],["The porch.","The *light.*"],["The *goodbye.*"]],"pause":0.6}]},
+{"type":"grid","p":{"last":1},"source":"Bridge and Paller, Journal of Neuroscience, 2012","lines":[
+ {"t":"In a small 2012 study, people learned where pictures belonged.","cap":[["In a small","*2012* study,"],["people learned where","pictures *belonged.*"]],"pause":0.5},
+ {"t":"Later, their answers tended to fall closer to their last memory, than to the truth.","cap":[["Later, their answers","tended to fall"],["closer to their","*last* memory"],["than to the *truth.*"]],"pause":0.9}]},
+{"type":"mirror","p":{"merge":1},"lines":[
+ {"t":"So maybe you don't go back to the day.","cap":[["So maybe you don’t","go back to the *day.*"]],"pause":0.5},
+ {"t":"You go back, to the last time you went.","cap":[["You go back","to the *last time*","you went."]],"pause":0.9}]},
+{"type":"photo","p":{"worn":0},"lines":[
+ {"t":"Maybe the light was never that gold.","cap":[["Maybe the light","was never that *gold.*"]],"pause":0.5},
+ {"t":"But someone stood there, and you wanted to keep them.","cap":[["But someone","*stood* there,"],["and you wanted","to *keep* them."]],"pause":1.2}]},
+{"type":"final","p":{"invite":"Follow, if you still go back there.","obj":"person"},"lines":[
+ {"t":"A memory is a photograph you keep touching. The worn parts, are where you loved it most.","cap":[["A memory is a photograph","you keep touching.","The *worn* parts are where","you loved it most."]],"pause":0.7}]}]}
