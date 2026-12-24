@@ -1,0 +1,18 @@
+{"title":"The Apology That Never Comes","music":"fmaj","scenes":[
+{"type":"letter","lines":[
+ {"t":"You already wrote their apology.","cap":[["You already wrote","their *apology.*"]],"pause":0.45},
+ {"t":"Every word of it. They just never said it.","cap":[["*Every* word of it."],["They just never","*said* it."]],"pause":0.8}]},
+{"type":"table","p":{"on":1},"lines":[
+ {"t":"So you keep a chair for it.","cap":[["So you keep","a *chair* for it."]],"pause":0.4},
+ {"t":"You leave a light on.","cap":[["You leave","a *light* on."]],"pause":0.8}]},
+{"type":"phone","p":{"time":"21:40","msgs":[["l","1 new message"],["l","Did you get home ok?"]]},"lines":[
+ {"t":"The phone lights up, and for one second, you think it's them.","cap":[["The phone lights up,"],["and for *one* *second*","you think it’s them."]],"pause":0.6},
+ {"t":"It's someone else. Asking if you got home safe.","cap":[["It’s *someone* *else.*"],["Asking if you","got home *safe.*"]],"pause":0.9}]},
+{"type":"faces","p":{"widen":70},"lines":[
+ {"t":"Maybe they don't know what they did.","cap":[["Maybe they don’t *know*","what they did."]],"pause":0.5},
+ {"t":"Maybe they know, and can't say it.","cap":[["Maybe they know,","and *can’t* say it."]],"pause":1.1}]},
+{"type":"table","p":{"off":1},"lines":[
+ {"t":"You were waiting for them to tell you it was wrong.","cap":[["You were waiting","for *them* to tell you","it was wrong."]],"pause":0.6},
+ {"t":"But you already know it was.","cap":[["But *you* already","know it was."]],"pause":1.2}]},
+{"type":"final","p":{"invite":"Follow, if you kept a chair for it.","obj":"chairs"},"lines":[
+ {"t":"You can stop leaving the light on, and still know what they did.","cap":[["You can stop leaving","the *light* on,","and still know","what they did."]],"pause":0.7}]}]}
