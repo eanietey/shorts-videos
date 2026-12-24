@@ -377,6 +377,8 @@ def sign(c,u,t,at,d):   # the same ending on every film
         c.save();c.translate(540,1452);c.scale(max(.02,e*pr),max(.02,e*pr));rr(c,-205,-52,410,104,52);c.set_source_rgba(*mix(CREAM,(.26,.13,.27),on),1);c.fill();txt(c,'Following' if on>.5 else 'Follow for more',0,17,48,mix((.26,.13,.27),CREAM,on),1,'Uns Sans');c.restore()
 SC['sign']=sign
 exec(compile(open(HERE+'/scenes_b.py').read(),'scenes_b.py','exec'))   # the wider library of scenes
+PAPERLOOK=os.environ.get('STYLE','paper')!='night'
+if PAPERLOOK: exec(compile(open(HERE+'/paper.py').read(),'paper.py','exec'))   # the stick couple on white paper
 if os.path.exists('custom.py'): exec(compile(open('custom.py').read(),'custom.py','exec'))   # new scenes drawn for this film only
 # ---------------------------------------------------------------- story and timing
 SP=os.environ.get('STORY',HERE+'/stories/001_five_signs.json');ST=json.load(open(SP));K=1-(ST.get('speed',.93)-.93)*.625   # a faster voice makes every gesture faster too
@@ -428,8 +430,9 @@ def title(c,t):   # the hook, readable in the very first frame
     a_,b_,k_=ST.get('hook',['5 subtle signs','someone secretly','has feelings for you']);f=lambda x,z,q='Uns Serif':min(z,z*930/max(1,tw(c,x,z,q)))
     y=330;txt(c,a_,540,y,f(a_,122),CREAM,o,sh=.4);txt(c,b_,540,y+112,f(b_,92),CREAM,o,sh=.4);p=1+.02*math.sin(t*4);c.save();c.translate(540,y+232);c.scale(p,p);txt(c,k_,0,0,f(k_,98,'Uns Ital'),GOLD,o,'Uns Ital',sh=.4);c.restore()
 yy=np.linspace(0,1,H)[:,None];_r=np.random.default_rng(2);GR=[_r.normal(0,1.6,(H,W,1)).astype(np.float32) for _ in range(4)]
-def sky(cs):
+def sky_(cs):
     a,b,d=[np.array(q[::-1]) for q in cs];u=np.where(yy<.55,yy/.55,(yy-.55)/.45);g=np.where(yy<.55,a+(b-a)*(u*u*(3-2*u)),b+(d-b)*(u*u));return g
+if not PAPERLOOK: sky=sky_
 def frame(n,ui=1):
     t=n/FPS;k=max(i for i in range(len(ST['scenes'])) if t>=CUT[i]);sc=ST['scenes'];u=t-CUT[k];X=.42;e=ss(0,X,u) if k else 1
     key=lambda i:SKY[sc[i]['type']]
@@ -442,8 +445,9 @@ def frame(n,ui=1):
         if sc[k-1]['type']=='crowd': pv=[mix(p,q,.85) for p,q in zip(pv,SKY['sign'])]
         if sc[k-1]['type']=='wall': pv=[mix(p,q,.55) for p,q in zip(pv,SKY['words'])]
         cs=[mix(tuple(p),tuple(q),e) for p,q in zip(pv,cs)]
-    g=np.repeat((sky(cs)*255)[:,None,:].astype(np.float32),W,1)+GR[n%4];buf=np.dstack([np.clip(g,0,255).astype(np.uint8),np.full((H,W),255,np.uint8)]).copy()
+    g=np.repeat((sky(cs)*255)[:,None,:].astype(np.float32),W,1)+(0 if PAPERLOOK else GR[n%4]);buf=np.dstack([np.clip(g,0,255).astype(np.uint8),np.full((H,W),255,np.uint8)]).copy()
     s=C.ImageSurface.create_for_data(memoryview(buf).cast('B'),C.FORMAT_RGB24,W,H) if False else C.ImageSurface(C.FORMAT_RGB24,W,H);np.frombuffer(s.get_data(),np.uint8).reshape(H,W,4)[:]=buf;s.mark_dirty();c=C.Context(s)
+    if PAPERLOOK: c=Ink(c)
     def draw(i,a,dx=0,dy=0,z=1):
         c.save();c.push_group();c.translate(540+dx,960+dy);d=CUT[i+1]-CUT[i];uu=t-CUT[i];q=z*(1+.022*uu/max(1,d)*(sc[i]['type']!='sign'));c.scale(q,q);c.translate(-540,-960);Z=1.10 if sc[i]['type'] in('hook','gaze','mirror','words','wall') else 1.0;c.translate(540,GY);c.scale(Z,Z);c.translate(-540,-GY);SC[sc[i]['type']](c,uu/K,t,lambda q:AT[i](q)/K,d/K);c.pop_group_to_source();c.paint_with_alpha(a);c.restore()
     if e<1:
@@ -456,7 +460,7 @@ def frame(n,ui=1):
         x=(i*197+t*(7+i%5*3))%1180-50;y=(i*331-t*(16+i%4*7))%1500+140;glow(c,x,y,9+i%4*5,CREAM,.20+.14*math.sin(t*1.1+i))
     if sc[k].get('src') and ui: txt(c,sc[k]['src'],540,1512 if sc[k]['type']=='near' else 1470,30,CREAM,.62*ss(.5,1,u)*(1-(ss(AT[k](1)-.3,AT[k](1),u) if sc[k]['type'] in('gaze','mirror') else ss(CUT[k+1]-.3,CUT[k+1],t))),'Uns Sans')
     if ui: title(c,t);beads(c,t);caption(c,t)
-    s.flush();r=np.frombuffer(s.get_data(),np.uint8).reshape(H,W,4)[:,:,:3];fd=1-ss(END-.35,END-.02,t);return (r*fd).astype(np.uint8) if fd<1 else r.copy()
+    s.flush();r=np.frombuffer(s.get_data(),np.uint8).reshape(H,W,4)[:,:,:3];fd=1-ss(END-.35,END-.02,t);return ((255-(255-r)*fd) if PAPERLOOK else r*fd).astype(np.uint8) if fd<1 else r.copy()
 def part(a,b,out):
     p=subprocess.Popen(['ffmpeg','-nostdin','-loglevel','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s','1080x1920','-r','30','-i','-','-c:v','libx264','-crf','15','-preset','ultrafast','-pix_fmt','yuv420p',out],stdin=subprocess.PIPE)
     for n in range(a,b): p.stdin.write(frame(n).tobytes())

@@ -28,9 +28,13 @@ The hook is the first two lines plus the first picture. Most people decide withi
 - Never teach tricks to manipulate, test, follow or check up on someone. Never treat jealousy or control as love. No diagnosis words (narcissist, toxic, avoidant, bipolar). No revenge, no "make them regret". No sex, nothing about minors. No self-harm, suicide, abuse or violence as a topic. Nobody is told to leave or stay.
 - Signs work for any gender. Say "someone", "they". Never copy another creator's script, list, characters or layout; learn topics only.
 
-## Look
-- Two recurring people: A (long auburn hair, coral dress) and B (dark curls, short beard, blue jacket); F is A's friend (black hair, green dress); G(i) are grey strangers. Real bodies and faces, never stick-like. Never redesign them.
-- The glowing gold thread between hearts, hearts as light, a dusk gradient per scene that fits the feeling, five lights counting the signs. Objects act out the feeling.
+## Look (the owner's choice, 2026-12-24: every film from un006 on)
+- Stick people on white paper: ink lines, white, light grey and ONE pale colour (rose). Nothing else. No dark backgrounds, no gradients, no glow, no second colour. The engine does this by itself (paper.py): scenes are drawn with the usual helpers and colours, and every colour is turned into ink, white, light grey or rose. Never switch it off (STYLE=night is the old look, kept only in case the owner asks for it back).
+- Two recurring people: A, the woman (long straight hair, rose dress) and B, the man (short hair, no clothes drawn). F is A's friend (bun, grey dress); G(i) are grey strangers. Plain hair, nothing odd. Never redesign them. It must be clear at a glance who is the woman and who is the man.
+- Hands and arms look normal: they hang down at rest, and lift only to hold, give, point or touch something. No hands on hips by accident, no crossed or twisted arms, no elbow pointing up.
+- People are whole and medium-sized (h about 600 to 700), never filling the screen. One or two clear props per scene, lots of white space.
+- Colour rule when you draw: warm light colours (red, coral, orange, gold) become rose, use them for the one thing that matters in the scene; pale neutral colours become white with an ink outline; middle colours become white or light grey; very dark ones become ink. Things told apart only by colour will look the same: tell them apart by shape. Words on a picture are always ink or rose, so put them on light shapes, never on dark ones.
+- The thin rose thread between two hearts, small hearts on the chest, five beads counting the signs. Objects act out the feeling.
 - First frame: the whole promise readable, faces visible, something already moving.
 - Text and buttons between y 180 and 1520. Captions sit at y 372 and 472: keep pictures below y 520.
 
