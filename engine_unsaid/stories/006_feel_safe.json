@@ -1,0 +1,385 @@
+{
+ "title": "They’re not bored of you. They feel safe. 5 signs",
+ "speed": 1.09,
+ "hook": [
+  "They’re not",
+  "bored of you.",
+  "They feel safe."
+ ],
+ "scenes": [
+  {
+   "type": "h_safe",
+   "lines": [
+    {
+     "t": "They're not bored of you. They feel safe.",
+     "cap": [],
+     "pause": 0.3
+    },
+    {
+     "t": "Five signs. And the last one sounds like an argument.",
+     "cap": [
+      "Five signs.",
+      "And the last one sounds",
+      "like an *argument.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     0.05,
+     "low",
+     0.12
+    ],
+    [
+     0,
+     0.8,
+     "thump",
+     0.08
+    ],
+    [
+     1,
+     0.3,
+     "whoosh",
+     0.05
+    ]
+   ]
+  },
+  {
+   "type": "drive",
+   "n": 1,
+   "lines": [
+    {
+     "t": "One. The silence gets easy.",
+     "cap": [
+      "*One.* The *silence*",
+      "gets easy."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "A long drive. No radio. And nobody rushes to fill it.",
+     "cap": [
+      "A long drive. No radio.",
+      "And *nobody* rushes",
+      "to fill it."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "In four studies, couples felt closer in silences they actually enjoyed.",
+     "cap": [
+      "In four studies, couples",
+      "felt *closer* in silences",
+      "they actually enjoyed."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You didn't run out of words. You just don't need them.",
+     "cap": [
+      "You didn’t run out of words.",
+      "You just don’t *need* them."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "src": "Weinstein et al., 2024",
+   "sfx": [
+    [
+     0,
+     0.2,
+     "low",
+     0.06
+    ]
+   ]
+  },
+  {
+   "type": "receipt",
+   "n": 2,
+   "lines": [
+    {
+     "t": "Two. They tell you boring things.",
+     "cap": [
+      "*Two.* They tell you",
+      "*boring* things."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "The late bus. The missing sock. A sandwich that was... fine.",
+     "cap": [
+      "The late bus.",
+      "The missing sock.",
+      "A sandwich that was… *fine.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You don't show the boring parts to someone you're trying to impress.",
+     "cap": [
+      "You don’t show the boring",
+      "parts to someone you’re",
+      "trying to *impress.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     0.6,
+     "tick",
+     0.05
+    ],
+    [
+     1,
+     0.2,
+     "tick",
+     0.06
+    ],
+    [
+     1,
+     1.1,
+     "tick",
+     0.06
+    ],
+    [
+     1,
+     2.0,
+     "tick",
+     0.06
+    ],
+    [
+     2,
+     0.2,
+     "chime",
+     0.05
+    ]
+   ]
+  },
+  {
+   "type": "mess",
+   "n": 3,
+   "lines": [
+    {
+     "t": "Three. They stop tidying up for you.",
+     "cap": [
+      "*Three.* They stop",
+      "*tidying* *up* for you."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "The laundry stays on the chair. The hair does what it wants.",
+     "cap": [
+      "The *laundry* stays",
+      "on the chair. The *hair*",
+      "does what it wants."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "They didn't stop caring. They stopped hiding.",
+     "cap": [
+      "They didn’t stop caring.",
+      "They stopped *hiding.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     0.7,
+     "whoosh",
+     0.07
+    ],
+    [
+     1,
+     0.5,
+     "thump",
+     0.05
+    ],
+    [
+     1,
+     1.0,
+     "thump",
+     0.05
+    ]
+   ]
+  },
+  {
+   "type": "lift",
+   "n": 4,
+   "lines": [
+    {
+     "t": "Four. They ask you for help.",
+     "cap": [
+      "*Four.* They ask you",
+      "for *help.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Not, I'm fine. Just, can you take the other end?",
+     "cap": [
+      "Not, *I’m* *fine.* Just, can",
+      "you take the *other* *end?*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "It can feel awkward. But in studies, others saw it more kindly than we do.",
+     "cap": [
+      "It can feel awkward.",
+      "But in studies, others saw",
+      "it more *kindly*",
+      "than we do."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "src": "Bruk, Scholl & Bless, 2018",
+   "sfx": [
+    [
+     1,
+     2.2,
+     "thump",
+     0.07
+    ],
+    [
+     2,
+     1.8,
+     "chime",
+     0.05
+    ]
+   ]
+  },
+  {
+   "type": "film",
+   "n": 5,
+   "lines": [
+    {
+     "t": "Five. They disagree with you. Out loud.",
+     "cap": [
+      "*Five.* They *disagree*",
+      "with you. Out loud."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "That film was terrible. And then they pass you the popcorn.",
+     "cap": [
+      "That film was terrible.",
+      "And then they pass you",
+      "the *popcorn.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "It sounds like an argument. It means, I know you'll still be here.",
+     "cap": [
+      "It sounds like an argument.",
+      "It means, I know",
+      "you’ll *still* be here."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     0.6,
+     "pop",
+     0.07
+    ],
+    [
+     1,
+     0.05,
+     "pop",
+     0.07
+    ],
+    [
+     2,
+     1.4,
+     "chime",
+     0.06
+    ]
+   ]
+  },
+  {
+   "type": "mask",
+   "lines": [
+    {
+     "t": "One sign can just mean a long day.",
+     "cap": [
+      "*One* sign can just",
+      "mean a long day."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "But holding up your best face is heavy. With you, maybe they put it down.",
+     "cap": [
+      "But holding up your *best*",
+      "face is heavy. With you,",
+      "maybe they *put* *it* *down.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "So don't ask them to sparkle.",
+     "cap": [
+      "So don’t ask them",
+      "to *sparkle.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Just say it. You can be boring here.",
+     "cap": [
+      "Just say it. You can",
+      "be *boring* here."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     3.0,
+     "low",
+     0.09
+    ],
+    [
+     3,
+     0.9,
+     "chime",
+     0.08
+    ]
+   ]
+  },
+  {
+   "type": "sign",
+   "lines": [
+    {
+     "t": "Understand people.",
+     "cap": [],
+     "pause": 0.17
+    },
+    {
+     "t": "Understand yourself.",
+     "cap": [],
+     "pause": 0.24
+    },
+    {
+     "t": "Follow for more.",
+     "cap": [],
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
