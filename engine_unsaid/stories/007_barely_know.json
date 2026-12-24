@@ -1,0 +1,368 @@
+{
+ "title": "Why you keep thinking about someone you barely know",
+ "speed": 1.09,
+ "tune": 3,
+ "hook": [
+  "You barely know them.",
+  "So why can’t you",
+  "stop thinking?"
+ ],
+ "scenes": [
+  {
+   "type": "h_laps",
+   "lines": [
+    {
+     "t": "You barely know them. So why can't you stop thinking?",
+     "cap": [],
+     "pause": 0.3
+    },
+    {
+     "t": "The reason has less to do with them than you'd expect.",
+     "cap": [
+      "The reason has *less* to do",
+      "with *them* than you’d expect."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     0.05,
+     "tick",
+     0.08
+    ],
+    [
+     0,
+     0.6,
+     "tick",
+     0.07
+    ],
+    [
+     0,
+     1.2,
+     "tick",
+     0.07
+    ],
+    [
+     0,
+     1.8,
+     "tick",
+     0.06
+    ]
+   ]
+  },
+  {
+   "type": "replay",
+   "lines": [
+    {
+     "t": "Three minutes of talking. Three days of replaying it.",
+     "cap": [
+      "Three minutes of *talking.*",
+      "Three days of *replaying* it."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "And each time, they get a little more charming.",
+     "cap": [
+      "And each time, they get",
+      "a little more *charming.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     1.6,
+     "whoosh",
+     0.06
+    ]
+   ]
+  },
+  {
+   "type": "busleaves",
+   "n": 1,
+   "lines": [
+    {
+     "t": "One. Your mind doesn't like an unfinished story.",
+     "cap": [
+      "*One.* Your mind doesn’t like",
+      "an *unfinished* story."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "They smiled. Then the bus came.",
+     "cap": [
+      "They smiled.",
+      "Then the *bus* came."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "So your head keeps writing the next page.",
+     "cap": [
+      "So your head keeps",
+      "writing the *next* *page.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You don't only miss them. You miss the ending.",
+     "cap": [
+      "You don’t only miss them.",
+      "You miss the *ending.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     1.0,
+     "whoosh",
+     0.09
+    ],
+    [
+     2,
+     0.5,
+     "tick",
+     0.06
+    ],
+    [
+     2,
+     1.2,
+     "tick",
+     0.05
+    ]
+   ]
+  },
+  {
+   "type": "drawin",
+   "n": 2,
+   "lines": [
+    {
+     "t": "Two. You filled in the blanks.",
+     "cap": [
+      "*Two.* You filled",
+      "in the *blanks.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You know about five real things. You drew the rest yourself.",
+     "cap": [
+      "You know about *five*",
+      "real things. You *drew*",
+      "the rest yourself."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Kind. Funny. And somehow, always free on Friday.",
+     "cap": [
+      "Kind. Funny. And somehow,",
+      "always free on *Friday.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     2,
+     0.05,
+     "pop",
+     0.06
+    ],
+    [
+     2,
+     0.7,
+     "pop",
+     0.06
+    ],
+    [
+     2,
+     1.6,
+     "pop",
+     0.06
+    ]
+   ]
+  },
+  {
+   "type": "daisy",
+   "n": 3,
+   "src": "Whitchurch, Wilson & Gilbert, 2011",
+   "lines": [
+    {
+     "t": "Three. You can't tell if they like you.",
+     "cap": [
+      "*Three.* You can’t tell",
+      "if they *like* you."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "In one study, women thought most about the men whose feelings were unclear.",
+     "cap": [
+      "In one study, women",
+      "thought *most* about the men",
+      "whose feelings were *unclear.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "A clear answer lets you rest. A maybe keeps you awake.",
+     "cap": [
+      "A clear answer lets you rest.",
+      "A *maybe* keeps you awake."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     0.8,
+     "tick",
+     0.05
+    ],
+    [
+     1,
+     1.0,
+     "tick",
+     0.05
+    ],
+    [
+     2,
+     1.7,
+     "low",
+     0.08
+    ]
+   ]
+  },
+  {
+   "type": "window",
+   "n": 4,
+   "lines": [
+    {
+     "t": "And four. They woke something up.",
+     "cap": [
+      "And *four.* They woke",
+      "something *up.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You felt funny again. Noticed. New.",
+     "cap": [
+      "You felt funny again.",
+      "*Noticed.* New."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Maybe part of what you miss is you, in that moment.",
+     "cap": [
+      "Maybe part of what you",
+      "miss is *you,* in that moment."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0.1,
+     "chime",
+     0.06
+    ],
+    [
+     2,
+     0.8,
+     "low",
+     0.07
+    ]
+   ]
+  },
+  {
+   "type": "realone",
+   "lines": [
+    {
+     "t": "It might be the start of something. Or just a very good story.",
+     "cap": [
+      "It might be the *start* of",
+      "something. Or just a",
+      "very good *story.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "There's one kind way to find out.",
+     "cap": [
+      "There’s one *kind* way",
+      "to find out."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Ask them one small question. And let the real person answer.",
+     "cap": [
+      "Ask them one *small* question.",
+      "And let the *real* person answer."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "They might be even better than the one you drew.",
+     "cap": [
+      "They might be even *better*",
+      "than the one you drew."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     2,
+     0.1,
+     "pop",
+     0.08
+    ],
+    [
+     2,
+     1.7,
+     "whoosh",
+     0.07
+    ],
+    [
+     2,
+     2.2,
+     "chime",
+     0.07
+    ]
+   ]
+  },
+  {
+   "type": "sign",
+   "lines": [
+    {
+     "t": "Understand people.",
+     "cap": [],
+     "pause": 0.17
+    },
+    {
+     "t": "Understand yourself.",
+     "cap": [],
+     "pause": 0.24
+    },
+    {
+     "t": "Follow for more.",
+     "cap": [],
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

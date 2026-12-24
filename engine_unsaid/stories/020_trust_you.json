@@ -1,0 +1,338 @@
+{
+ "title": "They trust you more than they'll ever tell you",
+ "speed": 1.09,
+ "tune": 2,
+ "hook": [
+  "They trust you",
+  "more than they’ll",
+  "ever tell you."
+ ],
+ "scenes": [
+  {
+   "type": "h_trust",
+   "lines": [
+    {
+     "t": "They trust you more than they'll ever tell you.",
+     "cap": [],
+     "pause": 0.3
+    },
+    {
+     "t": "Five signs. The strongest one is a word you won't enjoy.",
+     "cap": [
+      "Five signs.",
+      "The *strongest* one is a",
+      "word you won’t *enjoy.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     0.1,
+     "whoosh",
+     0.1
+    ],
+    [
+     0,
+     1.0,
+     "thump",
+     0.1
+    ]
+   ]
+  },
+  {
+   "type": "handphone",
+   "n": 1,
+   "lines": [
+    {
+     "t": "One. They hand you their phone.",
+     "cap": [
+      "*One.* They hand you",
+      "their *phone.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Can you text my mum back? And then they walk away.",
+     "cap": [
+      "Can you text my mum back?",
+      "And then they *walk* *away.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "No looking over your shoulder. Their whole life is on that screen.",
+     "cap": [
+      "No looking over your shoulder.",
+      "Their *whole* *life*",
+      "is on that screen."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "That's not a phone. That's a house key.",
+     "cap": [
+      "That’s not a phone.",
+      "That’s a *house* *key.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     0.6,
+     "pop",
+     0.07
+    ],
+    [
+     2,
+     1.6,
+     "chime",
+     0.05
+    ]
+   ]
+  },
+  {
+   "type": "suitcase",
+   "n": 2,
+   "src": "Collins & Miller, 1994",
+   "lines": [
+    {
+     "t": "Two. They tell you the story they usually skip.",
+     "cap": [
+      "*Two.* They tell you the",
+      "story they usually *skip.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Everyone else gets the short version. You get the real one.",
+     "cap": [
+      "Everyone else gets the",
+      "short version. You get",
+      "the *real* one."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "A review of many studies found we open up more to people we like.",
+     "cap": [
+      "A review of many studies",
+      "found we *open* *up* more",
+      "to people we like."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     1.7,
+     "pop",
+     0.08
+    ],
+    [
+     1,
+     2.1,
+     "pop",
+     0.05
+    ]
+   ]
+  },
+  {
+   "type": "pancake",
+   "n": 3,
+   "lines": [
+    {
+     "t": "Three. They let you see them be bad at something.",
+     "cap": [
+      "*Three.* They let you see",
+      "them be *bad* at something."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "The pancake lands on the floor. Or on their head.",
+     "cap": [
+      "The pancake lands on the",
+      "floor. Or on their *head.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "They could practise alone. They'd rather laugh with you.",
+     "cap": [
+      "They could practise alone.",
+      "They’d rather *laugh* with you."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0.1,
+     "whoosh",
+     0.08
+    ],
+    [
+     1,
+     1.9,
+     "thump",
+     0.12
+    ]
+   ]
+  },
+  {
+   "type": "signpost",
+   "n": 4,
+   "lines": [
+    {
+     "t": "Four. Before the big decision, they come to you.",
+     "cap": [
+      "*Four.* Before the big",
+      "*decision,* they come to you."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Not for permission. They just want to know how it looks from where you stand.",
+     "cap": [
+      "Not for permission.",
+      "They just want to know",
+      "how it looks from",
+      "where *you* stand."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "That's not advice. That's a seat at their table.",
+     "cap": [
+      "That’s not advice. That’s",
+      "a *seat* at their table."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     0.9,
+     "low",
+     0.07
+    ],
+    [
+     1,
+     1.6,
+     "chime",
+     0.05
+    ]
+   ]
+  },
+  {
+   "type": "saysno",
+   "n": 5,
+   "lines": [
+    {
+     "t": "And five. They tell you, no.",
+     "cap": [
+      "And *five.*",
+      "They tell you, *no.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "No, I'm tired. No, I don't want to.",
+     "cap": [
+      "No, I’m tired.",
+      "No, I don’t *want* to."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "A scared yes keeps the peace. An honest no means they think you'll still be there.",
+     "cap": [
+      "A scared yes keeps the peace.",
+      "An honest *no* means they think",
+      "you’ll *still* be there."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     1.0,
+     "knock",
+     0.1
+    ]
+   ]
+  },
+  {
+   "type": "jar",
+   "lines": [
+    {
+     "t": "One sign doesn't prove it. Trust is built out of small ones.",
+     "cap": [
+      "*One* sign doesn’t prove it.",
+      "Trust is built out",
+      "of *small* ones."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "So when someone hands you something fragile...",
+     "cap": [
+      "So when someone hands you",
+      "something *fragile…*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Hold it gently. And tell them you noticed.",
+     "cap": [
+      "Hold it *gently.*",
+      "And tell them you *noticed.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0.8,
+     "chime",
+     0.07
+    ],
+    [
+     2,
+     0.4,
+     "low",
+     0.08
+    ]
+   ]
+  },
+  {
+   "type": "sign",
+   "lines": [
+    {
+     "t": "Understand people.",
+     "cap": [],
+     "pause": 0.17
+    },
+    {
+     "t": "Understand yourself.",
+     "cap": [],
+     "pause": 0.24
+    },
+    {
+     "t": "Follow for more.",
+     "cap": [],
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
