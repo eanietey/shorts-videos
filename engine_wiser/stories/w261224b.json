@@ -1,0 +1,189 @@
+{
+ "title": "Gandhi Never Said It",
+ "music": "dm",
+ "scenes": [
+  {
+   "type": "mug",
+   "lines": [
+    {
+     "t": "He never said it.",
+     "cap": [
+      [
+       "He *never* said it."
+      ]
+     ],
+     "pause": 0.4
+    },
+    {
+     "t": "But you've shared it.",
+     "cap": [
+      [
+       "But you’ve",
+       "*shared* it."
+      ]
+     ],
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "type": "building",
+   "p": {
+    "n": 4
+   },
+   "lines": [
+    {
+     "t": "It's on mugs. On walls. Under other people's sunsets.",
+     "cap": [
+      [
+       "It’s on mugs.",
+       "On *walls.*"
+      ],
+      [
+       "Under other",
+       "people’s *sunsets.*"
+      ]
+     ],
+     "pause": 0.6
+    },
+    {
+     "t": "Be the change, you wish to see in the world.",
+     "cap": [
+      [
+       "“Be the *change*",
+       "you wish to see",
+       "in the world.”"
+      ]
+     ],
+     "pause": 0.9
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "source": "Quote Investigator, 2017",
+   "lines": [
+    {
+     "t": "There's no record of Gandhi saying it.",
+     "cap": [
+      [
+       "There’s no *record*",
+       "of Gandhi saying it."
+      ]
+     ],
+     "pause": 0.6
+    },
+    {
+     "t": "But in 1913, he wrote something quieter.",
+     "cap": [
+      [
+       "But in *1913*",
+       "he wrote something",
+       "*quieter.*"
+      ]
+     ],
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "p": {
+    "name": "Mohandas Gandhi",
+    "size": 52,
+    "track": 8
+   },
+   "source": "Indian Opinion, 9 August 1913",
+   "lines": [
+    {
+     "t": "We need not wait, to see what others do.",
+     "cap": [
+      [
+       "“We need not *wait*",
+       "to see what",
+       "others do.”"
+      ]
+     ],
+     "pause": 1.2
+    }
+   ]
+  },
+  {
+   "type": "across",
+   "lines": [
+    {
+     "t": "You know who you're waiting for.",
+     "cap": [
+      [
+       "You know *who*",
+       "you’re waiting for."
+      ]
+     ],
+     "pause": 0.6
+    },
+    {
+     "t": "The one who should call first. Soften first. Change first.",
+     "cap": [
+      [
+       "The one who should",
+       "call *first.*"
+      ],
+      [
+       "Soften *first.*",
+       "Change *first.*"
+      ]
+     ],
+     "pause": 0.9
+    }
+   ]
+  },
+  {
+   "type": "across",
+   "p": {
+    "on": 1
+   },
+   "lines": [
+    {
+     "t": "Maybe they're at their window too.",
+     "cap": [
+      [
+       "Maybe they’re at",
+       "their *window* too."
+      ]
+     ],
+     "pause": 0.5
+    },
+    {
+     "t": "Waiting for you.",
+     "cap": [
+      [
+       "Waiting for *you.*"
+      ]
+     ],
+     "pause": 1.3
+    }
+   ]
+  },
+  {
+   "type": "final",
+   "p": {
+    "obj": "candle",
+    "invite": "Follow, if you’re tired of waiting too."
+   },
+   "lines": [
+    {
+     "t": "Someone has to go first. It's usually the one, who's tired of waiting.",
+     "cap": [
+      [
+       "Someone has to",
+       "go *first.*",
+       "It’s usually the one",
+       "who’s *tired* of waiting."
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  }
+ ]
+}
