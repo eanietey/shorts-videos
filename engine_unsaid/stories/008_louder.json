@@ -1,0 +1,373 @@
+{
+ "title": "5 things that can feel louder than “I love you”",
+ "speed": 1.09,
+ "tune": 5,
+ "hook": [
+  "Five things that",
+  "can feel louder than",
+  "“I love you”"
+ ],
+ "scenes": [
+  {
+   "type": "h_scarf",
+   "lines": [
+    {
+     "t": "Five things that can feel louder than, I love you.",
+     "cap": [],
+     "pause": 0.3
+    },
+    {
+     "t": "None of them fits in a box. And the last is something they don't do.",
+     "cap": [
+      "None of them fits in a *box.*",
+      "And the last is something",
+      "they *don’t* do."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     0.1,
+     "whoosh",
+     0.1
+    ],
+    [
+     1,
+     0.5,
+     "pop",
+     0.08
+    ]
+   ]
+  },
+  {
+   "type": "lightup",
+   "n": 1,
+   "lines": [
+    {
+     "t": "One. Their face lights up when you walk in.",
+     "cap": [
+      "*One.* Their face *lights* *up*",
+      "when you walk in."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You only went to buy milk. The dog is losing its mind. And so is the human. Just more quietly.",
+     "cap": [
+      "You only went to buy milk.",
+      "The dog is losing its mind.",
+      "And so is the *human.*",
+      "Just more quietly."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You weren't just back. You were missed.",
+     "cap": [
+      "You weren’t just back.",
+      "You were *missed.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     1.2,
+     "chime",
+     0.06
+    ],
+    [
+     1,
+     1.6,
+     "pop",
+     0.05
+    ],
+    [
+     1,
+     2.1,
+     "pop",
+     0.05
+    ]
+   ]
+  },
+  {
+   "type": "slowwalk",
+   "n": 2,
+   "lines": [
+    {
+     "t": "Two. They slow down to walk next to you.",
+     "cap": [
+      "*Two.* They *slow* *down*",
+      "to walk next to you."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "They could be home by now. Warm. Instead, they match your tiny steps.",
+     "cap": [
+      "They could be home by now.",
+      "Warm. Instead, they match",
+      "your *tiny* steps."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "It's not a slow walk. It's extra time with you.",
+     "cap": [
+      "It’s not a slow walk. It’s",
+      "*extra* *time* with you."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     0.9,
+     "low",
+     0.06
+    ],
+    [
+     2,
+     0.8,
+     "chime",
+     0.05
+    ]
+   ]
+  },
+  {
+   "type": "twice",
+   "n": 3,
+   "src": "Heshmati et al., 2019",
+   "lines": [
+    {
+     "t": "Three. They ask twice.",
+     "cap": [
+      "*Three.* They ask *twice.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You okay? I'm fine. Okay. And really?",
+     "cap": [
+      "You okay? I’m fine.",
+      "Okay. And *really?*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "In one study, small caring gestures, not romantic ones, topped the list of what feels loving.",
+     "cap": [
+      "In one study, *small* caring",
+      "gestures, not romantic ones,",
+      "topped the list of",
+      "what feels *loving.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0.05,
+     "pop",
+     0.07
+    ],
+    [
+     1,
+     0.9,
+     "low",
+     0.06
+    ],
+    [
+     1,
+     2.0,
+     "pop",
+     0.08
+    ]
+   ]
+  },
+  {
+   "type": "lampon",
+   "n": 4,
+   "lines": [
+    {
+     "t": "Four. They leave a light on for you.",
+     "cap": [
+      "*Four.* They leave",
+      "a *light* on for you."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "It's midnight. The whole house is asleep. One little lamp isn't.",
+     "cap": [
+      "It’s midnight. The whole",
+      "house is asleep.",
+      "One little *lamp* isn’t."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "It says, I hoped you'd get home safe.",
+     "cap": [
+      "It says, I hoped you’d",
+      "get *home* safe."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     2.3,
+     "tick",
+     0.1
+    ],
+    [
+     2,
+     0.2,
+     "chime",
+     0.06
+    ]
+   ]
+  },
+  {
+   "type": "havefun",
+   "n": 5,
+   "src": "Heshmati et al., 2019",
+   "lines": [
+    {
+     "t": "And five. They don't keep track of you.",
+     "cap": [
+      "And *five.* They don’t",
+      "*keep* *track* of you."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "In the same study, someone needing to know where you are at all times felt least like love.",
+     "cap": [
+      "In the same study, someone",
+      "needing to know where you are",
+      "at *all* times",
+      "felt *least* like love."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Love says, have fun. And means it.",
+     "cap": [
+      "Love says, *have* *fun.*",
+      "And means it."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     1.0,
+     "tick",
+     0.08
+    ],
+    [
+     1,
+     1.7,
+     "tick",
+     0.08
+    ],
+    [
+     1,
+     2.4,
+     "tick",
+     0.08
+    ],
+    [
+     2,
+     0.4,
+     "pop",
+     0.08
+    ]
+   ]
+  },
+  {
+   "type": "tree",
+   "lines": [
+    {
+     "t": "Maybe nobody said the words today. Maybe they said them like this.",
+     "cap": [
+      "Maybe nobody said the words",
+      "today. Maybe they said",
+      "them like *this.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "And you can go first.",
+     "cap": [
+      "And *you* can go first."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Next time someone walks in, light up.",
+     "cap": [
+      "Next time someone walks in,",
+      "*light* *up.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     0.5,
+     "pop",
+     0.05
+    ],
+    [
+     0,
+     1.1,
+     "pop",
+     0.05
+    ],
+    [
+     0,
+     1.7,
+     "pop",
+     0.05
+    ],
+    [
+     2,
+     1.5,
+     "chime",
+     0.08
+    ]
+   ]
+  },
+  {
+   "type": "sign",
+   "lines": [
+    {
+     "t": "Understand people.",
+     "cap": [],
+     "pause": 0.17
+    },
+    {
+     "t": "Understand yourself.",
+     "cap": [],
+     "pause": 0.24
+    },
+    {
+     "t": "Follow for more.",
+     "cap": [],
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
