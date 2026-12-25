@@ -355,7 +355,7 @@ rg=np.random.default_rng(1);GR=[cv2.resize(rg.normal(0,7.5,(H//2+20,W//2+20)).as
 def layer(k,t):
     sc=ST['scenes'][k];s=C.ImageSurface(C.FORMAT_RGB24,W,H);c=C.Context(s);SC[sc['type']](c,t-CUT[k],t,sc.get('p',{}),AT[k])
     if sc.get('source'): txt(c,sc['source'],520,1575,33,(.80,.79,.78),.85*ss(.7,1.5,t-CUT[k]),'Wise Serif')
-    a=np.frombuffer(s.get_data(),np.uint8).reshape(H,W,4)[:,:,:3]
+    a=np.frombuffer(s.get_data(),np.uint8).reshape(H,W,4)[:,:,:3].copy()
     if sc['type'] not in('final','sign'): z=1+.011*max(0,t-CUT[k])+(.13*(1-min(1,t/1.1))**3+.05*ss(.6,3.2,t) if k==0 else 0);   # the opening pulls you in
     if sc['type'] not in('final','sign'):a=cv2.warpAffine(a,np.float32([[z,0,540*(1-z)],[0,z,760*(1-z)]]),(W,H),flags=cv2.INTER_LINEAR)
     return a
@@ -365,7 +365,7 @@ def frame(n):
     if k and t-CUT[k]<xf: u=ss(0,xf,t-CUT[k]);a=cv2.addWeighted(layer(k-1,t),1-u,a,u,0)
     f=a.astype(np.float32)*VG;g=GR[n%5];o=(n*13)%40;f+=g[o:o+H,(o*3)%40:(o*3)%40+W,None];f=np.clip(f,0,255).astype(np.uint8);b=np.dstack([f,np.full((H,W),255,np.uint8)]);s=C.ImageSurface.create_for_data(bytearray(b.tobytes()),C.FORMAT_RGB24,W,H);c=C.Context(s)
     if ST['scenes'][k]['type'] not in('final','sign'): g=C.LinearGradient(0,1080,0,1500);g.add_color_stop_rgba(0,0,0,0,0);g.add_color_stop_rgba(.5,0,0,0,.42);g.add_color_stop_rgba(1,0,0,0,0);c.set_source(g);c.rectangle(0,1080,W,420);c.fill()
-    caption(c,t);r=np.frombuffer(s.get_data(),np.uint8).reshape(H,W,4)[:,:,:3];fd=1-ss(END-.7,END-.05,t);return (r*fd).astype(np.uint8) if fd<1 else r
+    caption(c,t);r=np.frombuffer(s.get_data(),np.uint8).reshape(H,W,4)[:,:,:3].copy();fd=1-ss(END-.7,END-.05,t);return (r*fd).astype(np.uint8) if fd<1 else r
 def part(a,b,out):
     p=subprocess.Popen(['ffmpeg','-nostdin','-loglevel','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s','1080x1920','-r','30','-i','-','-c:v','libx264','-crf','18','-preset','ultrafast','-pix_fmt','yuv420p',out],stdin=subprocess.PIPE)
     for n in range(a,b): p.stdin.write(np.ascontiguousarray(frame(n)).tobytes())

@@ -1,0 +1,18 @@
+{"title":"Your Gift Wasn't Too Small","music":"em","scenes":[
+{"type":"gift","lines":[
+ {"t":"Your gift looked small.","cap":[["Your gift","looked *small.*"]],"pause":0.4},
+ {"t":"But only to you.","cap":[["But only to *you.*"]],"pause":0.7}]},
+{"type":"unwrap","lines":[
+ {"t":"You watched their face, sure they could see the price.","cap":[["You watched *their* face,"],["sure they could","see the *price.*"]],"pause":0.9}]},
+{"type":"shelf","source":"Flynn and Adams, J. of Experimental Social Psychology, 2009","lines":[
+ {"t":"In a 2009 study, over two hundred adults thought back to a birthday gift.","cap":[["In a 2009 study,","over *200* adults"],["thought back to","a *birthday* gift."]],"pause":0.5},
+ {"t":"The givers expected expensive gifts to be appreciated more.","cap":[["The *givers* expected"],["*expensive* gifts to be","appreciated more."]],"pause":0.6},
+ {"t":"The receivers reported no such difference.","cap":[["The *receivers* reported"],["*no* such difference."]],"pause":1.0}]},
+{"type":"shop","lines":[
+ {"t":"You knew about the better one, on the shelf above.","cap":[["You knew about","the *better* one,"],["on the shelf *above.*"]],"pause":0.5},
+ {"t":"They only knew the one in their hands.","cap":[["They only knew the one","in *their* hands."]],"pause":0.9}]},
+{"type":"walker","p":{"stop":1},"lines":[
+ {"t":"And that somewhere, on an ordinary day,","cap":[["And that somewhere,","on an *ordinary* day,"]],"pause":0.25},
+ {"t":"you had stopped, and thought of them.","cap":[["you had *stopped,*","and thought of them."]],"pause":1.1}]},
+{"type":"final","p":{"invite":"Follow, if you still worry it was small.","obj":"candle"},"lines":[
+ {"t":"There's a reason we take the price off a gift. It was never the message.","cap":[["There’s a reason","we take the *price*","off a gift."],["It was never","the *message.*"]],"pause":0.7}]}]}

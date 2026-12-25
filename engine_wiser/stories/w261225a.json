@@ -1,0 +1,17 @@
+{"title":"Love Without Applause","music":"am","scenes":[
+{"type":"frost","lines":[
+ {"t":"Nobody claps for this kind of love.","cap":[["Nobody *claps* for","this kind of love."]],"pause":0.45},
+ {"t":"Someone clearing the snow off your car, before you're awake.","cap":[["Someone clearing","the *snow* off your car,"],["before you’re *awake.*"]],"pause":0.7}]},
+{"type":"slice","lines":[
+ {"t":"The last good piece, pushed over to you.","cap":[["The last *good* piece,"],["pushed over to *you.*"]],"pause":0.4},
+ {"t":"They said they were full.","cap":[["They *said*","they were full."]],"pause":0.8}]},
+{"type":"spotlight","p":{"others":14,"reveal":0},"lines":[
+ {"t":"You kept waiting for the big moment. The speech. The music.","cap":[["You kept waiting","for the *big* moment."],["The *speech.*","The *music.*"]],"pause":0.9}]},
+{"type":"sink","lines":[
+ {"t":"It was in the kitchen all along.","cap":[["It was in the *kitchen*","all along."]],"pause":0.5},
+ {"t":"Sleeves up. Back turned. Washing your cup.","cap":[["Sleeves up.","Back turned."],["Washing *your* cup."]],"pause":1.0}]},
+{"type":"longtable","lines":[
+ {"t":"The next time the table is full, notice who sits down last.","cap":[["The next time","the table is full,"],["notice who","sits down *last.*"]],"pause":0.7},
+ {"t":"Then pull out their chair.","cap":[["Then pull out","*their* chair."]],"pause":1.1}]},
+{"type":"final","p":{"invite":"Follow, if someone just came to mind.","obj":"person"},"lines":[
+ {"t":"Love is mostly small things, done again. See them, while someone is still doing them.","cap":[["Love is mostly","*small* things,","done again."],["See them while","someone is *still*","doing them."]],"pause":0.7}]}]}
