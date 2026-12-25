@@ -1,0 +1,177 @@
+{
+ "title": "You’re Kinder to Strangers",
+ "music": "am",
+ "scenes": [
+  {
+   "type": "cafe",
+   "p": {},
+   "lines": [
+    {
+     "t": "You're kinder to strangers.",
+     "cap": [
+      [
+       "You’re *kinder*",
+       "to strangers."
+      ]
+     ],
+     "pause": 0.45
+    },
+    {
+     "t": "The café got your order wrong. You smiled, and said, no worries.",
+     "cap": [
+      [
+       "The café got",
+       "your order *wrong.*"
+      ],
+      [
+       "You smiled, and said,",
+       "no *worries.*"
+      ]
+     ],
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "type": "bump",
+   "p": {},
+   "lines": [
+    {
+     "t": "Someone walked into you. You said sorry.",
+     "cap": [
+      [
+       "Someone walked into *you.*"
+      ],
+      [
+       "You said *sorry.*"
+      ]
+     ],
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "type": "dinner",
+   "p": {},
+   "lines": [
+    {
+     "t": "Then you got home. And the one who loves you asked, what do you want for dinner?",
+     "cap": [
+      [
+       "Then you got *home.*"
+      ],
+      [
+       "And the one who *loves* you",
+       "asked,"
+      ],
+      [
+       "what do you want",
+       "for *dinner?*"
+      ]
+     ],
+     "pause": 0.55
+    },
+    {
+     "t": "And you sighed.",
+     "cap": [
+      [
+       "And you *sighed.*"
+      ]
+     ],
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "type": "coat",
+   "p": {},
+   "lines": [
+    {
+     "t": "It isn't that you love them less. Home is just where you stop being polite about your day.",
+     "cap": [
+      [
+       "It isn’t that you",
+       "love them *less.*"
+      ],
+      [
+       "Home is just where",
+       "you *stop* being polite",
+       "about your day."
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  },
+  {
+   "type": "heard",
+   "p": {},
+   "lines": [
+    {
+     "t": "But they never saw the day. They only heard the sigh.",
+     "cap": [
+      [
+       "But they never saw the *day.*"
+      ],
+      [
+       "They only heard",
+       "the *sigh.*"
+      ]
+     ],
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "type": "step",
+   "p": {},
+   "lines": [
+    {
+     "t": "Tonight, stand outside your own door, one breath longer.",
+     "cap": [
+      [
+       "Tonight, stand outside",
+       "your *own* door,"
+      ],
+      [
+       "one *breath* longer."
+      ]
+     ],
+     "pause": 0.6
+    },
+    {
+     "t": "Then go in.",
+     "cap": [
+      [
+       "Then go *in.*"
+      ]
+     ],
+     "pause": 1.5
+    }
+   ]
+  },
+  {
+   "type": "final",
+   "p": {
+    "obj": "candle",
+    "invite": "Follow, if you know that sigh."
+   },
+   "lines": [
+    {
+     "t": "The people who keep your dinner warm shouldn't get the coldest of you.",
+     "cap": [
+      [
+       "The people who keep",
+       "your dinner *warm*"
+      ],
+      [
+       "shouldn’t get",
+       "the *coldest* of you."
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  }
+ ]
+}

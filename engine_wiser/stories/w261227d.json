@@ -1,0 +1,165 @@
+{
+ "title": "They Can’t Tell You Why",
+ "music": "fmaj",
+ "scenes": [
+  {
+   "type": "reasons",
+   "p": {},
+   "lines": [
+    {
+     "t": "You keep asking what they see in you.",
+     "cap": [
+      [
+       "You keep *asking* what",
+       "they see in you."
+      ]
+     ],
+     "pause": 0.45
+    },
+    {
+     "t": "So you make a list. Funny. Useful. Easy to be around.",
+     "cap": [
+      [
+       "So you make a *list.*"
+      ],
+      [
+       "Funny. *Useful.*",
+       "Easy to be around."
+      ]
+     ],
+     "pause": 0.5
+    },
+    {
+     "t": "And every reason scares you. What if it stops being true?",
+     "cap": [
+      [
+       "And every reason",
+       "*scares* you."
+      ],
+      [
+       "What if it stops",
+       "being *true?*"
+      ]
+     ],
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "type": "tower",
+   "p": {},
+   "lines": [
+    {
+     "t": "In 1563, the writer Mon-tane lost his closest friend. In his book, he couldn't explain why he loved him.",
+     "cap": [
+      [
+       "In 1563, the writer",
+       "*Montaigne* lost",
+       "his closest friend."
+      ],
+      [
+       "In his book, he couldn’t",
+       "*explain* why he loved him."
+      ]
+     ],
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "type": "margin",
+   "p": {},
+   "lines": [
+    {
+     "t": "More than twenty years later, he added the reason, by hand.",
+     "cap": [
+      [
+       "More than *twenty* years later,"
+      ],
+      [
+       "he added the reason,",
+       "by *hand.*"
+      ]
+     ],
+     "pause": 0.8
+    }
+   ],
+   "source": "Montaigne’s own copy of the Essays, Bordeaux"
+  },
+  {
+   "type": "quote",
+   "p": {
+    "name": "Montaigne",
+    "track": 12
+   },
+   "lines": [
+    {
+     "t": "Because it was he. Because it was I.",
+     "cap": [
+      [
+       "“Because it was *he,*",
+       "because it was *I.*”"
+      ]
+     ],
+     "pause": 1.2
+    }
+   ],
+   "source": "Essays, Book 1, “Of Friendship”, tr. Charles Cotton"
+  },
+  {
+   "type": "bench",
+   "p": {},
+   "lines": [
+    {
+     "t": "That was all. Nothing you could lose by having a bad year.",
+     "cap": [
+      [
+       "That was *all.*"
+      ],
+      [
+       "Nothing you could lose",
+       "by having a *bad* year."
+      ]
+     ],
+     "pause": 0.6
+    },
+    {
+     "t": "So stop checking the list. And sit down.",
+     "cap": [
+      [
+       "So stop *checking*",
+       "the list."
+      ],
+      [
+       "And sit *down.*"
+      ]
+     ],
+     "pause": 1.65
+    }
+   ]
+  },
+  {
+   "type": "final",
+   "p": {
+    "obj": "chairs",
+    "invite": "Follow, if you’ve ever asked “why me?”"
+   },
+   "lines": [
+    {
+     "t": "Some people can't tell you why they love you. They just save your seat.",
+     "cap": [
+      [
+       "Some people can’t tell you",
+       "*why* they love you."
+      ],
+      [
+       "They just save",
+       "your *seat.*"
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  }
+ ]
+}
