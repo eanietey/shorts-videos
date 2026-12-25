@@ -1,0 +1,353 @@
+{
+ "title": "Why a good day can feel sad when it ends",
+ "speed": 1.09,
+ "tune": 5,
+ "hook": [
+  "You had a lovely day.",
+  "So why do you",
+  "feel sad?"
+ ],
+ "scenes": [
+  {
+   "type": "h_wave",
+   "lines": [
+    {
+     "t": "You had a lovely day. So why do you feel sad?",
+     "cap": [],
+     "pause": 0.3
+    },
+    {
+     "t": "Nothing went wrong. That might be exactly why. Four small reasons, and the last one knocks.",
+     "cap": [
+      "Nothing went *wrong.*",
+      "That might be *exactly* why.",
+      "Four small reasons,",
+      "and the last one *knocks.*"
+     ],
+     "pause": 0.41
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     0.1,
+     "pop",
+     0.1
+    ],
+    [
+     0,
+     1.9,
+     "low",
+     0.1
+    ],
+    [
+     1,
+     0.2,
+     "tick",
+     0.06
+    ]
+   ]
+  },
+  {
+   "type": "fortymin",
+   "n": 1,
+   "lines": [
+    {
+     "t": "One. You start missing it before it's over.",
+     "cap": [
+      "*One.* You start *missing* it",
+      "before it’s over."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Goodbye in the hall. Goodbye on the step. Goodbye through the car window.",
+     "cap": [
+      "Goodbye in the *hall.*",
+      "Goodbye on the *step.*",
+      "Goodbye through",
+      "the car *window.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Nobody takes forty minutes to leave a place they didn't love.",
+     "cap": [
+      "Nobody takes *forty* *minutes*",
+      "to leave a place",
+      "they didn’t *love.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0.1,
+     "tick",
+     0.08
+    ],
+    [
+     1,
+     1.2,
+     "tick",
+     0.08
+    ],
+    [
+     1,
+     2.4,
+     "tick",
+     0.08
+    ]
+   ]
+  },
+  {
+   "type": "fridge",
+   "n": 2,
+   "lines": [
+    {
+     "t": "Two. The quiet arrives all at once.",
+     "cap": [
+      "*Two.* The *quiet* arrives",
+      "all at once."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Six people laughing. Then, a fridge.",
+     "cap": [
+      "Six people laughing.",
+      "Then, a *fridge.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "The house isn't sad. Your ears are just still at the party.",
+     "cap": [
+      "The house isn’t sad.",
+      "Your *ears* are just",
+      "still at the *party.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0.1,
+     "pop",
+     0.07
+    ],
+    [
+     1,
+     0.4,
+     "pop",
+     0.07
+    ],
+    [
+     1,
+     0.7,
+     "pop",
+     0.07
+    ],
+    [
+     1,
+     1.75,
+     "low",
+     0.12
+    ]
+   ]
+  },
+  {
+   "type": "soup",
+   "n": 3,
+   "lines": [
+    {
+     "t": "Three. For a few hours, you didn't have to explain yourself.",
+     "cap": [
+      "*Three.* For a few hours,",
+      "you didn’t have to",
+      "*explain* yourself."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Someone says, the soup, and the whole room is gone.",
+     "cap": [
+      "Someone says, *the* *soup,*",
+      "and the whole room is gone."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Nobody asks which soup.",
+     "cap": [
+      "*Nobody* asks which soup."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Tomorrow, you go back to people who don't know about the soup.",
+     "cap": [
+      "Tomorrow, you go back",
+      "to people who don’t know",
+      "about the *soup.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0.75,
+     "pop",
+     0.12
+    ],
+    [
+     1,
+     1.4,
+     "knock",
+     0.08
+    ],
+    [
+     3,
+     1.6,
+     "low",
+     0.08
+    ]
+   ]
+  },
+  {
+   "type": "bothguests",
+   "n": 4,
+   "src": "Ersner-Hershfield et al., 2008",
+   "lines": [
+    {
+     "t": "And four. Sweet and sad can come to the door together.",
+     "cap": [
+      "And *four.* *Sweet* and *sad* can",
+      "come to the door together."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "In one study, students reminded on graduation day that it was ending felt more of both at once.",
+     "cap": [
+      "In one study, students",
+      "reminded on *graduation* day",
+      "that it was *ending*",
+      "felt more of *both* at once."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You don't have to pick one. Let them both in.",
+     "cap": [
+      "You don’t have to pick one.",
+      "Let them *both* in."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     1.3,
+     "knock",
+     0.1
+    ],
+    [
+     0,
+     1.6,
+     "knock",
+     0.1
+    ],
+    [
+     2,
+     1.3,
+     "chime",
+     0.07
+    ]
+   ]
+  },
+  {
+   "type": "kitchens",
+   "lines": [
+    {
+     "t": "So that ache may not mean something's missing. It can mean something mattered.",
+     "cap": [
+      "So that ache may not mean",
+      "something’s missing. It can mean",
+      "something *mattered.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Before you sleep, send one message. Today was lovely. Thank you.",
+     "cap": [
+      "Before you sleep, send",
+      "*one* message. Today was",
+      "*lovely.* Thank you."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Someone else may be standing in a quiet kitchen too.",
+     "cap": [
+      "Someone else may be standing",
+      "in a *quiet* kitchen *too.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Possibly still in the paper hat.",
+     "cap": [
+      "Possibly *still* in",
+      "the paper *hat.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     1.2,
+     "pop",
+     0.07
+    ],
+    [
+     1,
+     2.3,
+     "whoosh",
+     0.06
+    ],
+    [
+     2,
+     0.3,
+     "chime",
+     0.08
+    ]
+   ]
+  },
+  {
+   "type": "sign",
+   "lines": [
+    {
+     "t": "Understand people.",
+     "cap": [],
+     "pause": 0.17
+    },
+    {
+     "t": "Understand yourself.",
+     "cap": [],
+     "pause": 0.24
+    },
+    {
+     "t": "Follow for more.",
+     "cap": [],
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

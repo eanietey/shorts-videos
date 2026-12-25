@@ -1,0 +1,404 @@
+{
+ "title": "5 signs someone's hurt, even if they say “I'm fine”",
+ "speed": 1.09,
+ "tune": 4,
+ "hook": [
+  "They said they’re fine.",
+  "The vacuum says",
+  "otherwise."
+ ],
+ "scenes": [
+  {
+   "type": "h_vacuum",
+   "lines": [
+    {
+     "t": "They said they're fine. The vacuum says otherwise.",
+     "cap": [],
+     "pause": 0.3
+    },
+    {
+     "t": "Five signs someone's hurt, and hoping you'll ask. The third one gets told to the dog.",
+     "cap": [
+      "Five signs someone’s *hurt,*",
+      "and hoping you’ll *ask.*",
+      "The third one gets told",
+      "to the *dog.*"
+     ],
+     "pause": 0.41
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     0.05,
+     "whoosh",
+     0.12
+    ],
+    [
+     0,
+     1.2,
+     "knock",
+     0.1
+    ],
+    [
+     0,
+     1.9,
+     "whoosh",
+     0.1
+    ],
+    [
+     1,
+     0.3,
+     "knock",
+     0.06
+    ]
+   ]
+  },
+  {
+   "type": "polite",
+   "n": 1,
+   "lines": [
+    {
+     "t": "One. They get very, very polite.",
+     "cap": [
+      "*One.* They get",
+      "very, very *polite.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "No, thank you. I'm quite all right.",
+     "cap": [
+      "No, thank you.",
+      "I’m *quite* all right."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "This person normally eats off your plate.",
+     "cap": [
+      "This person normally eats",
+      "off *your* plate."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0.1,
+     "tick",
+     0.08
+    ],
+    [
+     2,
+     0.9,
+     "pop",
+     0.08
+    ]
+   ]
+  },
+  {
+   "type": "mugs",
+   "n": 2,
+   "lines": [
+    {
+     "t": "Two. Small things get put down harder.",
+     "cap": [
+      "*Two.* Small things get",
+      "put down *harder.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "The mug. The spoon. The other mug.",
+     "cap": [
+      "The *mug.* The *spoon.*",
+      "The *other* mug."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Nobody is that angry with a mug.",
+     "cap": [
+      "Nobody is *that* angry",
+      "with a mug."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0.3,
+     "thump",
+     0.3
+    ],
+    [
+     1,
+     0.3,
+     "knock",
+     0.12
+    ],
+    [
+     1,
+     1.15,
+     "knock",
+     0.1
+    ],
+    [
+     1,
+     2.05,
+     "thump",
+     0.34
+    ],
+    [
+     1,
+     2.05,
+     "knock",
+     0.14
+    ]
+   ]
+  },
+  {
+   "type": "biscuit",
+   "n": 3,
+   "lines": [
+    {
+     "t": "Three. You hear about it through the dog.",
+     "cap": [
+      "*Three.* You hear about it",
+      "through the *dog.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Well, I would have called. Wouldn't I, Biscuit?",
+     "cap": [
+      "Well, *I* would have called.",
+      "Wouldn’t I, *Biscuit?*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Biscuit would like to be left out of this.",
+     "cap": [
+      "*Biscuit* would like to be",
+      "left *out* of this."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0.1,
+     "pop",
+     0.07
+    ],
+    [
+     2,
+     0.4,
+     "low",
+     0.08
+    ]
+   ]
+  },
+  {
+   "type": "sofa",
+   "n": 4,
+   "lines": [
+    {
+     "t": "Four. They say, it's nothing. And then they don't leave.",
+     "cap": [
+      "*Four.* They say, it’s nothing.",
+      "And then they *don’t* leave."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Same sofa. Same sigh. Slightly closer.",
+     "cap": [
+      "Same *sofa.* Same *sigh.*",
+      "Slightly *closer.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "That can look like a wall. Often, it's a door left open.",
+     "cap": [
+      "That can look like a *wall.*",
+      "Often, it’s a *door* left *open.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     1.0,
+     "whoosh",
+     0.06
+    ],
+    [
+     1,
+     2.1,
+     "tick",
+     0.09
+    ],
+    [
+     2,
+     1.9,
+     "chime",
+     0.07
+    ]
+   ]
+  },
+  {
+   "type": "quiz",
+   "n": 5,
+   "lines": [
+    {
+     "t": "And five. Is there anything you want to tell me?",
+     "cap": [
+      "And *five.* Is there anything",
+      "you want to *tell* me?"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "The bins? Her birthday? My birthday?",
+     "cap": [
+      "The *bins?* Her *birthday?*",
+      "*My* birthday?"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "It sounds like a question. It's usually a hint.",
+     "cap": [
+      "It sounds like a question.",
+      "It’s usually a *hint.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0.1,
+     "tick",
+     0.1
+    ],
+    [
+     1,
+     0.8,
+     "tick",
+     0.1
+    ],
+    [
+     1,
+     1.8,
+     "tick",
+     0.1
+    ],
+    [
+     2,
+     1.5,
+     "pop",
+     0.08
+    ]
+   ]
+  },
+  {
+   "type": "signlight",
+   "src": "Gilovich, Savitsky & Medvec, 1998",
+   "lines": [
+    {
+     "t": "And they may think it's obvious. In a set of studies, people overestimated how well others could read their feelings.",
+     "cap": [
+      "And they may think",
+      "it’s *obvious.*",
+      "In a set of studies, people",
+      "*overestimated* how well others",
+      "could read their *feelings.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "So don't guess. Sit down, and ask once, kindly.",
+     "cap": [
+      "So don’t guess. Sit down,",
+      "and ask *once,* *kindly.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "And if you're the one with the vacuum? Switch it off. Say, that hurt a bit.",
+     "cap": [
+      "And if you’re the one",
+      "with the *vacuum?*",
+      "Switch it off. Say,",
+      "that *hurt* a bit."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "It's a lot quieter. And someone can finally hear you.",
+     "cap": [
+      "It’s a lot *quieter.*",
+      "And someone can finally",
+      "*hear* you."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     0.4,
+     "tick",
+     0.07
+    ],
+    [
+     1,
+     1.0,
+     "low",
+     0.07
+    ],
+    [
+     2,
+     1.9,
+     "knock",
+     0.1
+    ],
+    [
+     2,
+     2.6,
+     "chime",
+     0.07
+    ]
+   ]
+  },
+  {
+   "type": "sign",
+   "lines": [
+    {
+     "t": "Understand people.",
+     "cap": [],
+     "pause": 0.17
+    },
+    {
+     "t": "Understand yourself.",
+     "cap": [],
+     "pause": 0.24
+    },
+    {
+     "t": "Follow for more.",
+     "cap": [],
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
