@@ -1,0 +1,408 @@
+{
+ "title": "Someone you know is lonelier than they look",
+ "speed": 1.09,
+ "tune": 1,
+ "hook": [
+  "Someone you know",
+  "is lonelier",
+  "than they look"
+ ],
+ "scenes": [
+  {
+   "type": "h_loose",
+   "lines": [
+    {
+     "t": "Someone you know is lonelier than they look.",
+     "cap": [],
+     "pause": 0.3
+    },
+    {
+     "t": "Five signs. And none of them is being alone.",
+     "cap": [
+      "Five signs. And none of them",
+      "is being *alone.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     0.1,
+     "pop",
+     0.1
+    ],
+    [
+     0,
+     1.1,
+     "low",
+     0.12
+    ],
+    [
+     1,
+     1.4,
+     "pop",
+     0.07
+    ]
+   ]
+  },
+  {
+   "type": "doorway",
+   "n": 1,
+   "lines": [
+    {
+     "t": "One. They can't quite leave.",
+     "cap": [
+      "*One.* They can’t",
+      "quite *leave.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Coat on. Keys out. And twenty more minutes in your doorway.",
+     "cap": [
+      "Coat on. Keys out.",
+      "And *twenty* more minutes",
+      "in your doorway."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "They're not bad at goodbyes. They know how quiet it is at home.",
+     "cap": [
+      "They’re not bad at goodbyes.",
+      "They know how *quiet*",
+      "it is at home."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     0.9,
+     "pop",
+     0.06
+    ],
+    [
+     1,
+     1.5,
+     "pop",
+     0.06
+    ],
+    [
+     1,
+     3.1,
+     "pop",
+     0.06
+    ],
+    [
+     2,
+     1.7,
+     "low",
+     0.07
+    ]
+   ]
+  },
+  {
+   "type": "cashier",
+   "n": 2,
+   "lines": [
+    {
+     "t": "Two. They tell strangers everything.",
+     "cap": [
+      "*Two.* They tell",
+      "strangers *everything.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "The cashier knows about the bad knee. And the cat's bad knee.",
+     "cap": [
+      "The cashier knows about",
+      "the bad *knee.*",
+      "And the *cat’s* bad knee."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "It might be the only chat they've had all day.",
+     "cap": [
+      "It might be the *only* chat",
+      "they’ve had all day."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0.1,
+     "pop",
+     0.06
+    ],
+    [
+     1,
+     1.9,
+     "pop",
+     0.09
+    ],
+    [
+     2,
+     1.05,
+     "tick",
+     0.09
+    ]
+   ]
+  },
+  {
+   "type": "photos",
+   "n": 3,
+   "src": "Hawkley et al., 2003",
+   "lines": [
+    {
+     "t": "Three. They're always surrounded.",
+     "cap": [
+      "*Three.* They’re always",
+      "*surrounded.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "In one study, lonelier students didn't spend more time alone. Their time with people just felt poorer.",
+     "cap": [
+      "In one study, lonelier students",
+      "didn’t spend more time *alone.*",
+      "Their time with people",
+      "just felt *poorer.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You can be in every photo and still feel unseen.",
+     "cap": [
+      "You can be in every photo",
+      "and still feel *unseen.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     0.3,
+     "tick",
+     0.07
+    ],
+    [
+     0,
+     0.55,
+     "tick",
+     0.07
+    ],
+    [
+     0,
+     0.8,
+     "tick",
+     0.07
+    ],
+    [
+     2,
+     1.5,
+     "low",
+     0.07
+    ]
+   ]
+  },
+  {
+   "type": "foursec",
+   "n": 4,
+   "lines": [
+    {
+     "t": "Four. They text back in four seconds.",
+     "cap": [
+      "*Four.* They text back",
+      "in *four* seconds."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Sorry, I was already on my phone.",
+     "cap": [
+      "Sorry, I was already",
+      "on my *phone.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Maybe. Or maybe they were hoping it would light up.",
+     "cap": [
+      "Maybe. Or maybe they were",
+      "*hoping* it would light up."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     0.45,
+     "pop",
+     0.06
+    ],
+    [
+     0,
+     1.8,
+     "pop",
+     0.09
+    ],
+    [
+     1,
+     0.2,
+     "tick",
+     0.06
+    ],
+    [
+     2,
+     2.0,
+     "chime",
+     0.07
+    ]
+   ]
+  },
+  {
+   "type": "birthday",
+   "n": 5,
+   "lines": [
+    {
+     "t": "And five. You find out it was their birthday.",
+     "cap": [
+      "And *five.* You find out",
+      "it was their *birthday.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Last Tuesday. It's fine, they say. I'm not big on birthdays.",
+     "cap": [
+      "Last *Tuesday.* It’s fine,",
+      "they say. I’m not big",
+      "on birthdays."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Some people aren't. Some just didn't want to ask.",
+     "cap": [
+      "Some people aren’t.",
+      "Some just didn’t want to *ask.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0.05,
+     "knock",
+     0.07
+    ],
+    [
+     1,
+     0.9,
+     "pop",
+     0.06
+    ],
+    [
+     2,
+     2.25,
+     "chime",
+     0.07
+    ]
+   ]
+  },
+  {
+   "type": "bowl",
+   "lines": [
+    {
+     "t": "One sign proves nothing. Some people just like doorways.",
+     "cap": [
+      "One sign proves *nothing.*",
+      "Some people just like doorways."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "And nobody enjoys being asked, are you lonely?",
+     "cap": [
+      "And nobody enjoys being asked,",
+      "are you *lonely?*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "So ask something easier. Have you eaten?",
+     "cap": [
+      "So ask something *easier.*",
+      "Have you *eaten?*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Then put out a second bowl.",
+     "cap": [
+      "Then put out",
+      "a *second* bowl."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0.9,
+     "low",
+     0.07
+    ],
+    [
+     2,
+     1.4,
+     "pop",
+     0.09
+    ],
+    [
+     3,
+     0.4,
+     "knock",
+     0.07
+    ],
+    [
+     3,
+     1.2,
+     "chime",
+     0.06
+    ]
+   ]
+  },
+  {
+   "type": "sign",
+   "lines": [
+    {
+     "t": "Understand people.",
+     "cap": [],
+     "pause": 0.17
+    },
+    {
+     "t": "Understand yourself.",
+     "cap": [],
+     "pause": 0.24
+    },
+    {
+     "t": "Follow for more.",
+     "cap": [],
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

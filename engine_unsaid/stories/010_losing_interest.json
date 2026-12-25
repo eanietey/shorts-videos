@@ -1,0 +1,411 @@
+{
+ "title": "4 signs someone is losing interest, and one that isn't",
+ "speed": 1.09,
+ "tune": 2,
+ "hook": [
+  "Nobody says",
+  "“I’m losing interest.”",
+  "They just stop asking"
+ ],
+ "scenes": [
+  {
+   "type": "h_asking",
+   "lines": [
+    {
+     "t": "Nobody says, I'm losing interest. They just stop asking.",
+     "cap": [],
+     "pause": 0.3
+    },
+    {
+     "t": "Four signs. And the one that scares you most might not be one.",
+     "cap": [
+      "Four signs. And the one",
+      "that *scares* you most",
+      "might not be one."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     0.1,
+     "pop",
+     0.1
+    ],
+    [
+     0,
+     1.75,
+     "knock",
+     0.12
+    ],
+    [
+     1,
+     1.7,
+     "low",
+     0.07
+    ]
+   ]
+  },
+  {
+   "type": "meeting",
+   "n": 1,
+   "lines": [
+    {
+     "t": "One. The questions stop.",
+     "cap": [
+      "*One.* The questions *stop.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You say, my meeting was awful. They say, oh no. And that's it.",
+     "cap": [
+      "You say, my meeting",
+      "was *awful.* They say, oh no.",
+      "And that’s it."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Interest usually wants to know, and then what?",
+     "cap": [
+      "Interest usually wants",
+      "to know, *and* *then* *what?*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0.25,
+     "pop",
+     0.06
+    ],
+    [
+     1,
+     2.0,
+     "pop",
+     0.06
+    ],
+    [
+     1,
+     2.9,
+     "whoosh",
+     0.05
+    ],
+    [
+     2,
+     1.2,
+     "pop",
+     0.09
+    ]
+   ]
+  },
+  {
+   "type": "wetoi",
+   "n": 2,
+   "lines": [
+    {
+     "t": "Two. We, turns into, I.",
+     "cap": [
+      "*Two.* “We” turns into *“I.”*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "We should go there, becomes, I might go there.",
+     "cap": [
+      "We should go there,",
+      "becomes, *I* might go there."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "It's a tiny word. But it can leave before anyone does.",
+     "cap": [
+      "It’s a tiny word. But it can",
+      "leave before *anyone* does."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     1.75,
+     "low",
+     0.08
+    ],
+    [
+     2,
+     0.5,
+     "tick",
+     0.08
+    ],
+    [
+     2,
+     1.0,
+     "tick",
+     0.08
+    ],
+    [
+     2,
+     1.5,
+     "tick",
+     0.07
+    ],
+    [
+     2,
+     2.0,
+     "tick",
+     0.06
+    ]
+   ]
+  },
+  {
+   "type": "doghat",
+   "n": 3,
+   "lines": [
+    {
+     "t": "Three. The little things land on nothing.",
+     "cap": [
+      "*Three.* The little things",
+      "land on *nothing.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You send a dog in a tiny hat. You get a thumb.",
+     "cap": [
+      "You send a dog",
+      "in a *tiny* hat.",
+      "You get a *thumb.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "The dog deserved better. And so did you.",
+     "cap": [
+      "The dog deserved better.",
+      "And so did *you.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     0.9,
+     "pop",
+     0.08
+    ],
+    [
+     1,
+     2.15,
+     "low",
+     0.09
+    ],
+    [
+     2,
+     0.8,
+     "knock",
+     0.07
+    ],
+    [
+     2,
+     1.7,
+     "chime",
+     0.06
+    ]
+   ]
+  },
+  {
+   "type": "dontmind",
+   "n": 4,
+   "lines": [
+    {
+     "t": "Four. They stop minding.",
+     "cap": [
+      "*Four.* They stop minding."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Which film? Don't mind. Where shall we eat? Don't mind.",
+     "cap": [
+      "Which film? Don’t *mind.*",
+      "Where shall we eat?",
+      "Don’t *mind.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Easy can be lovely. But easy still looks up at you.",
+     "cap": [
+      "Easy can be lovely. But easy",
+      "still looks *up* at you."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0.75,
+     "low",
+     0.07
+    ],
+    [
+     1,
+     2.75,
+     "low",
+     0.07
+    ],
+    [
+     2,
+     2.0,
+     "chime",
+     0.07
+    ]
+   ]
+  },
+  {
+   "type": "landing",
+   "n": 5,
+   "src": "Repetti, 1989",
+   "lines": [
+    {
+     "t": "And the one that might not count. They come home and go quiet.",
+     "cap": [
+      "And the one that might not count.",
+      "They come home",
+      "and go *quiet.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "In one study, air traffic controllers pulled back more at home after shifts that felt harder.",
+     "cap": [
+      "In one study, air traffic",
+      "controllers *pulled* *back* more",
+      "at home after shifts",
+      "that felt *harder.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Maybe they're not leaving. They're landing.",
+     "cap": [
+      "Maybe they’re not leaving.",
+      "They’re *landing.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     2,
+     0.9,
+     "thump",
+     0.12
+    ],
+    [
+     2,
+     1.3,
+     "thump",
+     0.1
+    ],
+    [
+     2,
+     1.75,
+     "thump",
+     0.09
+    ],
+    [
+     2,
+     2.2,
+     "chime",
+     0.06
+    ]
+   ]
+  },
+  {
+   "type": "month",
+   "lines": [
+    {
+     "t": "So don't judge one evening. Look at the month.",
+     "cap": [
+      "So don’t judge one *evening.*",
+      "Look at the *month.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "And you're allowed to ask. Is it a hard week? Or is it us?",
+     "cap": [
+      "And you’re allowed to ask.",
+      "Is it a *hard* week?",
+      "Or is it *us?*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "It's a scary question. But it's kinder than guessing.",
+     "cap": [
+      "It’s a scary question.",
+      "But it’s *kinder* than guessing."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     1.4,
+     "whoosh",
+     0.04
+    ],
+    [
+     1,
+     1.2,
+     "pop",
+     0.08
+    ],
+    [
+     1,
+     2.45,
+     "pop",
+     0.08
+    ],
+    [
+     2,
+     1.6,
+     "chime",
+     0.07
+    ]
+   ]
+  },
+  {
+   "type": "sign",
+   "lines": [
+    {
+     "t": "Understand people.",
+     "cap": [],
+     "pause": 0.17
+    },
+    {
+     "t": "Understand yourself.",
+     "cap": [],
+     "pause": 0.24
+    },
+    {
+     "t": "Follow for more.",
+     "cap": [],
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
