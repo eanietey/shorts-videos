@@ -1,0 +1,173 @@
+{
+ "title": "Who Taught You That Voice?",
+ "music": "am",
+ "scenes": [
+  {
+   "type": "shade",
+   "lines": [
+    {
+     "t": "Somebody taught you to talk like that.",
+     "cap": [
+      [
+       "*Somebody* taught you",
+       "to talk like that."
+      ]
+     ],
+     "pause": 0.4
+    },
+    {
+     "t": "To yourself.",
+     "cap": [
+      [
+       "To *yourself.*"
+      ]
+     ],
+     "pause": 0.75
+    }
+   ]
+  },
+  {
+   "type": "spill",
+   "lines": [
+    {
+     "t": "A cup tips over. And before the milk stops, you hear it.",
+     "cap": [
+      [
+       "A cup *tips over.*"
+      ],
+      [
+       "And before the milk stops,",
+       "you *hear* it."
+      ]
+     ],
+     "pause": 0.35
+    },
+    {
+     "t": "Look what you did.",
+     "cap": [
+      [
+       "                  "
+      ]
+     ],
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "type": "child",
+   "lines": [
+    {
+     "t": "Listen to how it says that. The sigh. Your full name.",
+     "cap": [
+      [
+       "Listen to *how*",
+       "it says that."
+      ],
+      [
+       "The sigh.",
+       "Your *full* name."
+      ]
+     ],
+     "pause": 0.6
+    },
+    {
+     "t": "Somebody, once, said it just like that.",
+     "cap": [
+      [
+       "Somebody, once, said it",
+       "*just* like that."
+      ]
+     ],
+     "pause": 0.9
+    }
+   ]
+  },
+  {
+   "type": "passed",
+   "lines": [
+    {
+     "t": "Maybe they were tired. Maybe somebody had said it to them.",
+     "cap": [
+      [
+       "Maybe they were *tired.*"
+      ],
+      [
+       "Maybe somebody",
+       "had said it to *them.*"
+      ]
+     ],
+     "pause": 0.9
+    }
+   ]
+  },
+  {
+   "type": "shift",
+   "p": {
+    "own": 1
+   },
+   "lines": [
+    {
+     "t": "They may have stopped, years ago.",
+     "cap": [
+      [
+       "They may have *stopped,*",
+       "years ago."
+      ]
+     ],
+     "pause": 0.5
+    },
+    {
+     "t": "You kept going for them.",
+     "cap": [
+      [
+       "*You* kept going",
+       "for them."
+      ]
+     ],
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "type": "wipe",
+   "lines": [
+    {
+     "t": "Next time, answer before it does. It's only milk.",
+     "cap": [
+      [
+       "Next time, answer",
+       "*before* it does."
+      ],
+      [
+       "                "
+      ]
+     ],
+     "pause": 1.1
+    }
+   ]
+  },
+  {
+   "type": "final",
+   "p": {
+    "invite": "Follow, if it still uses your full name.",
+    "obj": "candle"
+   },
+   "lines": [
+    {
+     "t": "An old voice can sound like the truth, just because it got there first.",
+     "cap": [
+      [
+       "An *old* voice",
+       "can sound like the truth,"
+      ],
+      [
+       "just because",
+       "it got there *first.*"
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  }
+ ]
+}

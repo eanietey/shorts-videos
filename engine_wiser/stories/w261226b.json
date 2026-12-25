@@ -1,0 +1,182 @@
+{
+ "title": "The Thing You Didn’t Say",
+ "music": "fmaj",
+ "scenes": [
+  {
+   "type": "leave",
+   "lines": [
+    {
+     "t": "You almost said it.",
+     "cap": [
+      [
+       "You *almost*",
+       "said it."
+      ]
+     ],
+     "pause": 0.45
+    },
+    {
+     "t": "You said, drive safe, instead.",
+     "cap": [
+      [
+       "You said “*drive safe*”",
+       "instead."
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  },
+  {
+   "type": "away",
+   "lines": [
+    {
+     "t": "You waved, until the lights were gone.",
+     "cap": [
+      [
+       "You waved until",
+       "the lights were *gone.*"
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  },
+  {
+   "type": "swap",
+   "p": {
+    "g": 1,
+    "r": 2
+   },
+   "source": "Gilovich and Medvec, 1994. Yeung and Feldman, 2022",
+   "lines": [
+    {
+     "t": "In 1994, two psychologists studied regret.",
+     "cap": [
+      [
+       "In 1994, two psychologists",
+       "studied *regret.*"
+      ]
+     ],
+     "pause": 0.4
+    },
+    {
+     "t": "At first, what we did hurts more.",
+     "cap": [
+      [
+       "At first, what we *did*",
+       "hurts more."
+      ]
+     ],
+     "pause": 0.45
+    },
+    {
+     "t": "Years later, it's more often what we didn't.",
+     "cap": [
+      [
+       "Years later, it’s more",
+       "often what we *didn’t.*"
+      ]
+     ],
+     "pause": 0.45
+    },
+    {
+     "t": "A newer test found it weaker, but mostly still there.",
+     "cap": [
+      [
+       "A newer test found",
+       "it *weaker,*"
+      ],
+      [
+       "but mostly",
+       "still there."
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  },
+  {
+   "type": "redlight",
+   "lines": [
+    {
+     "t": "A wrong word gets an ending. A swallowed one stays open.",
+     "cap": [
+      [
+       "A wrong word",
+       "gets an *ending.*"
+      ],
+      [
+       "A *swallowed* one",
+       "stays open."
+      ]
+     ],
+     "pause": 0.5
+    },
+    {
+     "t": "So you say it at red lights, to an empty seat.",
+     "cap": [
+      [
+       "So you say it",
+       "at *red lights,*"
+      ],
+      [
+       "to an *empty* seat."
+      ]
+     ],
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "type": "away",
+   "p": {
+    "back": 1
+   },
+   "lines": [
+    {
+     "t": "Some of those sentences are out of time.",
+     "cap": [
+      [
+       "Some of those sentences",
+       "are out of *time.*"
+      ]
+     ],
+     "pause": 0.5
+    },
+    {
+     "t": "One of them, probably, isn't.",
+     "cap": [
+      [
+       "One of them, probably,",
+       "*isn’t.*"
+      ]
+     ],
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "type": "final",
+   "p": {
+    "invite": "Follow, if you waved and said nothing.",
+    "obj": "person"
+   },
+   "lines": [
+    {
+     "t": "Say the warm thing, while the car is still in the driveway.",
+     "cap": [
+      [
+       "Say the *warm* thing"
+      ],
+      [
+       "while the car is still",
+       "in the *driveway.*"
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  }
+ ]
+}
