@@ -1,0 +1,383 @@
+{
+ "title": "“You can return it” often means “please love it”",
+ "speed": 1.09,
+ "tune": 4,
+ "hook": [
+  "“You can return it”",
+  "often means",
+  "“please love it”"
+ ],
+ "scenes": [
+  {
+   "type": "h_return",
+   "lines": [
+    {
+     "t": "You can return it, often means, please love it.",
+     "cap": [],
+     "pause": 0.3
+    },
+    {
+     "t": "Giving a gift can feel scarier than getting one. And the reason isn't the gift.",
+     "cap": [
+      "Giving a gift can feel",
+      "*scarier* than getting one.",
+      "And the reason",
+      "*isn’t* the gift."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     0.1,
+     "pop",
+     0.1
+    ],
+    [
+     0,
+     1.35,
+     "chime",
+     0.06
+    ],
+    [
+     1,
+     3.3,
+     "knock",
+     0.08
+    ]
+   ]
+  },
+  {
+   "type": "guess",
+   "n": 1,
+   "lines": [
+    {
+     "t": "One. A gift is a guess about them.",
+     "cap": [
+      "*One.* A gift is",
+      "a *guess* about them."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "It says, this is who I think you are.",
+     "cap": [
+      "It says, this is who",
+      "I think *you* are."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "So you stand in the shop for an hour. Candle? Cactus? Is a cactus rude?",
+     "cap": [
+      "So you stand in the shop",
+      "for an *hour.* Candle?",
+      "Cactus? Is a cactus *rude?*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "And nobody wants to get their favourite person wrong.",
+     "cap": [
+      "And nobody wants to get their",
+      "favourite person *wrong.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     0.9,
+     "tick",
+     0.08
+    ],
+    [
+     1,
+     0.5,
+     "pop",
+     0.06
+    ],
+    [
+     2,
+     1.9,
+     "tick",
+     0.08
+    ],
+    [
+     2,
+     2.7,
+     "tick",
+     0.08
+    ],
+    [
+     3,
+     1.4,
+     "low",
+     0.08
+    ]
+   ]
+  },
+  {
+   "type": "oneface",
+   "n": 2,
+   "src": "Galak, Givi & Williams, 2016",
+   "lines": [
+    {
+     "t": "Two. You're waiting for one face.",
+     "cap": [
+      "*Two.* You’re waiting",
+      "for one *face.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "The paper tears. You stop breathing.",
+     "cap": [
+      "The paper tears.",
+      "You *stop* breathing."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Research suggests givers focus on that moment. The one who gets it cares more about the months after.",
+     "cap": [
+      "Research suggests givers",
+      "focus on *that* *moment.*",
+      "The one who gets it cares",
+      "more about the *months* after."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "So a quiet, oh, nice, can still be their favourite jumper by March.",
+     "cap": [
+      "So a quiet “oh, nice”",
+      "can still be their *favourite*",
+      "jumper by March."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0.15,
+     "knock",
+     0.08
+    ],
+    [
+     2,
+     2.9,
+     "pop",
+     0.05
+    ],
+    [
+     2,
+     3.4,
+     "pop",
+     0.05
+    ],
+    [
+     2,
+     3.9,
+     "pop",
+     0.05
+    ]
+   ]
+  },
+  {
+   "type": "inbox",
+   "n": 3,
+   "lines": [
+    {
+     "t": "Three. You put a bit of yourself in the box.",
+     "cap": [
+      "*Three.* You put a bit",
+      "of *yourself* in the box."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "The thing they said in June. The four shops.",
+     "cap": [
+      "The thing they said in *June.*",
+      "The *four* shops."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "So if they don't like the jumper, it can feel like they don't like you.",
+     "cap": [
+      "So if they don’t like",
+      "the jumper, it can feel like",
+      "they don’t like *you.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "They're just looking at a jumper.",
+     "cap": [
+      "They’re *just* looking",
+      "at a jumper."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0.4,
+     "pop",
+     0.06
+    ],
+    [
+     1,
+     1.7,
+     "pop",
+     0.06
+    ],
+    [
+     2,
+     2.2,
+     "low",
+     0.08
+    ],
+    [
+     3,
+     0.5,
+     "tick",
+     0.08
+    ]
+   ]
+  },
+  {
+   "type": "torch",
+   "n": 4,
+   "lines": [
+    {
+     "t": "And four. Some gifts carry words.",
+     "cap": [
+      "And *four.* Some gifts",
+      "carry *words.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Dad never says, I love you. He gives you a torch. With spare batteries.",
+     "cap": [
+      "Dad never says, I love you.",
+      "He gives you a *torch.*",
+      "With *spare* batteries."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "That's Dad for, I worry when it's dark.",
+     "cap": [
+      "That’s Dad for,",
+      "I *worry* when it’s dark."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "He did say it.",
+     "cap": [
+      "He *did* say it."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     1.9,
+     "pop",
+     0.07
+    ],
+    [
+     1,
+     3.2,
+     "tick",
+     0.09
+    ],
+    [
+     3,
+     0.1,
+     "chime",
+     0.08
+    ]
+   ]
+  },
+  {
+   "type": "lookup",
+   "lines": [
+    {
+     "t": "So next time you open something, look up.",
+     "cap": [
+      "So next time you open",
+      "something, *look* *up.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Say one true thing. You thought of me.",
+     "cap": [
+      "Say one *true* thing.",
+      "You *thought* of me."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "That's the part they were scared about.",
+     "cap": [
+      "That’s the part they",
+      "were *scared* about."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     1.6,
+     "low",
+     0.06
+    ],
+    [
+     1,
+     1.4,
+     "pop",
+     0.08
+    ],
+    [
+     2,
+     0.4,
+     "chime",
+     0.07
+    ]
+   ]
+  },
+  {
+   "type": "sign",
+   "lines": [
+    {
+     "t": "Understand people.",
+     "cap": [],
+     "pause": 0.17
+    },
+    {
+     "t": "Understand yourself.",
+     "cap": [],
+     "pause": 0.24
+    },
+    {
+     "t": "Follow for more.",
+     "cap": [],
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
