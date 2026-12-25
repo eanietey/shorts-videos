@@ -1,0 +1,167 @@
+{
+ "title": "Why You Stayed Too Long",
+ "music": "dm",
+ "scenes": [
+  {
+   "type": "stop",
+   "lines": [
+    {
+     "t": "You stayed, because you'd already stayed.",
+     "cap": [
+      [
+       "You *stayed,* because",
+       "you’d already stayed."
+      ]
+     ],
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "type": "hour",
+   "lines": [
+    {
+     "t": "Forty minutes in the snow, for one bus.",
+     "cap": [
+      [
+       "*Forty* minutes in the snow,",
+       "for one bus."
+      ]
+     ],
+     "pause": 0.4
+    },
+    {
+     "t": "And if you leave now, they were for nothing.",
+     "cap": [
+      [
+       "And if you leave now,",
+       "they were for *nothing.*"
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  },
+  {
+   "type": "tickets",
+   "source": "Arkes and Blumer, 1985",
+   "lines": [
+    {
+     "t": "In a 1985 study, students imagined two ski trips, both already paid for.",
+     "cap": [
+      [
+       "In a 1985 study,",
+       "students *imagined*"
+      ],
+      [
+       "two ski trips,",
+       "both already *paid* for."
+      ]
+     ],
+     "pause": 0.5
+    },
+    {
+     "t": "More than half chose the one they'd enjoy less. It had cost more.",
+     "cap": [
+      [
+       "More than half chose the one",
+       "they’d enjoy *less.*"
+      ],
+      [
+       "It had *cost* more."
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  },
+  {
+   "type": "desk",
+   "lines": [
+    {
+     "t": "The book you don't even like. The plan you made at nineteen.",
+     "cap": [
+      [
+       "The book you",
+       "don’t even *like.*"
+      ],
+      [
+       "The plan you made",
+       "at *nineteen.*"
+      ]
+     ],
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "type": "well",
+   "lines": [
+    {
+     "t": "We keep paying, so the first payment won't look foolish.",
+     "cap": [
+      [
+       "We keep *paying,*"
+      ],
+      [
+       "so the first payment",
+       "won’t look *foolish.*"
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  },
+  {
+   "type": "go",
+   "lines": [
+    {
+     "t": "But the forty minutes are gone, even if the bus comes.",
+     "cap": [
+      [
+       "But the forty minutes",
+       "are *gone,*"
+      ],
+      [
+       "even if the bus comes."
+      ]
+     ],
+     "pause": 0.9
+    },
+    {
+     "t": "If you'd only just got here, would you wait?",
+     "cap": [
+      [
+       "If you’d only just got here,",
+       "would you *wait?*"
+      ]
+     ],
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "type": "final",
+   "p": {
+    "obj": "person",
+    "invite": "Follow, if you’re still at that bus stop."
+   },
+   "lines": [
+    {
+     "t": "The years you gave were real. They don't get to choose the next one.",
+     "cap": [
+      [
+       "The years you gave",
+       "were *real.*"
+      ],
+      [
+       "They don’t get to choose",
+       "the *next* one."
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  }
+ ]
+}
