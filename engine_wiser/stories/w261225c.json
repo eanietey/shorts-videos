@@ -1,0 +1,21 @@
+{"title":"Lonely in a Full Room","music":"dm","scenes":[
+{"type":"party","lines":[
+ {"t":"You laughed a second late.","cap":[["You laughed","a second *late.*"]],"pause":0.45},
+ {"t":"Nobody noticed.","cap":[["*Nobody* noticed."]],"pause":0.7}]},
+{"type":"far","lines":[
+ {"t":"The room was full. And you felt further away than you do alone.","cap":[["The room was *full.*"],["And you felt","further *away*"],["than you do *alone.*"]],"pause":0.8}]},
+{"type":"asked","lines":[
+ {"t":"Someone asked how you were.","cap":[["Someone asked","how you *were.*"]],"pause":0.35},
+ {"t":"You said, fine.","cap":[["You said, *fine.*"]],"pause":0.45},
+ {"t":"And the talk moved on.","cap":[["And the talk","moved *on.*"]],"pause":0.8}]},
+{"type":"coats","lines":[
+ {"t":"So you went and stood with the coats, for a minute.","cap":[["So you went and stood","with the *coats,*"],["for a *minute.*"]],"pause":0.4},
+ {"t":"Just to stop smiling.","cap":[["Just to stop *smiling.*"]],"pause":1.0}]},
+{"type":"coats","p":{"near":1,"open":1},"lines":[
+ {"t":"It wasn't people you were missing.","cap":[["It wasn’t *people*","you were missing."]],"pause":0.5},
+ {"t":"It was someone who asks twice.","cap":[["It was someone","who asks *twice.*"]],"pause":1.0}]},
+{"type":"room","lines":[
+ {"t":"And across the room, somebody else just laughed a second late.","cap":[["And *across* the room,"],["somebody else just","laughed a second *late.*"]],"pause":0.6},
+ {"t":"Go and ask them twice.","cap":[["Go and ask *them* twice."]],"pause":1.1}]},
+{"type":"final","p":{"invite":"Follow, if you know the coat room.","obj":"candle"},"lines":[
+ {"t":"A full room can't warm you, like one question that waits for the answer.","cap":[["A *full* room","can’t warm you"],["like one question","that *waits*","for the answer."]],"pause":0.7}]}]}
