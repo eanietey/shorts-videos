@@ -1,0 +1,19 @@
+{"title":"Why Silence Feels Like Punishment","music":"cm","scenes":[
+{"type":"sorry","lines":[
+ {"t":"You said sorry. You didn't know what for.","cap":[["You said *sorry.*"],["You didn’t know","what *for.*"]],"pause":0.6}]},
+{"type":"cupdown","p":{"put":1},"lines":[
+ {"t":"They hadn't shouted. They had just stopped answering.","cap":[["They hadn’t *shouted.*"],["They had just","stopped *answering.*"]],"pause":0.5},
+ {"t":"And put the cups down a little too gently.","cap":[["And put the cups down","a little too *gently.*"]],"pause":0.7}]},
+{"type":"ball","p":{"stop":1},"source":"Zadro, Williams and Richardson, 2004","lines":[
+ {"t":"In a 2004 study, people played a ball game on a screen.","cap":[["In a 2004 study,"],["people played a *ball*","game on a screen."]],"pause":0.4},
+ {"t":"Then the ball stopped coming to them.","cap":[["Then the ball","*stopped* coming to them."]],"pause":0.6},
+ {"t":"It hurt about as much, even when they thought it was only a computer.","cap":[["It hurt about as *much*"],["even when they thought","it was only a *computer.*"]],"pause":0.9}]},
+{"type":"kitchen","lines":[
+ {"t":"Now imagine it from someone who knows how you take your coffee.","cap":[["Now imagine it","from someone who *knows*"],["how you take your *coffee.*"]],"pause":0.9}]},
+{"type":"kitchen","p":{"note":1},"lines":[
+ {"t":"Some people go quiet because they have no words yet.","cap":[["Some people go quiet"],["because they have","no words *yet.*"]],"pause":0.4},
+ {"t":"They can still say, give me an hour.","cap":[["They can still say:","give me an *hour.*"]],"pause":0.9}]},
+{"type":"guess","lines":[
+ {"t":"The other kind lets you stand there and wonder.","cap":[["The *other* kind lets you","stand there and wonder."]],"pause":1.1}]},
+{"type":"final","p":{"invite":"Follow, if you ever apologized to a door.","obj":"person"},"lines":[
+ {"t":"Quiet isn't cruel. Leaving someone to guess is.","cap":[["Quiet isn’t *cruel.*"],["Leaving someone","to *guess* is."]],"pause":0.7}]}]}
