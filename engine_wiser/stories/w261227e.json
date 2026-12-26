@@ -1,0 +1,195 @@
+{
+ "title": "When You Stop Texting First",
+ "music": "dm",
+ "scenes": [
+  {
+   "type": "quiet",
+   "p": {},
+   "lines": [
+    {
+     "t": "You stopped texting first.",
+     "cap": [
+      [
+       "You stopped",
+       "texting *first.*"
+      ]
+     ],
+     "pause": 0.45
+    },
+    {
+     "t": "And the phone went quiet.",
+     "cap": [
+      [
+       "And the phone",
+       "went *quiet.*"
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  },
+  {
+   "type": "weeks",
+   "p": {},
+   "lines": [
+    {
+     "t": "You just wanted to see how long it would take.",
+     "cap": [
+      [
+       "You just wanted to see",
+       "how *long* it would take."
+      ]
+     ],
+     "pause": 0.5
+    },
+    {
+     "t": "Four days. Then, three weeks.",
+     "cap": [
+      [
+       "*Four* days."
+      ],
+      [
+       "Then three *weeks.*"
+      ]
+     ],
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "type": "rope",
+   "p": {},
+   "lines": [
+    {
+     "t": "It's like a rope in the dark. You felt it move, and thought it was them.",
+     "cap": [
+      [
+       "It’s like a *rope*",
+       "in the dark."
+      ],
+      [
+       "You felt it *move,*"
+      ],
+      [
+       "and thought",
+       "it was *them.*"
+      ]
+     ],
+     "pause": 0.6
+    },
+    {
+     "t": "Then you stopped. And it just lay there.",
+     "cap": [
+      [
+       "Then you *stopped.*"
+      ],
+      [
+       "And it just *lay* there."
+      ]
+     ],
+     "pause": 0.85
+    }
+   ]
+  },
+  {
+   "type": "otherend",
+   "p": {},
+   "lines": [
+    {
+     "t": "Maybe they cared. But you were doing all the pulling.",
+     "cap": [
+      [
+       "Maybe they *cared.*"
+      ],
+      [
+       "But you were doing",
+       "*all* the pulling."
+      ]
+     ],
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "type": "later",
+   "p": {},
+   "lines": [
+    {
+     "t": "And while you waited for one name, another kept lighting up.",
+     "cap": [
+      [
+       "And while you waited",
+       "for *one* name,"
+      ],
+      [
+       "another kept",
+       "*lighting* up."
+      ]
+     ],
+     "pause": 0.45
+    },
+    {
+     "t": "You thought, later.",
+     "cap": [
+      [
+       "You thought, *later.*"
+      ]
+     ],
+     "pause": 0.85
+    }
+   ]
+  },
+  {
+   "type": "theirs",
+   "p": {},
+   "lines": [
+    {
+     "t": "On their phone, you're the one who went quiet.",
+     "cap": [
+      [
+       "On *their* phone,"
+      ],
+      [
+       "*you’re* the one",
+       "who went quiet."
+      ]
+     ],
+     "pause": 0.8
+    },
+    {
+     "t": "So tonight, answer that one first.",
+     "cap": [
+      [
+       "So tonight, answer",
+       "*that* one first."
+      ]
+     ],
+     "pause": 1.15
+    }
+   ]
+  },
+  {
+   "type": "final",
+   "p": {
+    "obj": "candle",
+    "invite": "Follow, if you were always the first text."
+   },
+   "lines": [
+    {
+     "t": "Put down the rope nobody's holding. You'll need that hand, for someone who is.",
+     "cap": [
+      [
+       "Put down the rope",
+       "*nobody’s* holding."
+      ],
+      [
+       "You’ll need that hand",
+       "for someone who *is.*"
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  }
+ ]
+}
