@@ -1,0 +1,204 @@
+{
+ "title": "They Think You Don’t Mind",
+ "music": "cm",
+ "scenes": [
+  {
+   "type": "lawn",
+   "p": {},
+   "lines": [
+    {
+     "t": "They think you don't mind.",
+     "cap": [
+      [
+       "They think",
+       "you don’t *mind.*"
+      ]
+     ],
+     "pause": 0.5
+    },
+    {
+     "t": "You never said you do.",
+     "cap": [
+      [
+       "You never *said*",
+       "you do."
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  },
+  {
+   "type": "joke",
+   "p": {},
+   "lines": [
+    {
+     "t": "The joke about you, at dinner. You smiled.",
+     "cap": [
+      [
+       "The *joke* about you,",
+       "at dinner."
+      ],
+      [
+       "You *smiled.*"
+      ]
+     ],
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "type": "phone",
+   "p": {
+    "time": "23:04",
+    "msgs": [
+     [
+      "l",
+      "quick favor?"
+     ],
+     [
+      "r",
+      "no problem!"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "t": "The favor, at eleven at night.",
+     "cap": [
+      [
+       "The *favor,* at eleven",
+       "at night."
+      ]
+     ],
+     "pause": 0.35
+    },
+    {
+     "t": "No problem, you said.",
+     "cap": [
+      [
+       "“No *problem,*” you said."
+      ]
+     ],
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "type": "path",
+   "p": {},
+   "lines": [
+    {
+     "t": "It's like the corner of a lawn. One person cuts across. Nothing happens.",
+     "cap": [
+      [
+       "It’s like the corner",
+       "of a *lawn.*"
+      ],
+      [
+       "One person cuts *across.*"
+      ],
+      [
+       "*Nothing* happens."
+      ]
+     ],
+     "pause": 0.5
+    },
+    {
+     "t": "So the next one does too.",
+     "cap": [
+      [
+       "So the *next* one",
+       "does too."
+      ]
+     ],
+     "pause": 0.5
+    },
+    {
+     "t": "One day, there's a path. And nobody remembers the grass.",
+     "cap": [
+      [
+       "One day, there’s a *path.*"
+      ],
+      [
+       "And nobody remembers",
+       "the *grass.*"
+      ]
+     ],
+     "pause": 0.85
+    }
+   ]
+  },
+  {
+   "type": "around",
+   "p": {},
+   "lines": [
+    {
+     "t": "They should have looked.",
+     "cap": [
+      [
+       "They should have *looked.*"
+      ]
+     ],
+     "pause": 0.6
+    },
+    {
+     "t": "But most of them would go around, if they knew somebody lived here.",
+     "cap": [
+      [
+       "But most of them",
+       "would go *around,*"
+      ],
+      [
+       "if they knew somebody",
+       "*lived* here."
+      ]
+     ],
+     "pause": 0.75
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "p": {},
+   "lines": [
+    {
+     "t": "So say it once. Small. Please, not that joke.",
+     "cap": [
+      [
+       "So say it *once.*",
+       "Small."
+      ],
+      [
+       "“Please, not *that* joke.”"
+      ]
+     ],
+     "pause": 1.05
+    }
+   ]
+  },
+  {
+   "type": "final",
+   "p": {
+    "obj": "person",
+    "invite": "Follow, if you always say “no problem.”"
+   },
+   "lines": [
+    {
+     "t": "A worn path can turn back to grass. Someone has to say, go around.",
+     "cap": [
+      [
+       "A worn path can",
+       "turn back to *grass.*"
+      ],
+      [
+       "Someone has to say,",
+       "go *around.*"
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  }
+ ]
+}

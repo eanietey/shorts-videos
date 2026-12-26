@@ -1,0 +1,167 @@
+{
+ "title": "Everyone Else Looked Fine",
+ "music": "em",
+ "scenes": [
+  {
+   "type": "nod",
+   "p": {},
+   "lines": [
+    {
+     "t": "You nodded. You had no idea.",
+     "cap": [
+      [
+       "You nodded.",
+       "You had *no idea.*"
+      ]
+     ],
+     "pause": 0.45
+    },
+    {
+     "t": "Everyone else was nodding too. So it had to be just you.",
+     "cap": [
+      [
+       "Everyone *else*",
+       "was nodding too."
+      ],
+      [
+       "So it had to be",
+       "just *you.*"
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  },
+  {
+   "type": "ajar",
+   "p": {},
+   "lines": [
+    {
+     "t": "In a 1987 study, confused people who didn't ask for help said they were afraid of looking foolish.",
+     "cap": [
+      [
+       "In a 1987 study,",
+       "*confused* people",
+       "who didn’t ask for help"
+      ],
+      [
+       "said they were afraid",
+       "of looking *foolish.*"
+      ]
+     ],
+     "pause": 0.55
+    },
+    {
+     "t": "The others hadn't asked either. They thought, those people must understand.",
+     "cap": [
+      [
+       "The *others* hadn’t",
+       "asked either."
+      ],
+      [
+       "They thought, those people",
+       "must *understand.*"
+      ]
+     ],
+     "pause": 0.8
+    }
+   ],
+   "source": "Miller and McFarland, 1987"
+  },
+  {
+   "type": "prams",
+   "p": {},
+   "lines": [
+    {
+     "t": "The other new parents, so calm.",
+     "cap": [
+      [
+       "The other new parents,",
+       "so *calm.*"
+      ]
+     ],
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "type": "party",
+   "p": {},
+   "lines": [
+    {
+     "t": "The friends, so sure of their lives.",
+     "cap": [
+      [
+       "The friends, so *sure*",
+       "of their lives."
+      ]
+     ],
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "type": "seen",
+   "p": {},
+   "lines": [
+    {
+     "t": "But they looked around too. And there you were, nodding.",
+     "cap": [
+      [
+       "But *they* looked",
+       "around too."
+      ],
+      [
+       "And there you were,",
+       "*nodding.*"
+      ]
+     ],
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "type": "hand",
+   "p": {},
+   "lines": [
+    {
+     "t": "Then somebody says, sorry, I'm lost. And the whole room breathes out.",
+     "cap": [
+      [
+       "Then somebody says,",
+       "“sorry, I’m *lost.*”"
+      ],
+      [
+       "And the whole room",
+       "breathes *out.*"
+      ]
+     ],
+     "pause": 1.1
+    }
+   ]
+  },
+  {
+   "type": "final",
+   "p": {
+    "obj": "chairs",
+    "invite": "Follow, if you nodded and had no idea."
+   },
+   "lines": [
+    {
+     "t": "Say you're lost. You'd be surprised who was waiting to be lost with you.",
+     "cap": [
+      [
+       "Say you’re *lost.*"
+      ],
+      [
+       "You’d be surprised",
+       "who was waiting to be",
+       "lost *with* you."
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  }
+ ]
+}
