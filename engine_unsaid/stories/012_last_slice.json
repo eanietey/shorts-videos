@@ -1,0 +1,380 @@
+{
+ "title": "5 signs you matter more to someone than they say",
+ "speed": 1.09,
+ "tune": 5,
+ "hook": [
+  "They weren’t full.",
+  "They saved you",
+  "the last slice."
+ ],
+ "scenes": [
+  {
+   "type": "h_slice",
+   "lines": [
+    {
+     "t": "They weren't full. They saved you the last slice.",
+     "cap": [],
+     "pause": 0.3
+    },
+    {
+     "t": "Five signs you matter more than they say. You may have missed about half of them.",
+     "cap": [
+      "Five signs you *matter* more",
+      "than they *say.*",
+      "You may have *missed*",
+      "about *half* of them."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     0.05,
+     "pop",
+     0.1
+    ],
+    [
+     0,
+     1.5,
+     "low",
+     0.1
+    ],
+    [
+     1,
+     2.2,
+     "whoosh",
+     0.05
+    ]
+   ]
+  },
+  {
+   "type": "biscuit2",
+   "n": 1,
+   "lines": [
+    {
+     "t": "One. The bigger half goes to you.",
+     "cap": [
+      "*One.* The *bigger* half",
+      "goes to you."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "They snap the biscuit. They look at both bits. For quite a while.",
+     "cap": [
+      "They snap the biscuit.",
+      "They look at both bits.",
+      "For quite a *while.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Then they say, it was even. It was not even.",
+     "cap": [
+      "Then they say, it was *even.*",
+      "It was not *even.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0.4,
+     "knock",
+     0.12
+    ],
+    [
+     2,
+     0.2,
+     "pop",
+     0.07
+    ]
+   ]
+  },
+  {
+   "type": "tenoclock",
+   "n": 2,
+   "lines": [
+    {
+     "t": "Two. They remember your dates.",
+     "cap": [
+      "*Two.* They remember",
+      "your *dates.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Your interview's at ten. At nine fifty-eight, your phone lights up.",
+     "cap": [
+      "Your interview’s at ten.",
+      "At nine fifty-eight,",
+      "your phone lights *up.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You mentioned it once. In March.",
+     "cap": [
+      "You mentioned it *once.*",
+      "In *March.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0.6,
+     "tick",
+     0.09
+    ],
+    [
+     1,
+     1.1,
+     "tick",
+     0.09
+    ],
+    [
+     1,
+     2.5,
+     "chime",
+     0.08
+    ]
+   ]
+  },
+  {
+   "type": "emptychair",
+   "n": 3,
+   "lines": [
+    {
+     "t": "Three. They defend you when you're not there.",
+     "cap": [
+      "*Three.* They defend you when",
+      "you’re not *there.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Someone starts a joke about you. They put down their fork.",
+     "cap": [
+      "Someone starts a joke",
+      "about you. They put down",
+      "their *fork.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Actually, I like that about them.",
+     "cap": [
+      "Actually, I *like* that",
+      "about them."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     2.3,
+     "knock",
+     0.13
+    ],
+    [
+     2,
+     0.1,
+     "pop",
+     0.07
+    ]
+   ]
+  },
+  {
+   "type": "manual",
+   "n": 4,
+   "lines": [
+    {
+     "t": "Four. They've quietly learned the manual.",
+     "cap": [
+      "*Four.* They’ve quietly learned",
+      "the *manual.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "No tomatoes. Window seat. Never, ever, before coffee.",
+     "cap": [
+      "No tomatoes. Window seat.",
+      "Never, ever, before *coffee.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "They forget their own keys. They know your soup.",
+     "cap": [
+      "They forget their own *keys.*",
+      "They know your *soup.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0.0,
+     "tick",
+     0.08
+    ],
+    [
+     1,
+     0.9,
+     "tick",
+     0.08
+    ],
+    [
+     1,
+     2.0,
+     "tick",
+     0.08
+    ],
+    [
+     2,
+     0.7,
+     "knock",
+     0.08
+    ]
+   ]
+  },
+  {
+   "type": "drawer",
+   "n": 5,
+   "lines": [
+    {
+     "t": "And five. They make room.",
+     "cap": [
+      "And *five.*",
+      "They make *room.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "A second toothbrush. A shelf. One empty drawer.",
+     "cap": [
+      "A second toothbrush.",
+      "A shelf. One *empty* drawer."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Nobody empties a drawer by accident.",
+     "cap": [
+      "Nobody empties a drawer",
+      "by *accident.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0.1,
+     "pop",
+     0.07
+    ],
+    [
+     1,
+     2.2,
+     "whoosh",
+     0.08
+    ],
+    [
+     2,
+     1.1,
+     "chime",
+     0.06
+    ]
+   ]
+  },
+  {
+   "type": "sawthat",
+   "src": "Visserman et al., 2019",
+   "lines": [
+    {
+     "t": "In two studies, couples missed about half of each other's everyday sacrifices.",
+     "cap": [
+      "In two studies, couples missed",
+      "about *half* of each other’s",
+      "everyday *sacrifices.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "And nobody gets thanked for the ones nobody saw.",
+     "cap": [
+      "And nobody gets thanked for",
+      "the ones nobody *saw.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "One sign proves nothing. Some people really are full.",
+     "cap": [
+      "One sign proves nothing.",
+      "Some people really *are* full."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "But today, try to catch one. And say, I saw that.",
+     "cap": [
+      "But today, try to catch *one.*",
+      "And say, I *saw* that."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "The bigger half. Thank you.",
+     "cap": [
+      "The bigger half.",
+      "*Thank* you."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     1.6,
+     "low",
+     0.07
+    ],
+    [
+     3,
+     1.6,
+     "chime",
+     0.08
+    ]
+   ]
+  },
+  {
+   "type": "sign",
+   "lines": [
+    {
+     "t": "Understand people.",
+     "cap": [],
+     "pause": 0.17
+    },
+    {
+     "t": "Understand yourself.",
+     "cap": [],
+     "pause": 0.24
+    },
+    {
+     "t": "Follow for more.",
+     "cap": [],
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
