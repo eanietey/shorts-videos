@@ -29,5 +29,10 @@ In engine/: `pip install --break-system-packages -q cairocffi numpy`, save quest
 `QUIZ_JSON=questions.json QUIZ_EP=<EP> QUIZ_HOOK="<HOOK>" QUIZ_TEASER="<TEASER>" python3 quiz_maker.py stills`
 Look at the s3_*.png frames: nothing cut off or overlapping (shorten the wording if so), label "SMARTY OR NOT · DAILY #<EP>", question 1 readable in the first frame. Then the same line with `QUIZ_OUT=out.mp4` in front and `full` at the end. Check size and sound with ffprobe.
 
+## Voice (every video, owner's rule from 2026-12-26)
+The British voice reads the questions, the options and the answers aloud. After the render, write say.json (3 objects with q, opts, ans: see the top of read_aloud.py and the examples in engine/say/) and run
+`python3 read_aloud.py daily say.json out.mp4 voiced.mp4`
+It installs what it needs (about 350 MB, once). It must end with "VOICE OK"; if it names a line that is TOO LONG, shorten that line and run it again. If the voice's files can't be downloaded after three tries, use out.mp4 so that no slot stays empty, leave `voice` out of the doc and say so. voiced.mp4 is the finished video: save, upload and push that one. Set `voice` true on the doc.
+
 ## Save in the app (collection "videos")
 status "edit", date = the day it posts, ep, hookText, teaser, quiz, script ("1. SPACE: Question? Answer: X", one per paragraph), title, description (line 1 "👉 Got 3/3? Follow. Got 0/3? Follow harder. New quiz every day!", line 2 "Smarty or Not Daily #<EP> · <3 fields>. Comment your answers BEFORE the reveal, then your score!", line 3 "#quiz #brainteaser #shorts"), tags (10 lowercase, comma-separated, including "smarty or not"), hashtags "#quiz #brainteaser #shorts", topic "Quiz: <fields in lowercase>", video (/_blob/ url), pub, file "Smarty or Not Daily <EP>.mp4". A new doc (id "q"+YYYYMMDD+slot) also gets tool "Quiz", hook "Only 1% get all 3 right", link "", yt false, tt false, ig false, views 0, likes 0, subs 0.

@@ -1,0 +1,301 @@
+[
+ {
+  "q": "Europe's longest river is which one?",
+  "opts": [
+   "The Danube",
+   "The Rhine",
+   "The Volga",
+   "The Thames"
+  ],
+  "ans": "It's the Volga!"
+ },
+ {
+  "q": "Which bird can fly backwards?",
+  "opts": [
+   "A swallow",
+   "A hummingbird",
+   "An eagle",
+   "An owl"
+  ],
+  "ans": "The hummingbird!"
+ },
+ {
+  "q": "Christmas trees came from which country?",
+  "opts": [
+   "Germany",
+   "England",
+   "The USA",
+   "Norway"
+  ],
+  "ans": "Germany!"
+ },
+ {
+  "q": "How many Earths could fit inside the sun?",
+  "opts": [
+   "About a hundred",
+   "A thousand",
+   "A billion",
+   "A million"
+  ],
+  "ans": "About one million!"
+ },
+ {
+  "q": "Bamboo is actually a giant kind of what?",
+  "opts": [
+   "Tree",
+   "Grass",
+   "Fern",
+   "Cactus"
+  ],
+  "ans": "Grass!"
+ },
+ {
+  "q": "Lightning, or the sun's surface: which is hotter?",
+  "opts": [
+   "Lightning",
+   "The sun's surface",
+   "Exactly equal",
+   "It depends on the storm"
+  ],
+  "ans": "Lightning!"
+ },
+ {
+  "q": "The word salary comes from the Latin word for what?",
+  "opts": [
+   "Gold",
+   "Bread",
+   "Work",
+   "Salt"
+  ],
+  "ans": "Salt!"
+ },
+ {
+  "q": "Which pole is colder, north or south?",
+  "opts": [
+   "The South Pole",
+   "The North Pole",
+   "Both the same",
+   "Neither freezes"
+  ],
+  "ans": "The South Pole!"
+ },
+ {
+  "q": "Which animal tastes with its feet?",
+  "opts": [
+   "A dog",
+   "A snake",
+   "A butterfly",
+   "An owl"
+  ],
+  "ans": "The butterfly!"
+ },
+ {
+  "q": "The dot above a small letter i is called a what?",
+  "opts": [
+   "A point",
+   "A tittle",
+   "A speck",
+   "A jot"
+  ],
+  "ans": "A tittle! Yes, really."
+ },
+ {
+  "q": "Is the blood in your veins ever blue?",
+  "opts": [
+   "Yes, before oxygen",
+   "No, it's always red",
+   "Only in cold weather"
+  ],
+  "ans": "No! It's always red."
+ },
+ {
+  "q": "Which continent is in all four hemispheres?",
+  "opts": [
+   "Asia",
+   "South America",
+   "Africa",
+   "Europe"
+  ],
+  "ans": "Africa!"
+ },
+ {
+  "q": "Why are flamingos pink?",
+  "opts": [
+   "They're born that way",
+   "Their food",
+   "Sunburn",
+   "Their blood shows"
+  ],
+  "ans": "It's their food!"
+ },
+ {
+  "q": "The word muscle comes from the Latin for what?",
+  "opts": [
+   "Strong arm",
+   "Iron rope",
+   "Hard work",
+   "Little mouse"
+  ],
+  "ans": "Little mouse!"
+ },
+ {
+  "q": "Gravity on the space station is about how strong?",
+  "opts": [
+   "Ninety percent of Earth's",
+   "Zero",
+   "Ten percent",
+   "Fifty percent"
+  ],
+  "ans": "About ninety percent of Earth's!"
+ },
+ {
+  "q": "Which country grows the most coffee?",
+  "opts": [
+   "Colombia",
+   "Brazil",
+   "Ethiopia",
+   "Vietnam"
+  ],
+  "ans": "Brazil!"
+ },
+ {
+  "q": "In London, Big Ben is the name of what?",
+  "opts": [
+   "The clock tower",
+   "The clock face",
+   "The great bell",
+   "The whole palace"
+  ],
+  "ans": "The great bell!"
+ },
+ {
+  "q": "The lead in a pencil is actually made of what?",
+  "opts": [
+   "Graphite",
+   "Lead",
+   "Charcoal",
+   "Tin"
+  ],
+  "ans": "Graphite!"
+ },
+ {
+  "q": "About half our oxygen comes from where?",
+  "opts": [
+   "Rainforests",
+   "Grasslands",
+   "The ocean",
+   "Farm crops"
+  ],
+  "ans": "The ocean!"
+ },
+ {
+  "q": "Which country has a dragon on its flag?",
+  "opts": [
+   "China",
+   "Japan",
+   "Vietnam",
+   "Bhutan"
+  ],
+  "ans": "Bhutan!"
+ },
+ {
+  "q": "What makes a bull charge at the cape?",
+  "opts": [
+   "The red colour",
+   "The movement",
+   "The smell",
+   "The crowd's noise"
+  ],
+  "ans": "The movement!"
+ },
+ {
+  "q": "What is the largest country in Africa?",
+  "opts": [
+   "Nigeria",
+   "Egypt",
+   "D R Congo",
+   "Algeria"
+  ],
+  "ans": "Algeria!"
+ },
+ {
+  "q": "What was the first sport ever played on the moon?",
+  "opts": [
+   "Golf",
+   "Baseball",
+   "Football",
+   "Frisbee"
+  ],
+  "ans": "Golf!"
+ },
+ {
+  "q": "Which part of you has no blood vessels?",
+  "opts": [
+   "The tongue",
+   "The earlobe",
+   "The cornea",
+   "The lips"
+  ],
+  "ans": "The cornea, in your eye!"
+ },
+ {
+  "q": "Where is Earth's longest mountain range?",
+  "opts": [
+   "The Andes",
+   "The Himalayas",
+   "The Rockies",
+   "Under the ocean"
+  ],
+  "ans": "Under the ocean!"
+ },
+ {
+  "q": "The word robot comes from a word meaning what?",
+  "opts": [
+   "Metal man",
+   "Forced labour",
+   "Machine",
+   "Toy"
+  ],
+  "ans": "Forced labour!"
+ },
+ {
+  "q": "Saffron comes from which flower?",
+  "opts": [
+   "Crocus",
+   "Rose",
+   "Tulip",
+   "Marigold"
+  ],
+  "ans": "The crocus!"
+ },
+ {
+  "q": "Which planet has the fastest winds?",
+  "opts": [
+   "Jupiter",
+   "Neptune",
+   "Saturn",
+   "Venus"
+  ],
+  "ans": "Neptune!"
+ },
+ {
+  "q": "Which ancient wonder is still standing?",
+  "opts": [
+   "The Colossus of Rhodes",
+   "The Hanging Gardens",
+   "The Lighthouse",
+   "The Great Pyramid"
+  ],
+  "ans": "The Great Pyramid!"
+ },
+ {
+  "q": "Which part of a chilli is the hottest?",
+  "opts": [
+   "The seeds",
+   "The skin",
+   "The white pith",
+   "The tip"
+  ],
+  "ans": "The white pith!"
+ }
+]

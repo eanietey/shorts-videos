@@ -1,0 +1,62 @@
+[
+ {
+  "q": "Which organ pumps your blood?",
+  "opts": [
+   "Lungs",
+   "Liver",
+   "Heart",
+   "Brain"
+  ],
+  "ans": "The heart! It's about fist sized."
+ },
+ {
+  "q": "Which part of a plant drinks water from the soil?",
+  "opts": [
+   "Roots",
+   "Leaves",
+   "Flowers",
+   "Seeds"
+  ],
+  "ans": "The roots! Then up the stem."
+ },
+ {
+  "q": "Which gas makes up most of the air?",
+  "opts": [
+   "Oxygen",
+   "Carbon dioxide",
+   "Nitrogen",
+   "Hydrogen"
+  ],
+  "ans": "Nitrogen! About seventy-eight percent."
+ },
+ {
+  "q": "The first webcam was pointed at what?",
+  "opts": [
+   "A fish tank",
+   "A coffee pot",
+   "A street",
+   "A cat"
+  ],
+  "ans": "A coffee pot! Cambridge, nineteen ninety-one."
+ },
+ {
+  "q": "What is stored in a camel's hump?",
+  "opts": [
+   "Water",
+   "Air",
+   "Milk",
+   "Fat"
+  ],
+  "ans": "Fat! The water idea is a myth."
+ },
+ {
+  "q": "What colour is a sunset on Mars?",
+  "opts": [
+   "Red",
+   "Orange",
+   "Blue",
+   "Purple"
+  ],
+  "ans": "Blue! Martian dust scatters blue light."
+ }
+]

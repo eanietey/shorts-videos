@@ -1,0 +1,32 @@
+[
+ {
+  "q": "How much body heat leaves through your head?",
+  "opts": [
+   "Half",
+   "Forty percent",
+   "Ten",
+   "Seventy-five"
+  ],
+  "ans": "About ten percent! Your head only loses its fair share."
+ },
+ {
+  "q": "Where does a pineapple grow?",
+  "opts": [
+   "A palm tree",
+   "A vine",
+   "A ground plant",
+   "Underground"
+  ],
+  "ans": "On the ground! From the middle of a spiky plant."
+ },
+ {
+  "q": "How long is a marathon?",
+  "opts": [
+   "Thirteen point one miles",
+   "Twenty-six point two",
+   "Thirty",
+   "Fifty"
+  ],
+  "ans": "Twenty-six point two miles! Fixed back in nineteen twenty-one."
+ }
+]

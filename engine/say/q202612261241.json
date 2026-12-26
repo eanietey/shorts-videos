@@ -1,0 +1,32 @@
+[
+ {
+  "q": "What shape is a falling raindrop?",
+  "opts": [
+   "A teardrop",
+   "A hamburger bun",
+   "A cone",
+   "A diamond"
+  ],
+  "ans": "A bun! Air pushes up and flattens it."
+ },
+ {
+  "q": "In Denmark at New Year, people smash old what?",
+  "opts": [
+   "Eggs",
+   "Pumpkins",
+   "Mirrors",
+   "Plates"
+  ],
+  "ans": "Plates! On friends' doors, to bring them luck."
+ },
+ {
+  "q": "The word quarantine comes from Italian for what?",
+  "opts": [
+   "Seven days",
+   "Fourteen days",
+   "Forty days",
+   "A hundred days"
+  ],
+  "ans": "Forty days! That's how long Venice kept ships waiting."
+ }
+]

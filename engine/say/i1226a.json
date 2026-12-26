@@ -1,0 +1,32 @@
+[
+ {
+  "q": "What colour were the first farmed carrots?",
+  "opts": [
+   "Orange",
+   "Green",
+   "Purple",
+   "Blue"
+  ],
+  "ans": "Purple! Orange only took over in the sixteen hundreds."
+ },
+ {
+  "q": "In Spain at New Year, people eat twelve what?",
+  "opts": [
+   "Olives",
+   "Almonds",
+   "Cherries",
+   "Grapes"
+  ],
+  "ans": "Grapes! One for each bell strike at midnight."
+ },
+ {
+  "q": "Who has more bones: a baby, or an adult?",
+  "opts": [
+   "An adult",
+   "A baby",
+   "Exactly the same",
+   "Depends on height"
+  ],
+  "ans": "A baby! Around three hundred, and many fuse later."
+ }
+]

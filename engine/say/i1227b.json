@@ -1,0 +1,32 @@
+[
+ {
+  "q": "How much of Earth's water is in the ocean?",
+  "opts": [
+   "Fifty percent",
+   "Seventy-one",
+   "Eighty-five",
+   "Ninety-seven"
+  ],
+  "ans": "Ninety-seven percent! Seventy-one is how much surface it covers."
+ },
+ {
+  "q": "Earth is closest to the sun in which month?",
+  "opts": [
+   "July",
+   "January",
+   "March",
+   "October"
+  ],
+  "ans": "January! The seasons come from Earth's tilt."
+ },
+ {
+  "q": "How many volleyball players are on court per team?",
+  "opts": [
+   "Five",
+   "Seven",
+   "Six",
+   "Nine"
+  ],
+  "ans": "Six! Beach volleyball has just two."
+ }
+]

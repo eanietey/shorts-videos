@@ -1,0 +1,32 @@
+[
+ {
+  "q": "Which country has the most time zones?",
+  "opts": [
+   "Russia",
+   "The USA",
+   "China",
+   "France"
+  ],
+  "ans": "France! Its overseas territories cover twelve time zones."
+ },
+ {
+  "q": "The Times Square New Year ball is covered in what?",
+  "opts": [
+   "Mirror tiles",
+   "Crystal triangles",
+   "Gold leaf",
+   "Silver glitter"
+  ],
+  "ans": "Crystal! Triangles, lit by thousands of lights."
+ },
+ {
+  "q": "A peanut is actually a what?",
+  "opts": [
+   "A nut",
+   "A tree seed pod",
+   "A legume",
+   "A root"
+  ],
+  "ans": "A legume! It grows underground, like peas and beans."
+ }
+]
