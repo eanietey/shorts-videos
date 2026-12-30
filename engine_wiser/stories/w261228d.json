@@ -1,0 +1,18 @@
+{"title":"You Know Their Footsteps","music":"dm","scenes":[
+{"type":"stairs","p":{},"lines":[
+ {"t":"You know who's on the stairs.","cap":[["You *know* who’s","on the stairs."]],"pause":0.5},
+ {"t":"Before the key. Before the voice.","cap":[["Before the *key.*"],["Before the *voice.*"]],"pause":0.7}]},
+{"type":"prints","p":{},"source":"Mäkelä, Hakulinen & Turunen, 2003","lines":[
+ {"t":"In a 2003 study, people heard recordings of their co-workers walking. Cold, they got about one in eight.","cap":[["In a 2003 study,"],["people *heard* their","co-workers walking."],["Cold, they got about","one in *eight.*"]],"pause":0.5},
+ {"t":"After a short lesson, two in three.","cap":[["After a short lesson,","*two* in three."]],"pause":0.8}]},
+{"type":"ear","p":{},"lines":[
+ {"t":"Nobody gave you lessons. You just spent years, listening for one person.","cap":[["Nobody gave *you*","lessons."],["You just spent years"],["listening for *one*","person."]],"pause":0.8}]},
+{"type":"walks","p":{},"lines":[
+ {"t":"You know the tired walk.","cap":[["You know the","*tired* walk."]],"pause":0.35},
+ {"t":"The good news walk, two stairs at a time.","cap":[["The *good* *news* walk,","two stairs at a time."]],"pause":0.4},
+ {"t":"And the one that stops outside the door, and breathes first.","cap":[["And the one that *stops*","outside the door,"],["and *breathes* first."]],"pause":1.0}]},
+{"type":"home","p":{},"lines":[
+ {"t":"And somewhere, someone knows yours.","cap":[["And somewhere,","someone knows *yours.*"]],"pause":0.7},
+ {"t":"You're still at the gate, and a light goes on.","cap":[["You’re still at the gate"],["and a *light* goes on."]],"pause":1.1}]},
+{"type":"final","p":{"obj":"candle","invite":"Follow, if you’d know that walk anywhere."},"lines":[
+ {"t":"Some people don't say they waited up. They just know your step.","cap":[["Some people don’t say","they *waited* up."],["They just know","your *step.*"]],"pause":0.7}]}]}
