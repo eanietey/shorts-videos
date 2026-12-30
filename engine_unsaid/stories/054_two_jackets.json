@@ -1,0 +1,355 @@
+{
+ "title": "5 signs someone hears what you don’t say",
+ "speed": 1.09,
+ "tune": 1,
+ "hook": [
+  "You said you",
+  "weren’t cold.",
+  "They brought two jackets."
+ ],
+ "scenes": [
+  {
+   "type": "h_jackets",
+   "sfx": [
+    [
+     0,
+     0.05,
+     "pop",
+     0.1
+    ],
+    [
+     0,
+     1.7,
+     "low",
+     0.1
+    ],
+    [
+     1,
+     1.0,
+     "pop",
+     0.07
+    ]
+   ],
+   "lines": [
+    {
+     "t": "You said you weren't cold. They brought two jackets.",
+     "cap": [],
+     "pause": 0.3
+    },
+    {
+     "t": "The second one's in your size. Five signs someone hears what you don't say.",
+     "cap": [
+      "The second one’s in *your* size.",
+      "Five signs someone hears",
+      "what you *don’t* say."
+     ],
+     "pause": 0.41
+    }
+   ]
+  },
+  {
+   "type": "goodpot",
+   "n": 1,
+   "sfx": [
+    [
+     1,
+     1.8,
+     "tick",
+     0.08
+    ],
+    [
+     2,
+     0.5,
+     "knock",
+     0.13
+    ]
+   ],
+   "lines": [
+    {
+     "t": "One. They hear the short answer.",
+     "cap": [
+      "*One.* They hear the",
+      "*short* answer."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "How was work? Good. Normally, that answer has a villain.",
+     "cap": [
+      "How was work? “*Good.*”",
+      "Normally, that answer",
+      "has a *villain.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "They don't ask twice. They get out the big pot.",
+     "cap": [
+      "They don’t ask twice.",
+      "They get out the *big* pot."
+     ],
+     "pause": 0.41
+    }
+   ]
+  },
+  {
+   "type": "windowtable",
+   "n": 2,
+   "sfx": [
+    [
+     1,
+     1.9,
+     "chime",
+     0.06
+    ],
+    [
+     2,
+     0.8,
+     "pop",
+     0.07
+    ]
+   ],
+   "lines": [
+    {
+     "t": "Two. They hear either's fine.",
+     "cap": [
+      "*Two.* They hear “*either’s fine.*”"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You looked at the window table for one second.",
+     "cap": [
+      "You looked at the window table",
+      "for *one* second."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Now you're sitting at it. They told the waiter it was about their knee.",
+     "cap": [
+      "Now you’re sitting at it.",
+      "They told the waiter it was",
+      "about their *knee.*"
+     ],
+     "pause": 0.41
+    }
+   ]
+  },
+  {
+   "type": "penguin",
+   "n": 3,
+   "sfx": [
+    [
+     1,
+     1.3,
+     "tick",
+     0.1
+    ],
+    [
+     1,
+     1.9,
+     "tick",
+     0.1
+    ],
+    [
+     2,
+     0.6,
+     "low",
+     0.1
+    ]
+   ],
+   "lines": [
+    {
+     "t": "Three. They hear your shoes.",
+     "cap": [
+      "*Three.* They hear your *shoes.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "No, they're comfy, you said. Walking like a penguin.",
+     "cap": [
+      "No, they’re comfy, you said.",
+      "Walking like a *penguin.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Ow, they say. My feet. Can we sit? They're in trainers.",
+     "cap": [
+      "*Ow,* they say. My feet.",
+      "Can we sit? They’re",
+      "in *trainers.*"
+     ],
+     "pause": 0.41
+    }
+   ]
+  },
+  {
+   "type": "lastchip",
+   "n": 4,
+   "sfx": [
+    [
+     1,
+     1.7,
+     "low",
+     0.1
+    ],
+    [
+     2,
+     1.0,
+     "chime",
+     0.07
+    ]
+   ],
+   "lines": [
+    {
+     "t": "Four. They read your plate.",
+     "cap": [
+      "*Four.* They read your *plate.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You left a chip. You have never, in your life, left a chip.",
+     "cap": [
+      "You left a *chip.* You have",
+      "never, in your *life,* left a chip."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "They said nothing at the table. They asked at the bus stop.",
+     "cap": [
+      "They said nothing at the table.",
+      "They asked at the *bus stop.*"
+     ],
+     "pause": 0.41
+    }
+   ]
+  },
+  {
+   "type": "thirdrow",
+   "n": 5,
+   "sfx": [
+    [
+     1,
+     2.0,
+     "low",
+     0.09
+    ],
+    [
+     2,
+     1.0,
+     "pop",
+     0.1
+    ],
+    [
+     2,
+     2.2,
+     "knock",
+     0.1
+    ]
+   ],
+   "lines": [
+    {
+     "t": "And five. You don't have to come.",
+     "cap": [
+      "And *five.* “You don’t",
+      "have to *come.*”"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "It's only a small thing, you said. Twice.",
+     "cap": [
+      "It’s only a small thing,",
+      "you said. *Twice.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Third row. Already clapping. It hasn't started.",
+     "cap": [
+      "Third row. Already *clapping.*",
+      "It hasn’t *started.*"
+     ],
+     "pause": 0.41
+    }
+   ]
+  },
+  {
+   "type": "bitcold",
+   "src": "Eyal, Steffel & Epley, 2018",
+   "sfx": [
+    [
+     0,
+     2.6,
+     "low",
+     0.07
+    ],
+    [
+     3,
+     1.6,
+     "chime",
+     0.08
+    ]
+   ],
+   "lines": [
+    {
+     "t": "In twenty-five experiments, just imagining someone's view didn't help people read them.",
+     "cap": [
+      "In twenty-five experiments,",
+      "just *imagining* someone’s view",
+      "didn’t help people read them."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Talking to them did.",
+     "cap": [
+      "*Talking* to them did."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "One sign proves nothing. Some people just own a lot of jackets.",
+     "cap": [
+      "One sign proves nothing. Some",
+      "people just own a lot of *jackets.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "So help them out today. Say, actually, I am a bit cold.",
+     "cap": [
+      "So help them out today. Say,",
+      "actually, I *am* a bit cold."
+     ],
+     "pause": 0.41
+    }
+   ]
+  },
+  {
+   "type": "sign",
+   "lines": [
+    {
+     "t": "Understand people.",
+     "cap": [],
+     "pause": 0.17
+    },
+    {
+     "t": "Understand yourself.",
+     "cap": [],
+     "pause": 0.24
+    },
+    {
+     "t": "Follow for more.",
+     "cap": [],
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

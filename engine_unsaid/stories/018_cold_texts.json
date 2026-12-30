@@ -1,0 +1,375 @@
+{
+ "title": "5 texts that sound cold, but aren’t",
+ "speed": 1.09,
+ "tune": 4,
+ "hook": [
+  "That “K.” wasn’t cold.",
+  "They typed it",
+  "with their nose."
+ ],
+ "scenes": [
+  {
+   "type": "h_nose",
+   "sfx": [
+    [
+     0,
+     0.05,
+     "pop",
+     0.1
+    ],
+    [
+     0,
+     1.7,
+     "tick",
+     0.12
+    ],
+    [
+     1,
+     2.6,
+     "whoosh",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "t": "That K wasn't cold. They typed it with their nose.",
+     "cap": [],
+     "pause": 0.3
+    },
+    {
+     "t": "Both arms were full of your shopping. Five cold texts, and what was really going on.",
+     "cap": [
+      "Both arms were full",
+      "of *your* shopping.",
+      "Five cold texts, and what was",
+      "really going *on.*"
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "carhere",
+   "n": 1,
+   "sfx": [
+    [
+     0,
+     0.8,
+     "pop",
+     0.08
+    ],
+    [
+     2,
+     1.5,
+     "chime",
+     0.07
+    ]
+   ],
+   "lines": [
+    {
+     "t": "One. Here.",
+     "cap": [
+      "*One.* “*Here.*”"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "They're outside. They've been outside for ten minutes.",
+     "cap": [
+      "They’re outside. They’ve been",
+      "outside for *ten* minutes."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "The heater's on. Your seat's been warm since the motorway.",
+     "cap": [
+      "The heater’s on. Your seat’s been",
+      "warm since the *motorway.*"
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "potato",
+   "n": 2,
+   "sfx": [
+    [
+     1,
+     1.2,
+     "thump",
+     0.14
+    ],
+    [
+     2,
+     0.3,
+     "pop",
+     0.1
+    ],
+    [
+     3,
+     1.5,
+     "chime",
+     0.06
+    ]
+   ],
+   "lines": [
+    {
+     "t": "Two. Call me.",
+     "cap": [
+      "*Two.* “*Call me.*”"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You call back at once, your heart in your socks.",
+     "cap": [
+      "You call back at once,",
+      "your heart in your *socks.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "They found a potato. It looks like you.",
+     "cap": [
+      "They found a *potato.*",
+      "It looks like *you.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "It lives on the windowsill now. Nobody's allowed to peel it.",
+     "cap": [
+      "It lives on the windowsill now.",
+      "Nobody’s allowed to *peel* it."
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "crisps",
+   "n": 3,
+   "sfx": [
+    [
+     1,
+     1.7,
+     "low",
+     0.1
+    ],
+    [
+     2,
+     1.6,
+     "knock",
+     0.08
+    ],
+    [
+     2,
+     3.6,
+     "pop",
+     0.07
+    ]
+   ],
+   "lines": [
+    {
+     "t": "Three. No.",
+     "cap": [
+      "*Three.* “*No.*”"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You asked, should I bring anything? No.",
+     "cap": [
+      "You asked, should I bring",
+      "anything? *No.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "They'd already got your crisps. And hidden them, behind the lentils. Mostly from themselves.",
+     "cap": [
+      "They’d already got your crisps.",
+      "And hidden them, behind the",
+      "lentils. Mostly from *themselves.*"
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "wardrobe",
+   "n": 4,
+   "sfx": [
+    [
+     1,
+     1.7,
+     "chime",
+     0.06
+    ],
+    [
+     2,
+     0.3,
+     "tick",
+     0.1
+    ],
+    [
+     2,
+     0.6,
+     "tick",
+     0.1
+    ],
+    [
+     2,
+     2.2,
+     "knock",
+     0.12
+    ]
+   ],
+   "lines": [
+    {
+     "t": "Four. Done.",
+     "cap": [
+      "*Four.* “*Done.*”"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "The wardrobe you'd been dreading. They built it.",
+     "cap": [
+      "The wardrobe you’d been",
+      "dreading. They *built* it."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "There are two screws left over. Nobody's discussing that.",
+     "cap": [
+      "There are two screws left *over.*",
+      "Nobody’s *discussing* that."
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "seenbed",
+   "n": 5,
+   "sfx": [
+    [
+     0,
+     1.0,
+     "low",
+     0.09
+    ],
+    [
+     1,
+     2.2,
+     "thump",
+     0.12
+    ]
+   ],
+   "lines": [
+    {
+     "t": "And five. Nothing. Just, seen.",
+     "cap": [
+      "And *five.* Nothing.",
+      "Just, “*seen.*”"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "They read it at eleven. They fell asleep answering.",
+     "cap": [
+      "They read it at eleven.",
+      "They fell asleep *answering.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "It's four paragraphs. And then the letter G. Eighty times.",
+     "cap": [
+      "It’s four *paragraphs.*",
+      "And then the letter G.",
+      "*Eighty* times."
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "howmany",
+   "src": "Kruger, Epley, Parker & Ng, 2005",
+   "sfx": [
+    [
+     0,
+     2.5,
+     "low",
+     0.07
+    ],
+    [
+     3,
+     1.3,
+     "chime",
+     0.08
+    ]
+   ],
+   "lines": [
+    {
+     "t": "In one study, people could tell if an email was joking just over half the time.",
+     "cap": [
+      "In one study, people could tell",
+      "if an email was *joking*",
+      "just over *half* the time."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "They thought they'd got about nine in ten.",
+     "cap": [
+      "They thought they’d got",
+      "about *nine* in ten."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "One K proves nothing. Sometimes, a K is just a K.",
+     "cap": [
+      "One K proves nothing.",
+      "Sometimes, a K is *just* a K."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "But next time, don't study it. Call. And ask, how many bags?",
+     "cap": [
+      "But next time, don’t study it.",
+      "*Call.* And ask, how many *bags?*"
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "sign",
+   "lines": [
+    {
+     "t": "Understand people.",
+     "cap": [],
+     "pause": 0.17
+    },
+    {
+     "t": "Understand yourself.",
+     "cap": [],
+     "pause": 0.24
+    },
+    {
+     "t": "Follow for more.",
+     "cap": [],
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
