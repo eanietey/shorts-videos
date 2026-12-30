@@ -2,6 +2,15 @@
 TikTok @theunsaid836. Short animated films about relationships and what people feel but don't say. Metricool slot 9195284, app collection `un_videos`.
 A separate brand: never mix it with Smarty or Not or The Wiser Dark. The owner's master plan (2026-12-23) applies to every film.
 
+## The recipe that hit (owner's instruction, 2026-12-30: "make videos like whatever has hit")
+Film 012 "They weren't full. They saved you the last slice." got far more views and likes than any other. Make every list film this way; 050 and 017 are made to the same recipe. Read stories/012_last_slice.json first.
+- Hook: one tiny everyday lie or clumsy act of love, with an object you can hold (a slice, tea at midnight, burnt toast), then what it really meant. Never an abstract feeling, never a sad question.
+- Five hidden signs that someone cares. Each is one small scene from an ordinary day, with an object, a number or a time, and a dry funny last line ("It was not even." "They're in slippers.").
+- The mood is warm and a little funny. The viewer thinks of one person and wants to send it to them.
+- Then the study in one plain sentence, "One sign proves nothing" with a joke, and one thing to say to them today.
+- "Why" films use the same ingredients: objects, small scenes, humour, warmth, someone who cares at the end.
+Never reuse the scenes, objects or jokes of an earlier film.
+
 ## The film: 63 to 69 seconds, never under 62 (TikTok only pays over one minute)
 1. Hook (see the hook section below), line 0, spoken in the first second: the promise of the video, numbered when it is a list ("Five signs someone misses you, but won't say it."). It is also the title on screen (`hook`: three short rows).
 2. Line 1: one reason to stay to the end, true for this film ("The fourth one is easy to mistake for nothing.").
