@@ -1,0 +1,372 @@
+{
+ "title": "5 ways people say “stay” without saying it",
+ "speed": 1.045,
+ "tune": 2,
+ "hook": [
+  "Nobody wants tea",
+  "at midnight.",
+  "They want you to stay."
+ ],
+ "scenes": [
+  {
+   "type": "h_tea",
+   "lines": [
+    {
+     "t": "Nobody wants tea at midnight. They want you to stay.",
+     "cap": [],
+     "pause": 0.3
+    },
+    {
+     "t": "Five ways people say stay, without saying it. You have probably missed one this week.",
+     "cap": [
+      "Five ways people say *stay,*",
+      "without saying it. You",
+      "have probably *missed* one",
+      "this week."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     0.05,
+     "pop",
+     0.1
+    ],
+    [
+     0,
+     1.6,
+     "low",
+     0.1
+    ],
+    [
+     1,
+     1.6,
+     "whoosh",
+     0.05
+    ]
+   ]
+  },
+  {
+   "type": "kettle2",
+   "lines": [
+    {
+     "t": "One. The kettle goes on again.",
+     "cap": [
+      "*One.* The kettle goes on",
+      "*again.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You just finished a cup. They fill the kettle to the very top.",
+     "cap": [
+      "You just finished a cup.",
+      "They fill the kettle to",
+      "the *very* top."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "That's not one tea. That's forty more minutes of you.",
+     "cap": [
+      "That’s not one tea. That’s",
+      "*forty* more minutes of you."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     1.4,
+     "low",
+     0.06
+    ],
+    [
+     2,
+     0.5,
+     "chime",
+     0.07
+    ]
+   ],
+   "n": 1
+  },
+  {
+   "type": "episode",
+   "lines": [
+    {
+     "t": "Two. One more episode.",
+     "cap": [
+      "*Two.* One more *episode.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "They've seen it. Twice. They know who did it.",
+     "cap": [
+      "They’ve seen it. *Twice.*",
+      "They know who did it."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "They gasp anyway.",
+     "cap": [
+      "They gasp *anyway.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     1.7,
+     "tick",
+     0.08
+    ],
+    [
+     2,
+     0.1,
+     "pop",
+     0.12
+    ]
+   ],
+   "n": 2
+  },
+  {
+   "type": "boxes",
+   "lines": [
+    {
+     "t": "Three. They pack you food.",
+     "cap": [
+      "*Three.* They pack you *food.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Enough for six. In the good box. The one with the lid.",
+     "cap": [
+      "Enough for *six.* In the",
+      "*good* box. The one with the",
+      "lid."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Now you have to bring it back.",
+     "cap": [
+      "Now you have to bring it",
+      "*back.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0.1,
+     "thump",
+     0.08
+    ],
+    [
+     1,
+     0.7,
+     "thump",
+     0.08
+    ],
+    [
+     1,
+     1.4,
+     "thump",
+     0.08
+    ],
+    [
+     2,
+     0.5,
+     "chime",
+     0.07
+    ]
+   ],
+   "n": 3
+  },
+  {
+   "type": "doorway",
+   "lines": [
+    {
+     "t": "Four. A new story, at the door.",
+     "cap": [
+      "*Four.* A new story, at the",
+      "*door.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Your coat is on. Your keys are out. So anyway, they say.",
+     "cap": [
+      "Your coat is on. Your keys",
+      "are out. So *anyway,* they",
+      "say."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "It's now a quarter past one.",
+     "cap": [
+      "It’s now a quarter past",
+      "*one.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0.2,
+     "tick",
+     0.07
+    ],
+    [
+     1,
+     1.3,
+     "tick",
+     0.07
+    ],
+    [
+     2,
+     0.6,
+     "chime",
+     0.07
+    ]
+   ],
+   "n": 4
+  },
+  {
+   "type": "walkdown",
+   "lines": [
+    {
+     "t": "And five. They walk you to the corner.",
+     "cap": [
+      "And *five.* They walk you to",
+      "the *corner.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Then to the next corner. Then all the way to your car.",
+     "cap": [
+      "Then to the *next* corner.",
+      "Then all the way to your",
+      "car."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "It's raining. They're in slippers.",
+     "cap": [
+      "It’s raining. They’re in",
+      "*slippers.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0.2,
+     "whoosh",
+     0.05
+    ],
+    [
+     1,
+     1.6,
+     "whoosh",
+     0.05
+    ],
+    [
+     2,
+     0.6,
+     "pop",
+     0.08
+    ]
+   ],
+   "n": 5
+  },
+  {
+   "type": "fivemore",
+   "lines": [
+    {
+     "t": "In one study, people were bad at guessing when the other person wanted a talk to end.",
+     "cap": [
+      "In one study, people were",
+      "bad at guessing when the",
+      "other person wanted a talk",
+      "to *end.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "So you may leave, sure you stayed too long.",
+     "cap": [
+      "So you may leave, sure you",
+      "stayed too *long.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "One sign proves nothing. Some people just love tea.",
+     "cap": [
+      "One sign proves nothing.",
+      "Some people just love *tea.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "But next time, don't grab your coat yet. Say, five more minutes.",
+     "cap": [
+      "But next time, don’t grab",
+      "your coat *yet.* Say, *five*",
+      "more minutes."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     1.6,
+     "low",
+     0.06
+    ],
+    [
+     3,
+     2.0,
+     "chime",
+     0.08
+    ]
+   ],
+   "src": "Mastroianni et al., 2021"
+  },
+  {
+   "type": "sign",
+   "lines": [
+    {
+     "t": "Understand people.",
+     "cap": [],
+     "pause": 0.17
+    },
+    {
+     "t": "Understand yourself.",
+     "cap": [],
+     "pause": 0.24
+    },
+    {
+     "t": "Follow for more.",
+     "cap": [],
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
