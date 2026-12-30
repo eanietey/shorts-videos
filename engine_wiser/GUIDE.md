@@ -30,6 +30,15 @@ People swipe within a second or two, so this part decides the film. Check it bef
 - Do not promise in the first line what the film does not give.
 In `stills`, always look at 0, 0.6, 1.5, 3 and 5 seconds.
 
+## What people like most (owner, 2026-12-30: "focus on the topics people like the most, and produce more under such sectors")
+Views up to 2026-12-30 (small numbers, so a direction and not a law):
+- Ahead: "Love Without Applause" 1,666 views and 578 likes; "You Don't Miss Them. You Miss Who You Were." 1,166; "They Think You Don't Mind" 1,025; "It Is Not Wrong to Go Back" 550; "Familiar Is Not the Same as Safe" 344.
+- Behind: "Your Gift Wasn't Too Small" 6; "When You Stop Texting First" 7; "Why You Stayed Too Long" 28; "Lonely in a Full Room" 35; "Your Favorite Memory Has Been Edited" 46; "The Thing You Didn't Say" 46.
+- So lean on these: quiet love that nobody notices, being taken for granted, missing who you were, going back, why we choose the people we choose. The one other film of the day should touch people too.
+- Hooks that worked are one short sentence about the viewer, or about something they do for others and nobody sees: "Nobody claps for this kind of love." "They think you don't mind." Keep the study for the middle, never the opening.
+- New angle each time: same feeling, different people, objects and place. Before writing, read the current views in wd_videos and trust those over this list.
+- On 2026-12-30 only two more films go out (5:00 PM and 7:11 PM), both already queued. Make nothing for that day; go on to the next slots.
+
 ## Truth rules (strict)
 - Studies: open the paper's abstract or a reliable summary first. Name authors and year on screen (`source` on that scene) and in the description. Say only what it found, with honest size ("about a quarter"). If a finding failed to replicate or is disputed, say so in the film or choose another idea.
 - Quotes: only with an exact work and passage, in a public-domain translation (translator died before 1956 or published before 1929), under 20 words. Never a quote "attributed to". No lyrics, no modern authors' lines.
