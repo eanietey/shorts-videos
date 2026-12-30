@@ -1,0 +1,205 @@
+{
+ "title": "Let Them Do Something for You",
+ "music": "am",
+ "scenes": [
+  {
+   "type": "bill",
+   "p": {},
+   "lines": [
+    {
+     "t": "You never let them pay.",
+     "cap": [
+      [
+       "You never let",
+       "them *pay.*"
+      ]
+     ],
+     "pause": 0.45
+    },
+    {
+     "t": "You call it kindness.",
+     "cap": [
+      [
+       "You call it *kindness.*"
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  },
+  {
+   "type": "cake",
+   "p": {},
+   "lines": [
+    {
+     "t": "You remember every birthday.",
+     "cap": [
+      [
+       "You remember",
+       "*every* birthday."
+      ]
+     ],
+     "pause": 0.5
+    },
+    {
+     "t": "When they ask about yours, you say, oh, nothing.",
+     "cap": [
+      [
+       "When they ask",
+       "about *yours,*"
+      ],
+      [
+       "you say, oh, *nothing.*"
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  },
+  {
+   "type": "rival",
+   "p": {},
+   "lines": [
+    {
+     "t": "Benjamin Franklin had a rival, who never spoke to him.",
+     "cap": [
+      [
+       "Benjamin *Franklin*",
+       "had a rival,"
+      ],
+      [
+       "who *never*",
+       "spoke to him."
+      ]
+     ],
+     "pause": 0.6
+    }
+   ],
+   "source": "Benjamin Franklin, Autobiography"
+  },
+  {
+   "type": "book",
+   "p": {},
+   "lines": [
+    {
+     "t": "He didn't send a gift. He asked to borrow a book.",
+     "cap": [
+      [
+       "He didn’t send a *gift.*"
+      ],
+      [
+       "He asked to *borrow*",
+       "a book."
+      ]
+     ],
+     "pause": 0.65
+    },
+    {
+     "t": "A week or so later, he sent it back, with a thank you.",
+     "cap": [
+      [
+       "A week or so later,",
+       "he sent it back,"
+      ],
+      [
+       "with a *thank you.*"
+      ]
+     ],
+     "pause": 0.6
+    }
+   ],
+   "source": "Benjamin Franklin, Autobiography"
+  },
+  {
+   "type": "rival",
+   "p": {
+    "met": 1
+   },
+   "lines": [
+    {
+     "t": "The next time they met, the man spoke. And they became great friends.",
+     "cap": [
+      [
+       "The next time they met,",
+       "the man *spoke.*"
+      ],
+      [
+       "And they became",
+       "great *friends.*"
+      ]
+     ],
+     "pause": 1.0
+    }
+   ],
+   "source": "Benjamin Franklin, Autobiography"
+  },
+  {
+   "type": "guest",
+   "p": {},
+   "lines": [
+    {
+     "t": "It's hard to feel close to someone who needs nothing.",
+     "cap": [
+      [
+       "It’s hard to feel close",
+       "to someone"
+      ],
+      [
+       "who needs *nothing.*"
+      ]
+     ],
+     "pause": 0.45
+    },
+    {
+     "t": "Beside you, they feel like a guest.",
+     "cap": [
+      [
+       "Beside you, they feel",
+       "like a *guest.*"
+      ]
+     ],
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "type": "towel",
+   "p": {},
+   "lines": [
+    {
+     "t": "So tonight, hand them the towel.",
+     "cap": [
+      [
+       "So tonight, hand them",
+       "the *towel.*"
+      ]
+     ],
+     "pause": 1.65
+    }
+   ]
+  },
+  {
+   "type": "final",
+   "p": {
+    "obj": "person",
+    "invite": "Follow, if you always grab the bill."
+   },
+   "lines": [
+    {
+     "t": "Love needs somewhere to put its hands. Leave them something to do.",
+     "cap": [
+      [
+       "Love needs somewhere",
+       "to put its *hands.*"
+      ],
+      [
+       "Leave them",
+       "*something* to do."
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  }
+ ]
+}

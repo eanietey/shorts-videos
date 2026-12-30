@@ -1,0 +1,173 @@
+{
+ "title": "Missing Someone You Still See",
+ "music": "fmaj",
+ "scenes": [
+  {
+   "type": "sofa",
+   "p": {},
+   "lines": [
+    {
+     "t": "They're right there. And you miss them.",
+     "cap": [
+      [
+       "They’re right there.",
+       "And you *miss* them."
+      ]
+     ],
+     "pause": 0.5
+    },
+    {
+     "t": "Same sofa. Two screens.",
+     "cap": [
+      [
+       "Same sofa.",
+       "*Two* screens."
+      ]
+     ],
+     "pause": 0.75
+    }
+   ]
+  },
+  {
+   "type": "scroll",
+   "p": {},
+   "lines": [
+    {
+     "t": "These days, your messages are about milk. Running late. Bins.",
+     "cap": [
+      [
+       "These days, your messages",
+       "are about *milk.*"
+      ],
+      [
+       "*Running* late. Bins."
+      ]
+     ],
+     "pause": 0.55
+    },
+    {
+     "t": "But scroll up far enough, and you two used to talk all night.",
+     "cap": [
+      [
+       "But scroll up",
+       "*far* enough,"
+      ],
+      [
+       "and you two used to",
+       "talk all *night.*"
+      ]
+     ],
+     "pause": 0.85
+    }
+   ]
+  },
+  {
+   "type": "boats",
+   "p": {},
+   "lines": [
+    {
+     "t": "Nobody left. Nobody even shouted.",
+     "cap": [
+      [
+       "Nobody *left.*",
+       "Nobody even shouted."
+      ]
+     ],
+     "pause": 0.5
+    },
+    {
+     "t": "Two boats don't need a storm to drift apart. Only a calm night, and nobody rowing.",
+     "cap": [
+      [
+       "Two boats don’t need",
+       "a *storm* to drift apart."
+      ],
+      [
+       "Only a *calm* night,",
+       "and nobody rowing."
+      ]
+     ],
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "type": "rooms",
+   "p": {},
+   "lines": [
+    {
+     "t": "You stopped asking, because you thought you knew them.",
+     "cap": [
+      [
+       "You stopped *asking,*"
+      ],
+      [
+       "because you thought",
+       "you *knew* them."
+      ]
+     ],
+     "pause": 0.6
+    },
+    {
+     "t": "But people keep adding rooms. There's one you've never been shown.",
+     "cap": [
+      [
+       "But people keep",
+       "adding *rooms.*"
+      ],
+      [
+       "There’s one you’ve",
+       "never been *shown.*"
+      ]
+     ],
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "type": "sofa",
+   "p": {
+    "back": 1
+   },
+   "lines": [
+    {
+     "t": "So tonight, put the phone down. And ask one thing you don't know.",
+     "cap": [
+      [
+       "So tonight, put",
+       "the phone *down.*"
+      ],
+      [
+       "And ask one thing",
+       "you *don’t* know."
+      ]
+     ],
+     "pause": 1.65
+    }
+   ]
+  },
+  {
+   "type": "final",
+   "p": {
+    "obj": "candle",
+    "invite": "Follow, if your last text was “milk?”"
+   },
+   "lines": [
+    {
+     "t": "You can miss someone from two cushions away. You can reach them from there, too.",
+     "cap": [
+      [
+       "You can miss someone",
+       "from two *cushions* away."
+      ],
+      [
+       "You can *reach* them",
+       "from there, too."
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  }
+ ]
+}
