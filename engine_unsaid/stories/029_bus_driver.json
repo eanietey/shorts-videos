@@ -1,0 +1,390 @@
+{
+ "title": "5 people to thank before midnight",
+ "speed": 1.09,
+ "tune": 5,
+ "hook": [
+  "The bus driver",
+  "saw you running.",
+  "And waited."
+ ],
+ "scenes": [
+  {
+   "type": "h_bus",
+   "sfx": [
+    [
+     0,
+     0.05,
+     "thump",
+     0.1
+    ],
+    [
+     0,
+     1.6,
+     "pop",
+     0.09
+    ],
+    [
+     1,
+     1.9,
+     "low",
+     0.09
+    ]
+   ],
+   "lines": [
+    {
+     "t": "The bus driver saw you running. And waited.",
+     "cap": [],
+     "pause": 0.3
+    },
+    {
+     "t": "Five people to thank before midnight. One of them has no idea what they did.",
+     "cap": [
+      "*Five* people to thank",
+      "before midnight.",
+      "One of them has *no* idea",
+      "what they did."
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "cake",
+   "n": 1,
+   "sfx": [
+    [
+     1,
+     0.2,
+     "tick",
+     0.08
+    ],
+    [
+     1,
+     0.8,
+     "tick",
+     0.08
+    ],
+    [
+     2,
+     1.2,
+     "thump",
+     0.09
+    ]
+   ],
+   "lines": [
+    {
+     "t": "One. The one who waited.",
+     "cap": [
+      "*One.* The one",
+      "who *waited.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "It was only eleven seconds. You were holding a birthday cake.",
+     "cap": [
+      "It was only *eleven* seconds.",
+      "You were holding",
+      "a birthday *cake.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You got on. So did most of the cake.",
+     "cap": [
+      "You got on. So did",
+      "*most* of the cake."
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "parcels",
+   "n": 2,
+   "sfx": [
+    [
+     1,
+     0.1,
+     "knock",
+     0.09
+    ],
+    [
+     1,
+     0.7,
+     "knock",
+     0.09
+    ],
+    [
+     2,
+     1.9,
+     "pop",
+     0.09
+    ]
+   ],
+   "lines": [
+    {
+     "t": "Two. The neighbour with your parcels.",
+     "cap": [
+      "*Two.* The neighbour",
+      "with your *parcels.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Nine this year. Their hall looks like a post office.",
+     "cap": [
+      "*Nine* this year. Their hall",
+      "looks like a post office."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "They don't know your name. They know your shoe size.",
+     "cap": [
+      "They don’t know your name.",
+      "They know your *shoe* size."
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "chicken",
+   "n": 3,
+   "sfx": [
+    [
+     1,
+     0.3,
+     "pop",
+     0.09
+    ],
+    [
+     2,
+     1.8,
+     "low",
+     0.08
+    ]
+   ],
+   "lines": [
+    {
+     "t": "Three. The one you ring about the chicken.",
+     "cap": [
+      "*Three.* The one you ring",
+      "about the *chicken.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Is this still okay to eat? You sent four photos.",
+     "cap": [
+      "Is this still okay to eat?",
+      "You sent *four* photos."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "They studied all four. They've never once said, look it up.",
+     "cap": [
+      "They *studied* all four.",
+      "They’ve never once said,",
+      "look it *up.*"
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "spinach",
+   "n": 4,
+   "sfx": [
+    [
+     1,
+     0.3,
+     "low",
+     0.08
+    ],
+    [
+     2,
+     1.2,
+     "tick",
+     0.1
+    ],
+    [
+     2,
+     1.5,
+     "tick",
+     0.1
+    ]
+   ],
+   "lines": [
+    {
+     "t": "Four. The one who told you about the spinach.",
+     "cap": [
+      "*Four.* The one who told you",
+      "about the *spinach.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Two meetings. Eleven people saw it.",
+     "cap": [
+      "Two meetings.",
+      "*Eleven* people saw it."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "One of them tapped their own tooth. That's a friend.",
+     "cap": [
+      "One of them tapped",
+      "their own *tooth.*",
+      "That’s a *friend.*"
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "sticky",
+   "n": 5,
+   "sfx": [
+    [
+     1,
+     0.9,
+     "pop",
+     0.09
+    ],
+    [
+     2,
+     2.0,
+     "chime",
+     0.07
+    ]
+   ],
+   "lines": [
+    {
+     "t": "And five. The one who has no idea.",
+     "cap": [
+      "And *five.* The one",
+      "who has *no* idea."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "In February, they left you a sticky note. You're good at this.",
+     "cap": [
+      "In February, they left you",
+      "a sticky note.",
+      "You’re *good* at this."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "They forgot it by lunch. It's still on your fridge.",
+     "cap": [
+      "They forgot it by *lunch.*",
+      "It’s still on your *fridge.*"
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "oneline",
+   "src": "Kumar & Epley, 2018",
+   "sfx": [
+    [
+     0,
+     2.4,
+     "low",
+     0.07
+    ],
+    [
+     1,
+     1.6,
+     "chime",
+     0.07
+    ],
+    [
+     3,
+     0.5,
+     "pop",
+     0.07
+    ],
+    [
+     4,
+     0.1,
+     "chime",
+     0.08
+    ]
+   ],
+   "lines": [
+    {
+     "t": "In a set of experiments, people thought a thank you would feel more awkward than it did.",
+     "cap": [
+      "In a set of experiments,",
+      "people thought a *thank* you",
+      "would feel more *awkward*",
+      "than it did."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "And they guessed too low how happy it would make someone.",
+     "cap": [
+      "And they guessed too *low*",
+      "how *happy* it would",
+      "make someone."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You may never find that bus driver. Wave at the next one.",
+     "cap": [
+      "You may never find that",
+      "bus driver. *Wave* at",
+      "the next one."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "But pick one person tonight. Write one line.",
+     "cap": [
+      "But pick *one* person tonight.",
+      "Write *one* line."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You probably forgot this. I didn't.",
+     "cap": [
+      "You probably *forgot* this.",
+      "I *didn’t.*"
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "sign",
+   "lines": [
+    {
+     "t": "Understand people.",
+     "cap": [],
+     "pause": 0.17
+    },
+    {
+     "t": "Understand yourself.",
+     "cap": [],
+     "pause": 0.24
+    },
+    {
+     "t": "Follow for more.",
+     "cap": [],
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
