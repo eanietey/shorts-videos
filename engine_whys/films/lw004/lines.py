@@ -1,0 +1,12 @@
+L=[('hook',"Why does your recorded voice sound so weird?",.35,1.08),
+('cringe',"You press play. And some stranger is using your words.",.35,1.06),
+('truth',"Bad news. That's pretty much what everyone else hears.",.35,1.06),
+('two',"Here's why. When you talk, your voice reaches your ears in two ways.",.3,1.06),
+('air',"One goes through the air. That's the voice your friends get.",.3,1.06),
+('bone',"The other goes through your skull. Your bones shake, and carry the sound straight to your inner ear.",.3,1.06),
+('deep',"And bone boosts the low notes. So in your own head, you sound deeper and richer.",.35,1.06),
+('phone',"But a phone only catches the air part. The deep part is gone. So you sound thinner, and higher.",.35,1.06),
+('study',"Here's the nice part. In one study, people heard their own voice, mixed in with strangers. They rated it nicer than other people did.",.35,1.07),
+('try',"Now hum, and cover your ears. Hear that boom? That's your skull.",.45,1.05),
+('end',"Stay curious. There's always more to know.",.3,1),
+('follow',"Follow for more.",1.9,1)]

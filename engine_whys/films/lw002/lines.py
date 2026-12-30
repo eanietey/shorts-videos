@@ -1,0 +1,13 @@
+L=[('hook',"Why do your fingers go wrinkly in water?",.35,1.1),
+('wrong',"Most people think your skin soaks up water, and swells. That's not the real reason.",.35,1.08),
+('clue',"Here's the clue. When a finger's nerves are damaged, it can stay smooth.",.35,1.08),
+('nerve',"So it isn't just the water. It's your nervous system.",.35,1.06),
+('pore',"After a few minutes, water slips in through your sweat pores, and thins out the salt. Your nerves notice.",.3,1.08),
+('squeeze',"They tell tiny blood vessels under the skin to squeeze. The vessels shrink, and pull the skin down with them. Wrinkles.",.45,1.08),
+('tire',"But why do it at all? One idea: grip. Like the tread on a tire, the grooves may push water out of the way.",.35,1.08),
+('marble',"In one study, people moved wet marbles faster with wrinkly fingers.",.25,1.08),
+('argue',"Another study found no difference. So scientists still argue about it.",.4,1.08),
+('same',"And here's the strange part. Next time, your wrinkles come back in almost the same pattern.",.45,1.06),
+('dry',"Then you dry off, the blood comes back, and your fingers smooth out again. Until the next bath.",.45,1.06),
+('end',"Stay curious. There's always more to know.",.3,1),
+('follow',"Follow for more.",1.9,1)]

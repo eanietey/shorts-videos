@@ -1,5 +1,5 @@
 const {createCanvas,GlobalFonts,Path2D}=require('@napi-rs/canvas');
-for(const[k,p]of Object.entries({'Black': '/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf', 'ExtraBold': '/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf', 'Bold': '/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf'}))console.error(k,!!GlobalFonts.registerFromPath(p,'Pop'+k));
+for(const[k,p]of Object.entries({'Black': ''+__dirname+'/fonts/Poppins-Bold.ttf', 'ExtraBold': ''+__dirname+'/fonts/Poppins-Bold.ttf', 'Bold': ''+__dirname+'/fonts/Poppins-Bold.ttf'}))console.error(k,!!GlobalFonts.registerFromPath(p,'Pop'+k));
 const W=1080,H=1920,PI=Math.PI,cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),mix=(a,b,f)=>a+(b-a)*f;
 const seg=(t,a,b)=>cl((t-a)/(b-a)),ease=x=>{x=cl(x);return x*x*(3-2*x)},out=x=>1-Math.pow(1-cl(x),3),
  back=x=>{x=cl(x);const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)},S=(t,a,b)=>ease(seg(t,a,b));
