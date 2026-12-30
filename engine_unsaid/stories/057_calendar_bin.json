@@ -1,0 +1,411 @@
+{
+ "title": "Why the last hour of the year makes you emotional",
+ "speed": 1.09,
+ "tune": 3,
+ "hook": [
+  "You threw out",
+  "the old calendar.",
+  "Then you took it back."
+ ],
+ "scenes": [
+  {
+   "type": "h_bin",
+   "sfx": [
+    [
+     0,
+     0.1,
+     "thump",
+     0.1
+    ],
+    [
+     0,
+     2.0,
+     "pop",
+     0.08
+    ],
+    [
+     1,
+     0.3,
+     "low",
+     0.09
+    ],
+    [
+     2,
+     2.6,
+     "pop",
+     0.07
+    ]
+   ],
+   "lines": [
+    {
+     "t": "You threw out the old calendar. Then you took it back.",
+     "cap": [],
+     "pause": 0.3
+    },
+    {
+     "t": "There's a teabag on March. And you're hugging it.",
+     "cap": [
+      "There’s a *teabag*",
+      "on March.",
+      "And you’re *hugging* it."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Why does the last hour of the year do this to you? Four small reasons. And it's not the wine.",
+     "cap": [
+      "Why does the *last* hour",
+      "of the year do this to you?",
+      "Four small reasons.",
+      "And it’s *not* the wine."
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "cracker",
+   "n": 1,
+   "sfx": [
+    [
+     1,
+     0.1,
+     "pop",
+     0.08
+    ],
+    [
+     1,
+     0.9,
+     "low",
+     0.09
+    ],
+    [
+     1,
+     1.7,
+     "pop",
+     0.08
+    ],
+    [
+     2,
+     0.3,
+     "tick",
+     0.07
+    ],
+    [
+     2,
+     2.4,
+     "knock",
+     0.08
+    ]
+   ],
+   "lines": [
+    {
+     "t": "One. It all comes back at once.",
+     "cap": [
+      "*One.* It all comes back",
+      "at *once.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "The new job. The flood. That haircut.",
+     "cap": [
+      "The new job. The *flood.*",
+      "That *haircut.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Twelve months, in the time it takes to butter a cracker.",
+     "cap": [
+      "Twelve months, in the time",
+      "it takes to butter",
+      "a *cracker.*"
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "squares",
+   "n": 2,
+   "sfx": [
+    [
+     1,
+     0.1,
+     "tick",
+     0.08
+    ],
+    [
+     1,
+     1.5,
+     "tick",
+     0.08
+    ],
+    [
+     1,
+     2.4,
+     "tick",
+     0.08
+    ],
+    [
+     2,
+     0.4,
+     "thump",
+     0.09
+    ],
+    [
+     2,
+     2.0,
+     "chime",
+     0.07
+    ]
+   ],
+   "lines": [
+    {
+     "t": "Two. You finally read the small squares.",
+     "cap": [
+      "*Two.* You finally read",
+      "the *small* squares."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Dentist, nine fifteen. Dad, shed. Dentist again.",
+     "cap": [
+      "Dentist, nine fifteen.",
+      "Dad, *shed.*",
+      "Dentist again."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Nobody told you the shed was one of the good days.",
+     "cap": [
+      "Nobody told you the *shed*",
+      "was one of the *good* days."
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "rice",
+   "n": 3,
+   "sfx": [
+    [
+     1,
+     0.2,
+     "whoosh",
+     0.05
+    ],
+    [
+     1,
+     1.8,
+     "low",
+     0.09
+    ],
+    [
+     2,
+     1.4,
+     "pop",
+     0.07
+    ]
+   ],
+   "lines": [
+    {
+     "t": "Three. Someone isn't where they were last year.",
+     "cap": [
+      "*Three.* Someone isn’t where",
+      "they were *last* year."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "They moved in June. You still make rice for three.",
+     "cap": [
+      "They moved in June.",
+      "You still make rice",
+      "for *three.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You can miss someone, and still enjoy the rice.",
+     "cap": [
+      "You can *miss* someone,",
+      "and still enjoy the *rice.*"
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "aunt",
+   "n": 4,
+   "sfx": [
+    [
+     1,
+     0.4,
+     "pop",
+     0.08
+    ],
+    [
+     1,
+     1.9,
+     "low",
+     0.09
+    ],
+    [
+     2,
+     1.2,
+     "pop",
+     0.08
+    ],
+    [
+     3,
+     1.6,
+     "chime",
+     0.06
+    ]
+   ],
+   "lines": [
+    {
+     "t": "And four. You want it to end properly.",
+     "cap": [
+      "And *four.* You want it",
+      "to end *properly.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You hug your aunt. You hug your aunt's new boyfriend.",
+     "cap": [
+      "You hug your aunt.",
+      "You hug your aunt’s",
+      "new *boyfriend.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You've met him once. He hugs back.",
+     "cap": [
+      "You’ve met him *once.*",
+      "He hugs back."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You're not being silly. You're saying goodbye to a year.",
+     "cap": [
+      "You’re not being *silly.*",
+      "You’re saying *goodbye*",
+      "to a year."
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "finish",
+   "src": "Schwörer, Krott & Oettingen, 2020",
+   "sfx": [
+    [
+     0,
+     2.2,
+     "tick",
+     0.09
+    ],
+    [
+     1,
+     0.8,
+     "pop",
+     0.08
+    ],
+    [
+     2,
+     1.7,
+     "low",
+     0.07
+    ],
+    [
+     3,
+     1.8,
+     "chime",
+     0.07
+    ],
+    [
+     4,
+     1.2,
+     "whoosh",
+     0.04
+    ]
+   ],
+   "lines": [
+    {
+     "t": "Across seven studies, endings that felt complete came with less regret.",
+     "cap": [
+      "Across *seven* studies, endings",
+      "that felt *complete* came with",
+      "*less* regret."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "And an easier start to what came next.",
+     "cap": [
+      "And an *easier* start",
+      "to what came next."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You can't finish the whole year tonight. The flood's still drying.",
+     "cap": [
+      "You can’t finish the whole year",
+      "tonight. The *flood’s*",
+      "still drying."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "But you can finish one sentence. Tell someone, you were one of my good days.",
+     "cap": [
+      "But you can finish *one* sentence.",
+      "Tell someone, you were one of",
+      "my *good* days."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "And keep the calendar. Just wipe March.",
+     "cap": [
+      "And *keep* the calendar.",
+      "Just wipe *March.*"
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "sign",
+   "lines": [
+    {
+     "t": "Understand people.",
+     "cap": [],
+     "pause": 0.17
+    },
+    {
+     "t": "Understand yourself.",
+     "cap": [],
+     "pause": 0.24
+    },
+    {
+     "t": "Follow for more.",
+     "cap": [],
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
