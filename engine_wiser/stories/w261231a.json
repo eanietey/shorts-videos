@@ -1,0 +1,155 @@
+{
+ "title": "You’re About to Get This Year Wrong",
+ "music": "em",
+ "scenes": [
+  {
+   "type": "year",
+   "p": {},
+   "lines": [
+    {
+     "t": "You're about to get this year wrong.",
+     "cap": [
+      [
+       "You’re about to get",
+       "this year *wrong.*"
+      ]
+     ],
+     "pause": 0.5
+    },
+    {
+     "t": "You'll judge it by the few days you remember.",
+     "cap": [
+      [
+       "You’ll judge it by the",
+       "few days you *remember.*"
+      ]
+     ],
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "type": "lines",
+   "p": {},
+   "source": "Kemp, Burt & Furneaux, Memory & Cognition, 2008",
+   "lines": [
+    {
+     "t": "In a 2008 study, students on holiday texted, every day, how happy they were.",
+     "cap": [
+      [
+       "In a *2008* study,",
+       "students on holiday"
+      ],
+      [
+       "texted, every day,",
+       "how *happy* they were."
+      ]
+     ],
+     "pause": 0.6
+    },
+    {
+     "t": "Later, they drew it from memory. The ups and downs often didn't match.",
+     "cap": [
+      [
+       "Later, they drew it",
+       "from *memory.*"
+      ],
+      [
+       "The ups and downs",
+       "often *didn’t* match."
+      ]
+     ],
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "type": "window",
+   "p": {},
+   "lines": [
+    {
+     "t": "That was about a week. You've had fifty two.",
+     "cap": [
+      [
+       "That was about a week.",
+       "You’ve had *fifty-two.*"
+      ]
+     ],
+     "pause": 0.55
+    },
+    {
+     "t": "Some of it was hard. Keep that.",
+     "cap": [
+      [
+       "Some of it was *hard.*",
+       "Keep that."
+      ]
+     ],
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "type": "laugh",
+   "p": {},
+   "lines": [
+    {
+     "t": "But there was a Tuesday, in March, maybe. You laughed so hard, you had to sit down.",
+     "cap": [
+      [
+       "But there was a *Tuesday.*",
+       "In March, maybe."
+      ],
+      [
+       "You *laughed* so hard,",
+       "you had to sit down."
+      ]
+     ],
+     "pause": 1.1
+    }
+   ]
+  },
+  {
+   "type": "ask",
+   "p": {},
+   "lines": [
+    {
+     "t": "So before midnight, ask someone who was there. What did I forget?",
+     "cap": [
+      [
+       "So before *midnight,*",
+       "ask someone who was there."
+      ],
+      [
+       "What did I *forget?*"
+      ]
+     ],
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "type": "final",
+   "p": {
+    "obj": "chairs",
+    "invite": "Follow, if you forgot a good Tuesday."
+   },
+   "lines": [
+    {
+     "t": "Don't judge the year alone. Someone else is holding the days you dropped.",
+     "cap": [
+      [
+       "Don’t judge the year",
+       "*alone.*"
+      ],
+      [
+       "Someone else is holding",
+       "the days you *dropped.*"
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  }
+ ]
+}

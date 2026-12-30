@@ -1,0 +1,185 @@
+{
+ "title": "You Love People From a Safe Distance",
+ "music": "cm",
+ "scenes": [
+  {
+   "type": "apart",
+   "p": {},
+   "lines": [
+    {
+     "t": "You love people from a safe distance.",
+     "cap": [
+      [
+       "You love people from",
+       "a *safe* distance."
+      ]
+     ],
+     "pause": 0.5
+    },
+    {
+     "t": "Close enough to wave. Too far to be hurt.",
+     "cap": [
+      [
+       "Close enough to *wave.*",
+       "Too far to be hurt."
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  },
+  {
+   "type": "chain",
+   "p": {},
+   "lines": [
+    {
+     "t": "They ask how you are. You say, busy.",
+     "cap": [
+      [
+       "They ask how you are.",
+       "You say, *“busy.”*"
+      ]
+     ],
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "type": "huddle",
+   "p": {},
+   "source": "Arthur Schopenhauer, Parerga and Paralipomena, 1851",
+   "lines": [
+    {
+     "t": "Schopenhauer wrote about porcupines, in the cold.",
+     "cap": [
+      [
+       "*Schopenhauer* wrote",
+       "about porcupines, in the cold."
+      ]
+     ],
+     "pause": 0.5
+    },
+    {
+     "t": "They huddled to get warm. The quills pricked. They jumped apart.",
+     "cap": [
+      [
+       "They huddled to get *warm.*"
+      ],
+      [
+       "The quills *pricked.*",
+       "They jumped apart."
+      ]
+     ],
+     "pause": 0.5
+    },
+    {
+     "t": "Until they found a distance they could bear.",
+     "cap": [
+      [
+       "Until they found a distance",
+       "they could *bear.*"
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  },
+  {
+   "type": "manners",
+   "p": {},
+   "lines": [
+    {
+     "t": "He called that distance, good manners. You call it, busy.",
+     "cap": [
+      [
+       "He called that distance",
+       "good *manners.*"
+      ],
+      [
+       "You call it *“busy.”*"
+      ]
+     ],
+     "pause": 0.9
+    }
+   ]
+  },
+  {
+   "type": "den",
+   "p": {},
+   "source": "Mass Audubon; U.S. National Park Service",
+   "lines": [
+    {
+     "t": "But real porcupines sometimes share a winter den.",
+     "cap": [
+      [
+       "But *real* porcupines"
+      ],
+      [
+       "sometimes share",
+       "a *winter* den."
+      ]
+     ],
+     "pause": 0.5
+    },
+    {
+     "t": "And when nothing frightens them, the quills lie flat.",
+     "cap": [
+      [
+       "And when nothing",
+       "*frightens* them,"
+      ],
+      [
+       "the quills lie *flat.*"
+      ]
+     ],
+     "pause": 0.85
+    }
+   ]
+  },
+  {
+   "type": "chain",
+   "p": {
+    "open": 1
+   },
+   "lines": [
+    {
+     "t": "Maybe it wasn't closeness that hurt. Maybe you were both scared.",
+     "cap": [
+      [
+       "Maybe it wasn’t",
+       "*closeness* that hurt."
+      ],
+      [
+       "Maybe you were",
+       "both *scared.*"
+      ]
+     ],
+     "pause": 0.85
+    }
+   ]
+  },
+  {
+   "type": "final",
+   "p": {
+    "obj": "candle",
+    "invite": "Follow, if you still keep the chain on."
+   },
+   "lines": [
+    {
+     "t": "You were never too sharp to hold. Somebody just has to be warm, and slow.",
+     "cap": [
+      [
+       "You were never",
+       "too *sharp* to hold."
+      ],
+      [
+       "Somebody just has to be",
+       "*warm,* and slow."
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  }
+ ]
+}
