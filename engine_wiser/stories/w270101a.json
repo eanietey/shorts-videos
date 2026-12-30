@@ -1,0 +1,187 @@
+{
+ "title": "You Think You’re Done Changing",
+ "music": "am",
+ "scenes": [
+  {
+   "type": "easel",
+   "p": {},
+   "lines": [
+    {
+     "t": "You think you're done changing.",
+     "cap": [
+      [
+       "You think you’re",
+       "*done* changing."
+      ]
+     ],
+     "pause": 0.45
+    },
+    {
+     "t": "You thought so ten years ago, too.",
+     "cap": [
+      [
+       "You thought so",
+       "*ten* years ago, too."
+      ]
+     ],
+     "pause": 0.75
+    }
+   ]
+  },
+  {
+   "type": "strip",
+   "p": {},
+   "lines": [
+    {
+     "t": "That haircut was going to be forever.",
+     "cap": [
+      [
+       "That *haircut* was",
+       "going to be forever."
+      ]
+     ],
+     "pause": 0.4
+    },
+    {
+     "t": "So was that band.",
+     "cap": [
+      [
+       "So was that *band.*"
+      ]
+     ],
+     "pause": 0.4
+    },
+    {
+     "t": "So was missing them.",
+     "cap": [
+      [
+       "So was *missing* them."
+      ]
+     ],
+     "pause": 0.85
+    }
+   ]
+  },
+  {
+   "type": "ages",
+   "p": {},
+   "source": "Quoidbach, Gilbert & Wilson, Science, 2013",
+   "lines": [
+    {
+     "t": "In 2013, researchers asked over nineteen thousand people, young and old.",
+     "cap": [
+      [
+       "In *2013,* researchers",
+       "asked over 19,000 people,"
+      ],
+      [
+       "young and *old.*"
+      ]
+     ],
+     "pause": 0.5
+    },
+    {
+     "t": "I've changed a lot, they said.",
+     "cap": [
+      [
+       "“I’ve changed a *lot,*”",
+       "they said."
+      ]
+     ],
+     "pause": 0.35
+    },
+    {
+     "t": "But I won't change much more.",
+     "cap": [
+      [
+       "“But I won’t change",
+       "*much* more.”"
+      ]
+     ],
+     "pause": 0.6
+    },
+    {
+     "t": "How wrong they were is still argued about.",
+     "cap": [
+      [
+       "How *wrong* they were",
+       "is still argued about."
+      ]
+     ],
+     "pause": 0.9
+    }
+   ]
+  },
+  {
+   "type": "breath",
+   "p": {},
+   "lines": [
+    {
+     "t": "And you still say it. That's just how I am.",
+     "cap": [
+      [
+       "And you *still* say it."
+      ],
+      [
+       "“That’s just",
+       "how I *am.*”"
+      ]
+     ],
+     "pause": 0.6
+    },
+    {
+     "t": "Maybe. Today.",
+     "cap": [
+      [
+       "Maybe. *Today.*"
+      ]
+     ],
+     "pause": 1.1
+    }
+   ]
+  },
+  {
+   "type": "ahead",
+   "p": {},
+   "lines": [
+    {
+     "t": "Ten years from now, somebody with your name will find today's photo, and laugh at the hair.",
+     "cap": [
+      [
+       "Ten years from now,",
+       "somebody with *your* name"
+      ],
+      [
+       "will find today’s photo,",
+       "and *laugh* at the hair."
+      ]
+     ],
+     "pause": 1.1
+    }
+   ]
+  },
+  {
+   "type": "final",
+   "p": {
+    "obj": "person",
+    "invite": "Follow, if you remember that haircut."
+   },
+   "lines": [
+    {
+     "t": "You keep calling this the last page. It's only the one you're on.",
+     "cap": [
+      [
+       "You keep calling this",
+       "the *last* page."
+      ],
+      [
+       "It’s only the one",
+       "you’re *on.*"
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  }
+ ]
+}

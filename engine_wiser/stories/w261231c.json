@@ -1,0 +1,183 @@
+{
+ "title": "The Last Time You Were All Together",
+ "music": "dm",
+ "scenes": [
+  {
+   "type": "gone",
+   "p": {},
+   "lines": [
+    {
+     "t": "Nobody said it was the last time.",
+     "cap": [
+      [
+       "Nobody said it was",
+       "the *last* time."
+      ]
+     ],
+     "pause": 0.5
+    },
+    {
+     "t": "You were just looking for your keys.",
+     "cap": [
+      [
+       "You were just looking",
+       "for your *keys.*"
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  },
+  {
+   "type": "crowd",
+   "p": {},
+   "lines": [
+    {
+     "t": "Never enough chairs. Somebody sat on a crate, laughing with their mouth full.",
+     "cap": [
+      [
+       "Never enough *chairs.*",
+       "Somebody sat on a crate,"
+      ],
+      [
+       "*laughing* with",
+       "their mouth full."
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  },
+  {
+   "type": "frames",
+   "p": {},
+   "lines": [
+    {
+     "t": "And nobody took a picture.",
+     "cap": [
+      [
+       "And nobody took",
+       "a *picture.*"
+      ]
+     ],
+     "pause": 0.45
+    },
+    {
+     "t": "Why would you? There'd be another Friday.",
+     "cap": [
+      [
+       "Why would you?",
+       "There’d be another *Friday.*"
+      ]
+     ],
+     "pause": 0.9
+    }
+   ]
+  },
+  {
+   "type": "scatter",
+   "p": {},
+   "lines": [
+    {
+     "t": "Then somebody moved. Somebody had a baby. And everybody said, soon.",
+     "cap": [
+      [
+       "Then somebody *moved.*",
+       "Somebody had a baby."
+      ],
+      [
+       "And everybody said,",
+       "*soon.*"
+      ]
+     ],
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "type": "seat",
+   "p": {},
+   "lines": [
+    {
+     "t": "Maybe one of them can't come back. You know whose chair that is.",
+     "cap": [
+      [
+       "Maybe one of them",
+       "*can’t* come back."
+      ],
+      [
+       "You know whose",
+       "*chair* that is."
+      ]
+     ],
+     "pause": 1.0
+    },
+    {
+     "t": "But the rest of you? It was only the last time, so far.",
+     "cap": [
+      [
+       "But the *rest* of you?"
+      ],
+      [
+       "It was only the last time",
+       "*so* *far.*"
+      ]
+     ],
+     "pause": 0.9
+    }
+   ]
+  },
+  {
+   "type": "tonight",
+   "p": {},
+   "lines": [
+    {
+     "t": "Tonight, they're all holding a phone.",
+     "cap": [
+      [
+       "Tonight, they’re all",
+       "holding a *phone.*"
+      ]
+     ],
+     "pause": 0.45
+    },
+    {
+     "t": "Send one line. Same table, in January?",
+     "cap": [
+      [
+       "Send *one* line."
+      ],
+      [
+       "Same table,",
+       "in *January?*"
+      ]
+     ],
+     "pause": 1.3
+    }
+   ]
+  },
+  {
+   "type": "final",
+   "p": {
+    "obj": "chairs",
+    "invite": "Follow, if you know whose chair that is."
+   },
+   "lines": [
+    {
+     "t": "Some last times are only a long pause. Somebody has to pull out the chairs.",
+     "cap": [
+      [
+       "Some last times are",
+       "only a long *pause.*"
+      ],
+      [
+       "Somebody has to",
+       "pull out the *chairs.*"
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  }
+ ]
+}
