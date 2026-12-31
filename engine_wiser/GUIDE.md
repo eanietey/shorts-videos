@@ -3,7 +3,7 @@ YouTube @TheWiserDark (UCIhDf7NVdnAcwh89AJj3F7g). Short vertical films about psy
 Never mix with Smarty or Not (other channel, other Metricool brand, other app collections).
 
 ## The film (35 to 48 seconds with the signature is best, never over 58)
-1. Hook, first line, under 10 words, spoken within the first second: a private feeling said out loud, or a line that makes people argue with it. Never "Did you know", never a greeting.
+1. Hook, first line, under 10 words, spoken within the first second: a private feeling said out loud, kind enough that the viewer feels understood. Never "Did you know", never a greeting.
 2. One idea only. A scene people recognise from their own life, then the study / quote / proverb / image that explains it, then a turn that changes how the viewer sees it.
 3. Closing saying: one original sentence, 8 to 18 words, plain words, worth saving. Scene type `final`. It is the emotional last word on this film's own subject.
 4. The signature (added by the engine, see below).
@@ -21,8 +21,10 @@ Commas in the spoken text `t` make the voice breathe; spell hard names the way t
 
 ## The first three seconds (the owner asked for stronger openings, 2026-12-23)
 People swipe within a second or two, so this part decides the film. Check it before anything else.
-- First line: 3 to 8 words, a full thought by itself, said straight to the viewer. It names a private feeling, accuses gently, or says something that sounds wrong. "Nine people praised you." "They liked you more than you think." Never set the scene first, never start with a year, a name or a study.
-- Write five different first lines, read them as a stranger half asleep would, and keep the one you could not swipe past. Say the losers in no other place.
+- First line: 3 to 8 words, a full thought by itself, said straight to the viewer. It names a private feeling, a problem they have lived through, or something they do that nobody sees. "Nine people praised you." "They liked you more than you think." Never set the scene first, never start with a year, a name or a study.
+- The owner, 2026-12-31: the hooks were not strong enough for him. No fixed formula ("you should know the right thing to do"): choose what fits the film, and hold it to this. The viewer must think "that's me" before anything else. Understand them first; never open by telling them they are wrong, late or failing ("You're about to get this year wrong" was weak for that reason). Be specific: one moment, one object or one thing somebody said, not a general truth. Leave one question open that only the film answers. The second line goes deeper into the same moment; it does not explain.
+- Write ten first lines in different shapes (a feeling, a habit, a small scene, something they said, something nobody noticed), then
+- narrow them to five different first lines, read them as a stranger half asleep would, and keep the one you could not swipe past. Say the losers in no other place.
 - Second line answers or twists the first within 4 seconds. Pause after line 1: 0.35 to 0.6, not longer.
 - Something must visibly happen before second 2: a light goes out, a figure turns, a door opens, a message arrives, one window lights up. Use scenes whose change is tied to line 0 or 1 (spotlight reveal, ten dim, phone msgs, door, birds turn, chairs leave), or draw one that moves. The engine adds a fast pull-in on the first scene by itself.
 - First frame: brightest and simplest picture of the film, one clear subject, the first line readable. Never an empty dark room.
