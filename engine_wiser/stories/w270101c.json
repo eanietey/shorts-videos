@@ -1,0 +1,193 @@
+{
+ "title": "You Said You Were Fine Again",
+ "music": "fmaj",
+ "scenes": [
+  {
+   "type": "lift",
+   "p": {},
+   "lines": [
+    {
+     "t": "You said fine. They believed you.",
+     "cap": [
+      [
+       "You said *fine.*",
+       "They believed you."
+      ]
+     ],
+     "pause": 0.5
+    },
+    {
+     "t": "Some days, you do too.",
+     "cap": [
+      [
+       "Some days,",
+       "*you* do too."
+      ]
+     ],
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "type": "sheets",
+   "p": {},
+   "lines": [
+    {
+     "t": "Fine is a dust sheet.",
+     "cap": [
+      [
+       "“Fine” is a",
+       "*dust* *sheet.*"
+      ]
+     ],
+     "pause": 0.4
+    },
+    {
+     "t": "Under it, everything looks the same.",
+     "cap": [
+      [
+       "Under it, everything",
+       "looks the *same.*"
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  },
+  {
+   "type": "under",
+   "p": {},
+   "lines": [
+    {
+     "t": "Lift one corner. It isn't anger. You felt left out.",
+     "cap": [
+      [
+       "Lift one corner.",
+       "It isn’t anger."
+      ],
+      [
+       "You felt *left* *out.*"
+      ]
+     ],
+     "pause": 0.7
+    },
+    {
+     "t": "Lift another. You're just worn out.",
+     "cap": [
+      [
+       "Lift another.",
+       "You’re just *worn* *out.*"
+      ]
+     ],
+     "pause": 0.85
+    }
+   ]
+  },
+  {
+   "type": "alarm",
+   "p": {},
+   "source": "Lieberman et al., Psychological Science, 2007",
+   "lines": [
+    {
+     "t": "In a 2007 study, people chose a word for the feeling on a face.",
+     "cap": [
+      [
+       "In a *2007* study,",
+       "people chose a *word*"
+      ],
+      [
+       "for the feeling",
+       "on a face."
+      ]
+     ],
+     "pause": 0.45
+    },
+    {
+     "t": "And the brain's alarm got a little quieter.",
+     "cap": [
+      [
+       "And the brain’s alarm",
+       "got a little *quieter.*"
+      ]
+     ],
+     "pause": 0.85
+    }
+   ]
+  },
+  {
+   "type": "hold",
+   "p": {},
+   "lines": [
+    {
+     "t": "Next time, put your hand in the door.",
+     "cap": [
+      [
+       "Next time, put",
+       "your *hand* in the door."
+      ]
+     ],
+     "pause": 0.45
+    },
+    {
+     "t": "Say, I'm scared about Thursday.",
+     "cap": [
+      [
+       "Say, “I’m scared",
+       "about *Thursday.*”"
+      ]
+     ],
+     "pause": 0.9
+    }
+   ]
+  },
+  {
+   "type": "thursday",
+   "p": {},
+   "lines": [
+    {
+     "t": "Nobody knows how to help with fine.",
+     "cap": [
+      [
+       "Nobody knows how",
+       "to help with “*fine.*”"
+      ]
+     ],
+     "pause": 0.4
+    },
+    {
+     "t": "But Thursday, they can drive you to.",
+     "cap": [
+      [
+       "But *Thursday,*",
+       "they can drive you to."
+      ]
+     ],
+     "pause": 1.2
+    }
+   ]
+  },
+  {
+   "type": "final",
+   "p": {
+    "obj": "person",
+    "invite": "Follow, if you said “fine” today."
+   },
+   "lines": [
+    {
+     "t": "Fine is a polite way to close a door. One true word holds it open.",
+     "cap": [
+      [
+       "“Fine” is a polite way",
+       "to *close* a door."
+      ],
+      [
+       "One *true* word",
+       "holds it open."
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  }
+ ]
+}

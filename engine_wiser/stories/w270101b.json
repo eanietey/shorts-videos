@@ -1,0 +1,188 @@
+{
+ "title": "The Quietest Person at the Table",
+ "music": "em",
+ "scenes": [
+  {
+   "type": "opposite",
+   "p": {},
+   "lines": [
+    {
+     "t": "You always notice who's gone quiet.",
+     "cap": [
+      [
+       "You always notice",
+       "who’s gone *quiet.*"
+      ]
+     ],
+     "pause": 0.5
+    },
+    {
+     "t": "Everyone else is still laughing.",
+     "cap": [
+      [
+       "Everyone else",
+       "is *still* laughing."
+      ]
+     ],
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "type": "turning",
+   "p": {},
+   "lines": [
+    {
+     "t": "The glass, turning round and round.",
+     "cap": [
+      [
+       "The glass, turning",
+       "*round* and round."
+      ]
+     ],
+     "pause": 0.4
+    },
+    {
+     "t": "The smile, left on a little too long.",
+     "cap": [
+      [
+       "The smile, left on",
+       "a little too *long.*"
+      ]
+     ],
+     "pause": 0.75
+    }
+   ]
+  },
+  {
+   "type": "tap",
+   "p": {},
+   "lines": [
+    {
+     "t": "So you say, come and help me in the kitchen.",
+     "cap": [
+      [
+       "So you say, “Come",
+       "and help me",
+       "in the *kitchen.*”"
+      ]
+     ],
+     "pause": 0.55
+    },
+    {
+     "t": "And with the tap running, they finally tell you.",
+     "cap": [
+      [
+       "And with the tap running,",
+       "they finally *tell* you."
+      ]
+     ],
+     "pause": 0.9
+    }
+   ]
+  },
+  {
+   "type": "landing",
+   "p": {},
+   "lines": [
+    {
+     "t": "Maybe you learned it young. In a house where you checked the room, before you walked in.",
+     "cap": [
+      [
+       "Maybe you learned",
+       "it *young.*"
+      ],
+      [
+       "In a house where you",
+       "*checked* the room,"
+      ],
+      [
+       "before you walked in."
+      ]
+     ],
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "type": "unseen",
+   "p": {},
+   "lines": [
+    {
+     "t": "So when you go quiet, you wait for someone to see it.",
+     "cap": [
+      [
+       "So when *you* go quiet,"
+      ],
+      [
+       "you wait for someone",
+       "to *see* it."
+      ]
+     ],
+     "pause": 0.6
+    },
+    {
+     "t": "They love you. They just never had to learn to look.",
+     "cap": [
+      [
+       "They *love* you."
+      ],
+      [
+       "They just never had",
+       "to *learn* to look."
+      ]
+     ],
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "type": "porch",
+   "p": {},
+   "lines": [
+    {
+     "t": "So tell one of them.",
+     "cap": [
+      [
+       "So tell *one* of them."
+      ]
+     ],
+     "pause": 0.4
+    },
+    {
+     "t": "Lately, the quiet one is me.",
+     "cap": [
+      [
+       "“Lately, the quiet one",
+       "is *me.*”"
+      ]
+     ],
+     "pause": 1.3
+    }
+   ]
+  },
+  {
+   "type": "final",
+   "p": {
+    "obj": "candle",
+    "invite": "Follow, if you always see it first."
+   },
+   "lines": [
+    {
+     "t": "You hear the quiet one in every loud room. Let somebody hear you.",
+     "cap": [
+      [
+       "You hear the quiet one",
+       "in every *loud* room."
+      ],
+      [
+       "Let somebody",
+       "hear *you.*"
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  }
+ ]
+}
