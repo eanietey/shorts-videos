@@ -3,11 +3,35 @@
  "speed": 1.09,
  "tune": 2,
  "hook": [
-  "It’s 11:58.",
-  "They’ve tied the same",
-  "shoelace three times."
+  "It’s nearly midnight.",
+  "You’re pretending to",
+  "check your phone."
  ],
  "scenes": [
+  {
+   "type": "p_phone",
+   "sfx": [
+    [
+     0,
+     0.05,
+     "pop",
+     0.09
+    ],
+    [
+     0,
+     1.6,
+     "low",
+     0.08
+    ]
+   ],
+   "lines": [
+    {
+     "t": "It's nearly midnight. You're pretending to check your phone.",
+     "cap": [],
+     "pause": 0.3
+    }
+   ]
+  },
   {
    "type": "h_lace",
    "sfx": [
@@ -38,8 +62,11 @@
    ],
    "lines": [
     {
-     "t": "It's eleven fifty-eight. They've tied the same shoelace three times.",
-     "cap": [],
+     "t": "But someone's tied the same shoelace three times.",
+     "cap": [
+      "But someone’s tied the *same*",
+      "shoelace *three* times."
+     ],
      "pause": 0.3
     },
     {
@@ -51,12 +78,10 @@
      "pause": 0.3
     },
     {
-     "t": "Five signs you're the one they want beside them at midnight. The last one isn't even at the party.",
+     "t": "Five signs you're the one they want beside them at midnight.",
      "cap": [
       "Five signs you’re the one they",
-      "want *beside* them at midnight.",
-      "The *last* one isn’t even",
-      "at the party."
+      "want *beside* them at midnight."
      ],
      "pause": 0.4
     }
@@ -397,10 +422,10 @@
      "pause": 0.3
     },
     {
-     "t": "But tonight, don't wait for the knot.",
+     "t": "So tonight, put the phone away.",
      "cap": [
-      "But tonight, don’t",
-      "wait for the *knot.*"
+      "So tonight, put",
+      "the *phone* away."
      ],
      "pause": 0.3
     },

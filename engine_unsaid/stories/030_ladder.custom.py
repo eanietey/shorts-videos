@@ -209,3 +209,13 @@ def ring(c,u,t,at,d):
         x,y=mix(452,574,1-e/140),930;ln(c,[(-20,1210),(200,1120),(x-120,y+66)],34);c.new_path();c.arc(x-104,y+58,50,0,7);O(c,INKL,4);ln(c,[(x-96,y+40),(x,y-20)],30);
     seq(c,u,[k-.1,l-.1,m-.1],[one,two,three,four])
 for _n in 'h_ladder karaoke silence scroll kitchens2 ring'.split(): SC[_n]=globals()[_n];SKY[_n]=SKY['hook']
+def p_text(c,u,t,at,d):   # the viewer's problem: typed, deleted, never sent
+    floor(c,GY);H_=640;X=250;s_='hey, stranger';n=int(round(len(s_)*(ss(.1,1.2,u)-ss(1.7,2.5,u))));dl=ss(1.6,2.0,u)
+    b=P_(c,X,H_,B,t,look=.6,lookv=.5,smile=mix(.25,-.3,dl),brow=1.2,blush=.8,glowh=1,hl=(-.055,.33),hr=(.13,.12),br=1);ph(c,b['hand'][0]+16,b['hand'][1]-30,.12,.95);fist(c,b['hand'])
+    x0,y0,w,h=520,650,420,790;rr(c,x0,y0,w,h,54);O(c,(1,1,1),10);ln(c,[(x0+160,y0+34),(x0+260,y0+34)],8)
+    c.new_path();c.arc(x0+w/2,y0+110,44,0,7);O(c,ROSE,6);heart(c,x0+w/2,y0+110,20,DEEP)
+    txt(c,'2 years ago',x0+w/2,y0+215,36,INKL,1,'Uns Sans');tx(c,x0+165,y0+290,'see you soon!',36,1,(1,1,1));tx(c,x0+300,y0+385,'yes!',36,1,ROSE)
+    rr(c,x0+24,y0+h-250,w-48,96,46);O(c,(1,1,1),6);q=s_[:n];txt(c,q,x0+56,y0+h-187,44,INKL,1,'Uns Sans','l')
+    if (t*2.2)%1<.6: z=x0+60+tw(c,q,44,'Uns Sans');ln(c,[(z,y0+h-226),(z,y0+h-178)],5,DEEP)
+    c.new_path();c.arc(x0+w-80,y0+h-88,38,0,7);O(c,mix(PALE,ROSE,min(1,n/6)),6);ln(c,[(x0+w-94,y0+h-88),(x0+w-66,y0+h-88)],6);ln(c,[(x0+w-78,y0+h-100),(x0+w-66,y0+h-88),(x0+w-78,y0+h-76)],6)
+SC['p_text']=p_text;SKY['p_text']=SKY['hook']

@@ -3,11 +3,35 @@
  "speed": 1.09,
  "tune": 3,
  "hook": [
-  "You threw out",
-  "the old calendar.",
-  "Then you took it back."
+  "You’re fine all year.",
+  "Then tonight, you cry",
+  "at a calendar."
  ],
  "scenes": [
+  {
+   "type": "p_cry",
+   "sfx": [
+    [
+     0,
+     0.05,
+     "pop",
+     0.09
+    ],
+    [
+     0,
+     2.0,
+     "low",
+     0.09
+    ]
+   ],
+   "lines": [
+    {
+     "t": "You're fine all year. Then tonight, you cry at a calendar.",
+     "cap": [],
+     "pause": 0.3
+    }
+   ]
+  },
   {
    "type": "h_bin",
    "sfx": [
@@ -38,8 +62,11 @@
    ],
    "lines": [
     {
-     "t": "You threw out the old calendar. Then you took it back.",
-     "cap": [],
+     "t": "You threw it in the bin. Then you took it back.",
+     "cap": [
+      "You threw it in the *bin.*",
+      "Then you took it *back.*"
+     ],
      "pause": 0.3
     },
     {

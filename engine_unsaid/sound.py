@@ -18,7 +18,7 @@ def make(ST,LN):
     n=lambda s:np.arange(int(s*SR))/SR
     def keys(m,s=2.6): u=n(s);f=hz(m);return (np.sin(2*np.pi*f*u+1.1*np.exp(-u*5)*np.sin(2*np.pi*f*2*u))*np.exp(-u*1.7)+.18*np.sin(2*np.pi*f*3*u)*np.exp(-u*5))*(1-np.exp(-u*300))
     # music: one of the five tunes, in turn (or "tune": 1-5 in the story)
-    import tunes;K=1-(ST.get('speed',.93)-.93)*.625;tn=int(os.environ.get('TUNE') or ST.get('tune') or tunes.pick(os.environ.get('STORY','001')));L,R=tunes.tune(tn,D,CUT[2]-1);L=L[:N].copy();R=R[:N].copy();print('tune',tn,tunes.NAMES[tn-1])
+    import tunes;K=1-(ST.get('speed',.93)-.93)*.625;tn=int(os.environ.get('TUNE') or ST.get('tune') or tunes.pick(os.environ.get('STORY','001')));L,R=tunes.tune(tn,D,CUT[2]-1);L,R=[np.pad(z[:N],(0,max(0,N-len(z)))) for z in(L,R)];print('tune',tn,tunes.NAMES[tn-1])
     # effects
     if os.environ.get('MUSIC'):   # the music on its own, to listen to
         m=np.stack([L,R],1);ir=rg.normal(0,1,(int(1.9*SR),2))*np.exp(-np.arange(int(1.9*SR))/SR*3.2)[:,None];ir/=np.sqrt((ir**2).sum(0));m=m*.8+.33*np.stack([fftconvolve(m[:,i],ir[:,i])[:N] for i in(0,1)],1);m*=(np.clip((D-tt)/2.5,0,1)*np.clip(tt/.05,0,1))[:,None];sf.write(os.environ['MUSIC'],m/abs(m).max()*.9,SR);return

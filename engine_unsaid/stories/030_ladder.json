@@ -3,11 +3,35 @@
  "speed": 1.09,
  "tune": 4,
  "hook": [
-  "You still have",
-  "their ladder.",
-  "It’s been two years."
+  "You miss them.",
+  "But it’s been",
+  "too long to text."
  ],
  "scenes": [
+  {
+   "type": "p_text",
+   "sfx": [
+    [
+     0,
+     0.05,
+     "pop",
+     0.09
+    ],
+    [
+     0,
+     1.5,
+     "tick",
+     0.09
+    ]
+   ],
+   "lines": [
+    {
+     "t": "You miss them. But it's been too long to text.",
+     "cap": [],
+     "pause": 0.3
+    }
+   ]
+  },
   {
    "type": "h_ladder",
    "sfx": [
@@ -39,7 +63,10 @@
    "lines": [
     {
      "t": "You still have their ladder. It's been two years.",
-     "cap": [],
+     "cap": [
+      "You still have their *ladder.*",
+      "It’s been *two* years."
+     ],
      "pause": 0.3
     },
     {

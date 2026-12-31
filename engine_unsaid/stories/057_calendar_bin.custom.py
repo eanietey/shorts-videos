@@ -256,3 +256,13 @@ def finish(c,u,t,at,d):
         heart(c,cx,cy-330+6*math.sin(t*3),28*ss(n+2.1,n+2.4,u)+.1,DEEP)
     seq(c,u,[k,l,m,n],[one,two,three,four,five])
 for _n in 'h_bin cracker squares rice aunt finish'.split(): SC[_n]=globals()[_n];SKY[_n]=SKY['hook']
+def p_cry(c,u,t,at,d):   # the viewer's problem: fine for a year, then a calendar
+    floor(c,GY);H_=640;s=ss(1.0,1.7,u);X=300;sh=.012*math.sin(t*16)*s
+    cal(c,775,900,1.12,.03*math.sin(t*2),m='Dec',bag=0,ring=ss(.9,1.4,u))
+    b=P_(c,X,H_,A,t,look=.8,lookv=mix(-.1,.15,s),smile=mix(.45,-.35,s),brow=mix(.5,1.4,s),blush=1,glowh=1,tilt=.05*s+sh,hl=(-.055,.33),hr=mix((.055,.33),(.26,.02),ss(.6,1.1,u)),br=1)
+    x,y=b['head'];r=b['r']
+    for q in(-1,1):
+        for i in range(1):
+            e=((t*.9+q*.25)%1);k=s*(1-ss(.6,1,e))*.9
+            if k>.05: X_,Y=x+(.28+.52*q)*r,y+(.34+e*.95)*r;c.new_path();c.move_to(X_,Y-22*k);c.curve_to(X_+18*k,Y+4,X_+12*k,Y+18*k,X_,Y+18*k);c.curve_to(X_-12*k,Y+18*k,X_-18*k,Y+4,X_,Y-22*k);O(c,(1,1,1),5)
+SC['p_cry']=p_cry;SKY['p_cry']=SKY['hook']

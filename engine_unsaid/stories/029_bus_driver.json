@@ -3,11 +3,35 @@
  "speed": 1.09,
  "tune": 5,
  "hook": [
-  "The bus driver",
-  "saw you running.",
-  "And waited."
+  "You never said thank you.",
+  "Now it feels",
+  "too late."
  ],
  "scenes": [
+  {
+   "type": "p_late",
+   "sfx": [
+    [
+     0,
+     0.05,
+     "pop",
+     0.09
+    ],
+    [
+     0,
+     1.7,
+     "low",
+     0.08
+    ]
+   ],
+   "lines": [
+    {
+     "t": "You never said thank you. Now it feels too late.",
+     "cap": [],
+     "pause": 0.3
+    }
+   ]
+  },
   {
    "type": "h_bus",
    "sfx": [
@@ -32,17 +56,19 @@
    ],
    "lines": [
     {
-     "t": "The bus driver saw you running. And waited.",
-     "cap": [],
+     "t": "It isn't. Remember the bus driver who saw you running, and waited?",
+     "cap": [
+      "It *isn’t.* Remember the bus",
+      "driver who saw you running,",
+      "and *waited?*"
+     ],
      "pause": 0.3
     },
     {
-     "t": "Five people to thank before midnight. One of them has no idea what they did.",
+     "t": "Five people to thank before midnight.",
      "cap": [
       "*Five* people to thank",
-      "before midnight.",
-      "One of them has *no* idea",
-      "what they did."
+      "before *midnight.*"
      ],
      "pause": 0.4
     }
@@ -349,9 +375,10 @@
      "pause": 0.3
     },
     {
-     "t": "But pick one person tonight. Write one line.",
+     "t": "It's not too late. Pick one person tonight. Write one line.",
      "cap": [
-      "But pick *one* person tonight.",
+      "It’s *not* too late.",
+      "Pick *one* person tonight.",
       "Write *one* line."
      ],
      "pause": 0.3

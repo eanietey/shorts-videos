@@ -230,3 +230,12 @@ def beside(c,u,t,at,d):
         for i,(x,y,q) in enumerate(((130,650,100),(960,860,90),(130,850,80))): boom(c,x,y,q,((u-n-1.9-i*.3)/1.1) if u>n+1.9+i*.3 else 0,11,DEEP if i%2==0 else INKL)
     seq(c,u,[l,m],[one,two,three])
 for _n in 'h_lace pumpkin gravel chairguard coats cupboard beside'.split(): SC[_n]=globals()[_n];SKY[_n]=SKY['hook']
+def p_phone(c,u,t,at,d):   # the viewer's problem: everyone has someone, you have your phone
+    floor(c,GY);H_=640;pk=ss(1.5,1.9,u)*(1-ss(2.5,2.8,u))
+    pop(c,540,730,1+.02*math.sin(t*12),lambda:clockf(c,0,0,104,11,57))
+    for X,P,q in((690,G(1),1),(905,F,-1)):
+        j=abs(math.sin(t*5+X))*10;c.save();c.translate(0,-j);b=P_(c,X,560,P,t,look=.8*q,smile=.7,brow=.9,blush=.8,glowh=0,hl=(-.055,.33) if q>0 else (-.168,.15),hr=(.168,.15) if q>0 else (.055,.33),bl=-1,br=1);hat(c,b,(1,1,1) if q>0 else ROSE);c.restore()
+    for i in range(3): e=(t*.8+i/3)%1;heart(c,798+28*math.sin(i*2+t),850-e*150,20*(1-e)+4,DEEP,1-e)
+    X=255;hd=(.10,.13);b=P_(c,X,H_,B,t,look=mix(.30,.85,pk),lookv=mix(.75,0,pk),smile=mix(-.15,-.3,pk),brow=1.1,blush=.5,glowh=0,tilt=.05,hl=(-.055,.33),hr=hd,br=1);hat(c,b,(1,1,1),1,-.12)
+    ph(c,b['hand'][0]+16,b['hand'][1]-30,.12,.95);fist(c,b['hand'])
+SC['p_phone']=p_phone;SKY['p_phone']=SKY['hook']

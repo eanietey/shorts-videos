@@ -3,7 +3,7 @@ TikTok @anikwbdfsa2 (name on the page: The Little Whys). The everyday things nob
 
 ## The film: 61.5 to 66 seconds, never under 61
 One small question people have about their own body, brain or an ordinary day, answered with real science, in warm bright 3D-looking drawings.
-1. Hook, first second: the question itself, short ("Why does your eyelid randomly twitch?"), with the picture already moving and the title big on screen.
+1. Hook, first second: the question itself, short ("Why does your eyelid randomly twitch?"), with the picture already moving and the title big on screen. Then, straight away, line 1 calls out the viewer's own problem: the exact everyday moment it happens to them, said to "you", so they think "yes, that happens to me" ("You're just sitting there. And your eye starts dancing, all by itself." "You press play. And some stranger is using your words."). Then the turn: what most people think and why that is not it, or a small funny detail. Every film has all three together, in this order, inside the first 10 seconds (the owner's rule, 2026-12-31: keep this flow, and always call out the problem to catch the person's attention).
 2. A tiny scene everybody recognises, with a little joke.
 3. The wrong answer people believe, or the clue, when there is one.
 4. What really happens inside, one step per line, each step shown (cross-section, nerve, muscle, brain).

@@ -241,3 +241,12 @@ def oneline(c,u,t,at,d):
             for i in range(3): c.new_path();c.arc(230+i*46,706,9*(.6+.4*math.sin(t*6-i)),0,7);c.set_source_rgb(*SOFT);c.fill()
     seq(c,u,[k,l,m],[one,two,three,four])
 for _n in 'h_bus cake parcels chicken spinach sticky oneline'.split(): SC[_n]=globals()[_n];SKY[_n]=SKY['hook']
+def p_late(c,u,t,at,d):   # the viewer's problem: the thank you that never got said
+    floor(c,GY);H_=640;w=u*52;X=285;Y_=mix(735,800,ss(.3,3,u))
+    s=math.sin(u*8)*.07;g=P_(c,min(960,760+w),570,G(1),t,look=.9,smile=.25,brow=.6,blush=.2,glowh=0,fl=s,fr=-s,hl=(-.055-s,.33),hr=(.055-s,.33))
+    r=ss(-.4,.5,u);r2=ss(1.5,2.2,u);b=P_(c,X,H_,B,t,look=.8,smile=-.25,brow=1.3,blush=.8,glowh=1,mouth_o=.35*(1-r2)*abs(math.sin(t*7)),hl=(-.055,.33),hr=mix((.22,.02),(.055,.33),r2),br=1)
+    e=1-.30*ss(1.6,2.6,u)
+    def f():
+        dash(c);rr(c,-175,-64,350,128,50);c.set_source_rgb(1,1,1);c.fill_preserve();c.set_line_width(7);c.set_source_rgb(*DEEP);c.stroke();dash(c,0);txt(c,'thank you',0,20,62,INKL,1,'Uns Sans')
+    pop(c,548,Y_-35+8*math.sin(t*3),e,f,-.04)
+SC['p_late']=p_late;SKY['p_late']=SKY['hook']
