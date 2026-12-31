@@ -1,0 +1,325 @@
+{
+ "title": "5 things your parents never say out loud",
+ "speed": 1.09,
+ "hook": [
+  "You ring home.",
+  "Dad says,",
+  "“I’ll get your mum.”"
+ ],
+ "scenes": [
+  {
+   "type": "p_ring",
+   "sfx": [
+    [
+     0,
+     0.05,
+     "pop",
+     0.1
+    ],
+    [
+     0,
+     1.5,
+     "low",
+     0.08
+    ]
+   ],
+   "lines": [
+    {
+     "t": "You ring home. Dad says, I'll get your mum.",
+     "cap": [],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "h_weather",
+   "sfx": [
+    [
+     0,
+     0.4,
+     "chime",
+     0.08
+    ]
+   ],
+   "lines": [
+    {
+     "t": "But he's got your weather on his phone. You moved out nine years ago.",
+     "cap": [
+      "But he’s got *your* weather",
+      "on his phone.",
+      "You moved out nine *years* ago."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Five things your parents never say out loud. The fifth one's still standing in the road.",
+     "cap": [
+      "Five things your parents",
+      "never say out *loud.*",
+      "The fifth one’s still",
+      "standing in the *road.*"
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "tyres",
+   "n": 1,
+   "sfx": [
+    [
+     1,
+     0.2,
+     "pop",
+     0.06
+    ]
+   ],
+   "lines": [
+    {
+     "t": "One. I miss you.",
+     "cap": [
+      "*One.* I *miss* you."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "It comes out as, how are your tyres?",
+     "cap": [
+      "It comes out as,",
+      "how are your *tyres?*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "The tyres are fine. They were fine on Tuesday, too.",
+     "cap": [
+      "The tyres are *fine.*",
+      "They were fine on *Tuesday,* too."
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "swan",
+   "n": 2,
+   "sfx": [
+    [
+     1,
+     2.0,
+     "knock",
+     0.12
+    ]
+   ],
+   "lines": [
+    {
+     "t": "Two. I'm sorry.",
+     "cap": [
+      "*Two.* I’m *sorry.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You had words at four. At five, there's a knock.",
+     "cap": [
+      "You had words at *four.*",
+      "At five, there’s a *knock.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "It's an apple. He's cut it into a swan.",
+     "cap": [
+      "It’s an apple.",
+      "He’s cut it into a *swan.*"
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "boots",
+   "n": 3,
+   "sfx": [
+    [
+     1,
+     0.1,
+     "tick",
+     0.07
+    ]
+   ],
+   "lines": [
+    {
+     "t": "Three. I was frightened.",
+     "cap": [
+      "*Three.* I was *frightened.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Eleven missed calls. Your phone was under a cushion. So were you.",
+     "cap": [
+      "Eleven missed *calls.*",
+      "Your phone was",
+      "under a *cushion.*",
+      "So were *you.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "By the time you rang, she had her coat on. And Dad's boots.",
+     "cap": [
+      "By the time you rang,",
+      "she had her *coat* on.",
+      "And Dad’s *boots.*"
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "telly",
+   "n": 4,
+   "sfx": [
+    [
+     2,
+     0.2,
+     "pop",
+     0.06
+    ]
+   ],
+   "lines": [
+    {
+     "t": "Four. Come home for a bit.",
+     "cap": [
+      "*Four.* Come home for a *bit.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "The telly's broken, she says. You drive over. It isn't plugged in.",
+     "cap": [
+      "The telly’s *broken,* she says.",
+      "You drive over.",
+      "It isn’t *plugged* in."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "There just happens to be a lasagne.",
+     "cap": [
+      "There just happens",
+      "to be a *lasagne.*"
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "waving",
+   "n": 5,
+   "sfx": [
+    [
+     2,
+     0.1,
+     "low",
+     0.07
+    ]
+   ],
+   "lines": [
+    {
+     "t": "And five. Don't go.",
+     "cap": [
+      "And *five.* Don’t *go.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "They wave from the road. You turn the corner. You've forgotten your coat.",
+     "cap": [
+      "They wave from the *road.*",
+      "You turn the corner.",
+      "You’ve forgotten your *coat.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You come back. They're still waving.",
+     "cap": [
+      "You come back.",
+      "They’re *still* waving."
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "waitdad",
+   "src": "Morman and Floyd, 1999",
+   "sfx": [
+    [
+     3,
+     0.2,
+     "chime",
+     0.08
+    ]
+   ],
+   "lines": [
+    {
+     "t": "In one study of fathers and grown sons, affection came through helping more than through words.",
+     "cap": [
+      "In one study of fathers",
+      "and grown sons,",
+      "affection came through *helping*",
+      "more than through *words.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Not every parent is like this. And some really do just like tyres.",
+     "cap": [
+      "Not every parent is like this.",
+      "And some really do just like *tyres.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "But next time he says, I'll get your mum, say, wait.",
+     "cap": [
+      "But next time he says,",
+      "I’ll get your mum,",
+      "say, *wait.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "How are your tyres?",
+     "cap": [
+      "How are *your* tyres?"
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "sign",
+   "lines": [
+    {
+     "t": "Understand people.",
+     "cap": [],
+     "pause": 0.17
+    },
+    {
+     "t": "Understand yourself.",
+     "cap": [],
+     "pause": 0.24
+    },
+    {
+     "t": "Follow for more.",
+     "cap": [],
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
