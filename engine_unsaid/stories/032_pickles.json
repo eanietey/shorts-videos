@@ -1,0 +1,346 @@
+{
+ "title": "5 signs someone is falling slowly, not losing interest",
+ "speed": 1.09,
+ "hook": [
+  "Six weeks in.",
+  "You still don’t know",
+  "what this is."
+ ],
+ "scenes": [
+  {
+   "type": "p_label",
+   "lines": [
+    {
+     "t": "Six weeks in. You still don't know what this is.",
+     "cap": [],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     0.05,
+     "pop",
+     0.1
+    ],
+    [
+     0,
+     1.6,
+     "low",
+     0.08
+    ]
+   ]
+  },
+  {
+   "type": "h_pickle",
+   "lines": [
+    {
+     "t": "But there's a jar of pickles in their fridge. They hate pickles.",
+     "cap": [
+      "But there’s a jar of *pickles*",
+      "in their fridge.",
+      "They *hate* pickles."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Five signs someone's falling slowly, not losing interest. The fifth one is nearly a sentence.",
+     "cap": [
+      "Five signs",
+      "someone’s falling *slowly,*",
+      "not losing *interest.*",
+      "The fifth one is nearly",
+      "a *sentence.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     0.3,
+     "chime",
+     0.08
+    ]
+   ]
+  },
+  {
+   "type": "spanner",
+   "n": 1,
+   "lines": [
+    {
+     "t": "One. Slow to text. Quick to turn up.",
+     "cap": [
+      "*One.* Slow to *text.*",
+      "Quick to turn *up.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Your message got an answer in six hours. Your dripping tap got one in twenty minutes.",
+     "cap": [
+      "Your message got an answer",
+      "in six *hours.*",
+      "Your dripping tap got one",
+      "in twenty *minutes.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "It's the wrong spanner. They're very proud of it.",
+     "cap": [
+      "It’s the wrong *spanner.*",
+      "They’re very *proud* of it."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     3.2,
+     "knock",
+     0.09
+    ]
+   ]
+  },
+  {
+   "type": "canoe",
+   "n": 2,
+   "lines": [
+    {
+     "t": "Two. Their plans are getting longer.",
+     "cap": [
+      "*Two.* Their plans",
+      "are getting *longer.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "First, it was Thursday. Then, a week on Sunday.",
+     "cap": [
+      "First, it was *Thursday.*",
+      "Then, a week on *Sunday.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Now they'd like to know how you feel about canoes. In June.",
+     "cap": [
+      "Now they’d like to know",
+      "how you feel about *canoes.*",
+      "In *June.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0.5,
+     "tick",
+     0.06
+    ],
+    [
+     1,
+     2.0,
+     "tick",
+     0.06
+    ]
+   ]
+  },
+  {
+   "type": "mumhat",
+   "n": 3,
+   "lines": [
+    {
+     "t": "Three. You meet their people one at a time.",
+     "cap": [
+      "*Three.* You meet their people",
+      "one at a *time.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "First, the dog. Then, the sister.",
+     "cap": [
+      "First, the *dog.*",
+      "Then, the *sister.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Their mum's been told nothing. She's knitting you a hat.",
+     "cap": [
+      "Their mum’s been told *nothing.*",
+      "She’s knitting you a *hat.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0.4,
+     "pop",
+     0.06
+    ]
+   ]
+  },
+  {
+   "type": "pigeon",
+   "n": 4,
+   "lines": [
+    {
+     "t": "Four. They're learning your thing.",
+     "cap": [
+      "*Four.*",
+      "They’re learning *your* thing."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You like birds. So now they stop, mid-sentence, and whisper, kingfisher.",
+     "cap": [
+      "You like *birds.*",
+      "So now they stop,",
+      "mid-sentence, and whisper,",
+      "*kingfisher.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "It's a pigeon.",
+     "cap": [
+      "It’s a *pigeon.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     2,
+     0.1,
+     "pop",
+     0.07
+    ]
+   ]
+  },
+  {
+   "type": "nearly",
+   "n": 5,
+   "lines": [
+    {
+     "t": "And five. They almost say it.",
+     "cap": [
+      "And *five.*",
+      "They *almost* say it."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "I just wanted to tell you…",
+     "cap": [
+      "I just wanted to tell you…"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Drive safely.",
+     "cap": [
+      "Drive *safely.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You came on foot.",
+     "cap": [
+      "You came on *foot.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     2,
+     0.1,
+     "low",
+     0.08
+    ]
+   ]
+  },
+  {
+   "type": "slow",
+   "src": "Stinson, Cameron and Hoplock, 2021",
+   "lines": [
+    {
+     "t": "In one set of studies, about two in three people said they'd been friends first.",
+     "cap": [
+      "In one set of studies,",
+      "about two in three people",
+      "said they’d been *friends* first."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "So slow can be a good start.",
+     "cap": [
+      "So slow can be a *good* start."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "One jar proves nothing. And you don't have to keep guessing.",
+     "cap": [
+      "One jar proves *nothing.*",
+      "And you don’t have to",
+      "keep *guessing.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Pass the pickles. Say, I like this. Do you?",
+     "cap": [
+      "Pass the pickles. Say,",
+      "I like this. Do *you?*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0.5,
+     "pop",
+     0.05
+    ],
+    [
+     3,
+     1.5,
+     "chime",
+     0.08
+    ]
+   ]
+  },
+  {
+   "type": "sign",
+   "lines": [
+    {
+     "t": "Understand people.",
+     "cap": [],
+     "pause": 0.17
+    },
+    {
+     "t": "Understand yourself.",
+     "cap": [],
+     "pause": 0.24
+    },
+    {
+     "t": "Follow for more.",
+     "cap": [],
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
