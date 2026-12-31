@@ -1,0 +1,199 @@
+{
+ "title": "You Left Before They Could",
+ "music": "cm",
+ "scenes": [
+  {
+   "type": "leaving",
+   "p": {},
+   "lines": [
+    {
+     "t": "You left before they could.",
+     "cap": [
+      [
+       "You left *before*",
+       "they could."
+      ]
+     ],
+     "pause": 0.4
+    },
+    {
+     "t": "It was going well. That's what scared you.",
+     "cap": [
+      [
+       "It was going well."
+      ],
+      [
+       "That’s what",
+       "*scared* you."
+      ]
+     ],
+     "pause": 0.55
+    }
+   ]
+  },
+  {
+   "type": "drawer",
+   "p": {},
+   "lines": [
+    {
+     "t": "They knew how you take your tea.",
+     "cap": [
+      [
+       "They knew how you",
+       "take your *tea.*"
+      ]
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "They emptied a drawer for you.",
+     "cap": [
+      [
+       "They emptied a",
+       "*drawer* for you."
+      ]
+     ],
+     "pause": 0.4
+    },
+    {
+     "t": "And you went looking for the catch.",
+     "cap": [
+      [
+       "And you went looking",
+       "for the *catch.*"
+      ]
+     ],
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "type": "facedown",
+   "p": {},
+   "lines": [
+    {
+     "t": "So you turned the phone over.",
+     "cap": [
+      [
+       "So you turned",
+       "the phone *over.*"
+      ]
+     ],
+     "pause": 0.35
+    },
+    {
+     "t": "You started a fight, about a plate.",
+     "cap": [
+      [
+       "You started a fight",
+       "about a *plate.*"
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  },
+  {
+   "type": "pairs",
+   "p": {},
+   "lines": [
+    {
+     "t": "In one study of couples, those who expected rejection were more likely to break up.",
+     "cap": [
+      [
+       "In *one* study of couples,"
+      ],
+      [
+       "those who expected",
+       "*rejection*"
+      ],
+      [
+       "were more likely",
+       "to break *up.*"
+      ]
+     ],
+     "pause": 0.8
+    }
+   ],
+   "source": "Downey, Freitas, Michaelis & Khouri, 1998"
+  },
+  {
+   "type": "evening",
+   "p": {},
+   "lines": [
+    {
+     "t": "Somebody left once. You never heard it coming.",
+     "cap": [
+      [
+       "Somebody left once."
+      ],
+      [
+       "You *never* heard",
+       "it coming."
+      ]
+     ],
+     "pause": 0.45
+    },
+    {
+     "t": "Now you hear it every quiet evening.",
+     "cap": [
+      [
+       "Now you hear it",
+       "every *quiet* evening."
+      ]
+     ],
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "type": "staying",
+   "p": {},
+   "lines": [
+    {
+     "t": "Next time, stay in the chair.",
+     "cap": [
+      [
+       "Next time, stay",
+       "in the *chair.*"
+      ]
+     ],
+     "pause": 0.35
+    },
+    {
+     "t": "Say, I get scared when it's good.",
+     "cap": [
+      [
+       "Say, “I get *scared*",
+       "when it’s good.”"
+      ]
+     ],
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "type": "final",
+   "p": {
+    "obj": "chairs",
+    "invite": "Follow, if your coat is still on."
+   },
+   "lines": [
+    {
+     "t": "Take your coat off. You can be scared, and still stay for dinner.",
+     "cap": [
+      [
+       "Take your *coat* off."
+      ],
+      [
+       "You can be scared,",
+       "and still *stay*",
+       "for dinner."
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  }
+ ]
+}
