@@ -2,9 +2,20 @@
 TikTok @theunsaid836. Short animated films about relationships and what people feel but don't say. Metricool slot 9195284, app collection `un_videos`.
 A separate brand: never mix it with Smarty or Not or The Wiser Dark. The owner's master plan (2026-12-23) applies to every film.
 
+## Start with the viewer's problem (the owner's rule, 2026-12-30: every film from now on)
+The owner: start with a problem the viewer has faced, so they think "yes, that happens to me". This comes before every other hook rule in this guide.
+- Line 0 is the viewer's own problem, said to "you", in one everyday moment they have lived through. Under 11 words, spoken in the first second, and it is the title on screen. The first picture shows it happening to A or B.
+- It must be specific, not a mood. Good: "You always text first." "You said “I'm fine.” Nobody asked again." "You reread their message four times." "You cook for everyone. Nobody asks if you've eaten." Weak: "Relationships are hard." "Do you feel sad?" "Feeling alone?"
+- Line 1 turns it at once with a small warm surprise, and that is where the recipe below begins: "You think they don't care. So why did they bring two jackets?" Then the promise of the film, numbered when it is a list.
+- The film must answer that same problem, and the ending comes back to it with one small thing to say or do today.
+- Kind, never blaming, frightening or hopeless: name the problem, then help. No diagnosis, and the truth and care rules still hold.
+- Every film uses a problem no earlier film used, and the wording changes shape from film to film (a statement, something you did, something they said, a number or a time).
+- Test: would a stranger say "that's me" within two seconds? If not, write it again.
+- The idea docs' titles and ideas were written before this rule: keep the subject, but find the viewer's problem in it first.
+
 ## The recipe that hit (owner's instruction, 2026-12-30: "make videos like whatever has hit")
 Film 012 "They weren't full. They saved you the last slice." got far more views and likes than any other. Make every list film this way; 050 and 017 are made to the same recipe. Read stories/012_last_slice.json first.
-- Hook: one tiny everyday lie or clumsy act of love, with an object you can hold (a slice, tea at midnight, burnt toast), then what it really meant. Never an abstract feeling, never a sad question.
+- Right after the problem (line 1): one tiny everyday lie or clumsy act of love, with an object you can hold (a slice, tea at midnight, burnt toast), then what it really meant. Never an abstract feeling, never a sad question.
 - Five hidden signs that someone cares. Each is one small scene from an ordinary day, with an object, a number or a time, and a dry funny last line ("It was not even." "They're in slippers.").
 - The mood is warm and a little funny. The viewer thinks of one person and wants to send it to them.
 - Then the study in one plain sentence, "One sign proves nothing" with a joke, and one thing to say to them today.
@@ -12,8 +23,8 @@ Film 012 "They weren't full. They saved you the last slice." got far more views 
 Never reuse the scenes, objects or jokes of an earlier film.
 
 ## The film: 63 to 69 seconds, never under 62 (TikTok only pays over one minute)
-1. Hook (see the hook section below), line 0, spoken in the first second: the promise of the video, numbered when it is a list ("Five signs someone misses you, but won't say it."). It is also the title on screen (`hook`: three short rows).
-2. Line 1: one reason to stay to the end, true for this film ("The fourth one is easy to mistake for nothing.").
+1. Hook (see the hook section below), line 0, spoken in the first second: the viewer's own problem (see the first section). It is also the title on screen (`hook`: three short rows).
+2. Line 1: the warm turn, then the promise of the film, numbered when it is a list, and one reason to stay to the end, true for this film ("The fourth one is easy to mistake for nothing.").
 3. Optional 3 second scene that names a feeling people recognise.
 4. Four or five insights (`n`: 1, 2, 3...). Each: name it in under 9 words, show it in one concrete everyday moment, then one line that makes people send it to a friend ("It was never about the egg.").
 5. Payoff scene: honest and warm. One sign proves nothing, or what to do with it. End on one small brave action or one new way to see it.
@@ -23,7 +34,7 @@ About 170 to 190 spoken words, 7 to 9 scenes. Short sentences, concrete things (
 ## The hook: always very strong (the owner's rule, 2026-12-23). No film goes out with an ordinary one
 The hook is the first two lines plus the first picture. Most people decide within two seconds.
 - Write **eight** different openings (line 0 and line 1 together) before anything else is written. Read each as a tired stranger mid-swipe would. Keep the one you could not swipe past, then make it shorter.
-- Line 0: under 11 words, no warm-up, heard inside the first second. A particular person should come to mind at once. It may be a numbered promise, a "why", or a plain statement that touches a nerve ("They don't hate you. They got scared."). Do not use the same kind of opening more than twice in a row.
+- Line 0: under 11 words, no warm-up, heard inside the first second. A particular person should come to mind at once. It is always the viewer's own problem (see the first section), never a bare numbered promise. Do not use the same wording shape more than twice in a row.
 - Line 1: a twist, not a description. It takes away the obvious answer or points at one exact moment later in the film. Strong: "And none of them is your face." "There's no fight. That's why almost nobody notices." Weak: "Number three will surprise you." "Stay to the end."
 - The idea's title in the app is only a starting point: rewrite it whenever a stronger one exists.
 - Test it, all must be yes: is it clear with the sound off? does it name a feeling most people have had? does it leave one question open? does the film really answer that question? is it different from the last six hooks? One no: write it again.
