@@ -1,0 +1,176 @@
+{
+ "title": "You Only Break Promises to Yourself",
+ "music": "dm",
+ "scenes": [
+  {
+   "type": "snooze",
+   "p": {},
+   "lines": [
+    {
+     "t": "You only break promises to yourself.",
+     "cap": [
+      [
+       "You only break promises",
+       "to *yourself.*"
+      ]
+     ],
+     "pause": 0.5
+    },
+    {
+     "t": "Everybody else can count on you.",
+     "cap": [
+      [
+       "Everybody *else*",
+       "can count on you."
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  },
+  {
+   "type": "airport",
+   "p": {},
+   "lines": [
+    {
+     "t": "A friend has an early flight. You're outside at ten to five, in the rain.",
+     "cap": [
+      [
+       "A friend has",
+       "an early flight."
+      ],
+      [
+       "You’re outside at",
+       "*ten* *to* *five,* in the rain."
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  },
+  {
+   "type": "dogwalk",
+   "p": {},
+   "lines": [
+    {
+     "t": "You had a cold. The dog still got his walk.",
+     "cap": [
+      [
+       "You had a cold."
+      ],
+      [
+       "The dog *still*",
+       "got his walk."
+      ]
+     ],
+     "pause": 0.5
+    },
+    {
+     "t": "You never waited to feel like it.",
+     "cap": [
+      [
+       "You never waited",
+       "to *feel* like it."
+      ]
+     ],
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "type": "hooks",
+   "p": {},
+   "lines": [
+    {
+     "t": "That was discipline.",
+     "cap": [
+      [
+       "That was *discipline.*"
+      ]
+     ],
+     "pause": 0.5
+    },
+    {
+     "t": "You just called it love.",
+     "cap": [
+      [
+       "You just called it *love.*"
+      ]
+     ],
+     "pause": 0.85
+    }
+   ]
+  },
+  {
+   "type": "shoes",
+   "p": {},
+   "lines": [
+    {
+     "t": "But the shoes you bought for yourself still have the tag.",
+     "cap": [
+      [
+       "But the shoes you bought",
+       "for *yourself*"
+      ],
+      [
+       "still have the *tag.*"
+      ]
+     ],
+     "pause": 0.75
+    }
+   ]
+  },
+  {
+   "type": "corner",
+   "p": {},
+   "lines": [
+    {
+     "t": "So promise yourself something small. To the corner, and back.",
+     "cap": [
+      [
+       "So promise yourself",
+       "something *small.*"
+      ],
+      [
+       "To the *corner,*",
+       "and back."
+      ]
+     ],
+     "pause": 0.6
+    },
+    {
+     "t": "Then keep it, like it was for a friend.",
+     "cap": [
+      [
+       "Then keep it, like it",
+       "was for a *friend.*"
+      ]
+     ],
+     "pause": 1.05
+    }
+   ]
+  },
+  {
+   "type": "final",
+   "p": {
+    "obj": "person",
+    "invite": "Follow, if you’d still come at five."
+   },
+   "lines": [
+    {
+     "t": "You'd get up in the rain for anyone you love. Be one of them.",
+     "cap": [
+      [
+       "You’d get up in the *rain*",
+       "for anyone you love."
+      ],
+      [
+       "Be *one* of them."
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  }
+ ]
+}
