@@ -1,0 +1,217 @@
+{
+ "title": "They Only Miss You After Dark",
+ "music": "em",
+ "scenes": [
+  {
+   "type": "latenight",
+   "p": {},
+   "lines": [
+    {
+     "t": "They only miss you after dark.",
+     "cap": [
+      [
+       "They only miss you",
+       "*after* *dark.*"
+      ]
+     ],
+     "pause": 0.4
+    },
+    {
+     "t": "By lunch, they've forgotten to write back.",
+     "cap": [
+      [
+       "By lunch, they’ve *forgotten*",
+       "to write back."
+      ]
+     ],
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "type": "selfie",
+   "p": {
+    "fix": 1
+   },
+   "lines": [
+    {
+     "t": "And you're always still up.",
+     "cap": [
+      [
+       "And you’re *always*",
+       "still *up.*"
+      ]
+     ],
+     "pause": 0.35
+    },
+    {
+     "t": "You even fix your hair, for a phone.",
+     "cap": [
+      [
+       "You even fix your *hair,*",
+       "for a phone."
+      ]
+     ],
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "type": "blackout",
+   "p": {},
+   "lines": [
+    {
+     "t": "When the power goes out, everybody wants the candle.",
+     "cap": [
+      [
+       "When the power goes out,"
+      ],
+      [
+       "everybody wants",
+       "the *candle.*"
+      ]
+     ],
+     "pause": 0.7
+    },
+    {
+     "t": "Then the lights come back.",
+     "cap": [
+      [
+       "Then the lights",
+       "come *back.*"
+      ]
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "And somebody blows it out.",
+     "cap": [
+      [
+       "And somebody",
+       "*blows* *it* *out.*"
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  },
+  {
+   "type": "snuffed",
+   "p": {},
+   "lines": [
+    {
+     "t": "That's being wanted.",
+     "cap": [
+      [
+       "That’s being *wanted.*"
+      ]
+     ],
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "type": "noon",
+   "p": {},
+   "lines": [
+    {
+     "t": "Being valued is a message at noon.",
+     "cap": [
+      [
+       "Being *valued*",
+       "is a message at *noon.*"
+      ]
+     ],
+     "pause": 0.4
+    },
+    {
+     "t": "Saw this dog. Thought of you.",
+     "cap": [
+      [
+       "Saw this dog."
+      ],
+      [
+       "Thought of *you.*"
+      ]
+     ],
+     "pause": 0.75
+    }
+   ]
+  },
+  {
+   "type": "reply",
+   "p": {},
+   "lines": [
+    {
+     "t": "So next time, write back.",
+     "cap": [
+      [
+       "So next time,",
+       "write *back.*"
+      ]
+     ],
+     "pause": 0.4
+    },
+    {
+     "t": "Breakfast?",
+     "cap": [
+      [
+       "*Breakfast?*"
+      ]
+     ],
+     "pause": 1.2
+    }
+   ]
+  },
+  {
+   "type": "morning",
+   "p": {},
+   "lines": [
+    {
+     "t": "You were never asking for too much.",
+     "cap": [
+      [
+       "You were never asking",
+       "for too *much.*"
+      ]
+     ],
+     "pause": 0.35
+    },
+    {
+     "t": "You were asking for daylight.",
+     "cap": [
+      [
+       "You were asking",
+       "for *daylight.*"
+      ]
+     ],
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "type": "final",
+   "p": {
+    "obj": "candle",
+    "invite": "Follow, if you were still up."
+   },
+   "lines": [
+    {
+     "t": "Anyone can miss you in the dark. Look for the one who thinks of you at noon.",
+     "cap": [
+      [
+       "Anyone can miss you",
+       "in the *dark.*"
+      ],
+      [
+       "Look for the one",
+       "who thinks of you",
+       "at *noon.*"
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  }
+ ]
+}
