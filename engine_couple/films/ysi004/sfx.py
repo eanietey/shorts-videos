@@ -1,0 +1,63 @@
+# ysi004: a sneaky courtroom bass, soft piano for the flashbacks, a warm turn near the end
+A_=[[40,47,52,55],[45,48,52,57],[43,47,50,55],[42,47,51,54]];M_=[0,None,2,None,None,3,2,None,1,None,0,None,None,2,None,3]
+W_=[[48,52,55,59],[45,48,52,55],[41,45,48,52],[43,47,50,53]]
+def soft(t0,t1,g=.04,st=.28):
+    t=t0;i=0
+    while t<t1:pluck(W_[(i//8)%4][[0,1,2,3,2,1,2,3][i%8]]+12,t,g,4);t+=st;i+=1
+z=e('h2',.10)
+groove(0,z-.1,.40,A_,M_,1)
+groove(a('h3',-.1),a('t1',-.15),.46,A_,M_,1)
+soft(a('t1'),a('j1',-.5),.042)
+groove(a('j1',-.1),a('j2',-.15),.40,A_,M_,.9)
+for i,m in enumerate((64,62,60,57)):put(chime(m,1.4),a('j2',.1+i*.34),.05)
+groove(a('b1',-.1),a('w3',-.15),.36,[[45,48,52,57],[43,47,50,55],[41,45,48,53],[40,44,47,52]],[0,2,None,3,None,2,1,None],1.1)
+for i,m in enumerate((69,67,64,62)):put(chime(m,1.3),a('w3',.05+i*.26),.045)
+groove(a('r1',-.1),a('c1',-.1),.34,[[48,52,55,60],[43,47,50,55]],[0,1,2,3,2,1,None,None],1)
+t=a('c1');i=0
+while t<e('c1',-.15):bass(33+i%2,t,.06);hat_(t+.1,.012);t+=.24;i+=1
+groove(a('c3',-.1),a('x1',-.3),.35,[[45,48,52,57],[43,47,50,55]],[0,None,3,2,None,3,None,1],1.1)
+t=a('x1')
+while t<a('x3',-.3):put(thud(.35),t,.16);t+=.62
+soft(a('x4',-.1),a('v1',-.3),.05,.25)
+groove(a('v2',-.1),a('v3',.3),.46,A_,M_,1)
+t=a('v4')
+while t<a('v5',-.1):pluck(64,t,.035,12);t+=.2
+for i,m in enumerate((67,64,60,59)):put(chime(m,1.4),a('v6',.0+i*.3),.05)
+groove(a('e1',-.1),T['total']-.05,.40,A_,M_,1.1)
+# effects
+for i in range(4):put(boing(.3),.08+i*.32,.035,(-1)**i*.5)
+put(whoosh(.2,400,5000),z-.18,.16);put(stampS(),z,.55);put(thud(1),z,.45)
+for i in range(2):put(stampS(),z+.24+i*.17,.2)
+put(whoosh(.35),a('h3',-.1),.12);put(thud(.4),a('h3',.25),.22);put(blip(1600),a('h4',-.15),.05)
+put(flip(),a('o1',0),.2);put(chime(76,.8),a('o2',.05),.06);put(stampS(),a('o3',.14),.45)
+x=tt(5.0);put(filt(nz(5.0),200,900)*np.sin(np.pi*x/5)*(.7+.3*np.sin(2*x)),a('t1',-.1),.05)
+for i in range(7):put(click(),a('t2',.1+i*.07),.05,.4)
+put(whoosh(.35),a('t2',1.6),.12);put(pop_(.3),a('t2',2.0),.06)
+for i in range(22):put(flip(),a('t3',.1+i*.085),.12+.004*i)
+put(stampS(),a('t4',1.0),.45);put(buzz(),a('t4',1.0),.10)
+for i in range(12):put(pop_(.12),a('j1',.0+i*.05),.06,(-1)**i*.5)
+x=tt(.6);put(filt(nz(.6),500,2500)*np.sin(np.pi*x/.6)**2,a('j1',.0),.07)
+for k in('b1','b2'):put(whoosh(.25,400,4000),a(k,-.14),.14)
+put(whoosh(.35),a('b3',-.15),.13);put(stampS(),a('b3',.15),.25);put(chime(84,.9),a('b4',.0),.06);put(chime(88,.9),a('b4',.14),.05)
+put(whoosh(.3,200,1500),a('w2',-.05),.2);put(thud(.4),a('w2',.2),.2);put(boing(.5),a('w2',.22),.08)
+put(blip(900),a('r1',.05),.06);put(blip(1200),a('r1',.18),.06)
+x=tt(1.7);put(filt(nz(1.7),100,700)*(.6+.4*np.sin(2*np.pi*3.2*x))*np.minimum(x/.1,1)*np.minimum((1.7-x)/.3,1),a('r2',-.1),.09)
+for i in range(7):put(squelch(),a('r2',.0+i*.21),.07)
+put(stampS(),a('r2',.8),.4)
+x=tt(.7);put(np.sin(2*np.pi*(180*x+60*np.sin(7*x)))*np.exp(-x*1.2)*np.minimum(x/.05,1),a('c1',.85),.05)
+q=e('c1',.0);put(thud(.9),q,.35)
+for i,m in enumerate((72,76,79,84)):put(chime(m,1.2),q+.02+i*.03,.05)
+for i in range(6):put(click(),a('c3',.05+i*.27),.13,(-1)**i*.5)
+put(pop_(.3),a('c4',.3),.06);put(boing(.5),a('c5',.02),.08);put(whoosh(.35,300,3000),a('c6',.1),.14,.4)
+put(whoosh(.25),a('x2',-.3),.14);put(stampS(),a('x2',.05),.4);put(thud(1),a('x2',.05),.4);put(buzz(),a('x3',-.05),.15)
+for i in range(4):put(nm(filt(nz(.22),3500,14000))*np.exp(-tt(.22)*9),a('x4',1.5+i*.42),.06,.2)
+for i,m in enumerate((76,79,83)):put(chime(m,1.1),a('x4',2.6+i*.12),.04)
+for i,m in enumerate((72,76,79,84,88)):put(chime(m,1.2),a('y3',-.02+i*.07),.05)
+put(pop_(.5),a('y3',.1),.08)
+put(whoosh(.35),a('v1',-.12),.12);put(whoosh(.2,400,5000),a('v1',.37),.14);put(stampS(),a('v1',.55),.5);put(thud(.8),a('v1',.55),.35)
+for i in range(5):put(pop_(.15),a('v1',.95+i*.05),.07)
+for i in range(2):put(pop_(.15),a('v1',1.85+i*.07),.08)
+put(blip(1300),a('v2',-.05),.07)
+k_=a('v3',K['v3']['d']*.6);put(filt(nz(.4),1500,6000)*np.sin(np.pi*tt(.4)/.4),k_-.35,.06);put(stampS(),k_,.45);put(buzz(),k_,.2);put(thud(.8),k_,.3)
+put(stampS(),a('v5',.40),.4);put(boing(.5),a('v5',.05),.07)
+put(whoosh(.4),a('e1',-.15),.12);put(pop_(.4),a('e1',.9),.06)
