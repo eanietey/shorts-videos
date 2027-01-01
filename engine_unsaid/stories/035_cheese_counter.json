@@ -1,0 +1,384 @@
+{
+ "title": "5 signs you two are more than friends",
+ "speed": 1.09,
+ "hook": [
+  "“We’re just friends,”",
+  "you said.",
+  "Nobody had asked."
+ ],
+ "scenes": [
+  {
+   "type": "p_cheese",
+   "lines": [
+    {
+     "t": "You said, we're just friends. Nobody had asked.",
+     "cap": [],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     0.05,
+     "pop",
+     0.1
+    ],
+    [
+     0,
+     1.9,
+     "low",
+     0.08
+    ]
+   ]
+  },
+  {
+   "type": "h_ham",
+   "lines": [
+    {
+     "t": "It was the man at the cheese counter. He'd said, sliced or whole?",
+     "cap": [
+      "It was the man",
+      "at the *cheese* counter.",
+      "He’d said,",
+      "sliced or *whole?*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Five signs you two might be more than friends. The fifth one's making somebody very tired.",
+     "cap": [
+      "Five signs you two",
+      "might be *more* than friends.",
+      "The fifth one’s making",
+      "somebody very *tired.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     2.6,
+     "tick",
+     0.08
+    ],
+    [
+     1,
+     0.3,
+     "chime",
+     0.07
+    ]
+   ]
+  },
+  {
+   "type": "firstnews",
+   "n": 1,
+   "lines": [
+    {
+     "t": "One. They get the news first.",
+     "cap": [
+      "*One.* They get",
+      "the news *first.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You got the job. You rang them. Then, your mum.",
+     "cap": [
+      "You got the *job.*",
+      "You rang *them.*",
+      "Then, your *mum.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Your mum has noticed the order.",
+     "cap": [
+      "Your mum has noticed",
+      "the *order.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0.1,
+     "chime",
+     0.06
+    ],
+    [
+     2,
+     0.5,
+     "low",
+     0.07
+    ]
+   ]
+  },
+  {
+   "type": "lemon",
+   "n": 2,
+   "lines": [
+    {
+     "t": "Two. The excuses are getting worse.",
+     "cap": [
+      "*Two.* The excuses",
+      "are getting *worse.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "They came to borrow a lemon. They live forty minutes away.",
+     "cap": [
+      "They came to borrow",
+      "a *lemon.*",
+      "They live forty minutes",
+      "*away.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You'd bought two. Just in case.",
+     "cap": [
+      "You’d bought *two.*",
+      "Just in *case.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0.3,
+     "knock",
+     0.1
+    ],
+    [
+     2,
+     0.5,
+     "pop",
+     0.07
+    ]
+   ]
+  },
+  {
+   "type": "envelope",
+   "n": 3,
+   "lines": [
+    {
+     "t": "Three. People have stopped asking.",
+     "cap": [
+      "*Three.* People have",
+      "stopped *asking.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "One party invitation. Both your names.",
+     "cap": [
+      "One party invitation.",
+      "*Both* your names."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Neither of you has rung to correct it.",
+     "cap": [
+      "Neither of you has rung",
+      "to *correct* it."
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0.2,
+     "whoosh",
+     0.06
+    ],
+    [
+     2,
+     0.5,
+     "tick",
+     0.06
+    ]
+   ]
+  },
+  {
+   "type": "dump",
+   "n": 4,
+   "lines": [
+    {
+     "t": "Four. You both dress up for nothing.",
+     "cap": [
+      "*Four.* You both dress up",
+      "for *nothing.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You're taking a mattress to the dump. You wore the good earrings. They wore a tie.",
+     "cap": [
+      "You’re taking a mattress",
+      "to the *dump.*",
+      "You wore the good *earrings.*",
+      "They wore a *tie.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "The man at the gate said, congratulations.",
+     "cap": [
+      "The man at the gate said,",
+      "*congratulations.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0.4,
+     "thump",
+     0.1
+    ],
+    [
+     2,
+     1.1,
+     "chime",
+     0.07
+    ]
+   ]
+  },
+  {
+   "type": "tired",
+   "n": 5,
+   "lines": [
+    {
+     "t": "And five. You've both asked the same friend.",
+     "cap": [
+      "And *five.* You’ve both",
+      "asked the *same* friend."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Do they like me? Do they like me?",
+     "cap": [
+      "Do they like *me?*",
+      "Do they like *me?*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Ask them, she says. She'd like her evenings back.",
+     "cap": [
+      "Ask *them,* she says.",
+      "She’d like her",
+      "evenings *back.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     0.05,
+     "pop",
+     0.08
+    ],
+    [
+     1,
+     1.1,
+     "pop",
+     0.08
+    ],
+    [
+     2,
+     1.4,
+     "low",
+     0.06
+    ]
+   ]
+  },
+  {
+   "type": "skiplemon",
+   "src": "Vorauer, Cameron, Holmes and Pearce, 2003",
+   "lines": [
+    {
+     "t": "In four studies, people who feared a no thought they'd shown more interest than they had.",
+     "cap": [
+      "In four studies, people",
+      "who feared a *no*",
+      "thought they’d shown *more*",
+      "interest than they had."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "One sign proves nothing. Some people just run out of lemons. And just friends is lovely, too.",
+     "cap": [
+      "One sign proves *nothing.*",
+      "Some people just",
+      "run out of *lemons.*",
+      "And just friends",
+      "is *lovely,* too."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "But if you're wondering, don't tell the cheese man. Tell them.",
+     "cap": [
+      "But if you’re *wondering,*",
+      "don’t tell the cheese man.",
+      "Tell *them.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Skip the lemon. Say, I just wanted to see you.",
+     "cap": [
+      "Skip the *lemon.* Say,",
+      "I just wanted to see *you.*"
+     ],
+     "pause": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     1,
+     1.8,
+     "low",
+     0.05
+    ],
+    [
+     3,
+     1.2,
+     "chime",
+     0.08
+    ]
+   ]
+  },
+  {
+   "type": "sign",
+   "lines": [
+    {
+     "t": "Understand people.",
+     "cap": [],
+     "pause": 0.17
+    },
+    {
+     "t": "Understand yourself.",
+     "cap": [],
+     "pause": 0.24
+    },
+    {
+     "t": "Follow for more.",
+     "cap": [],
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
