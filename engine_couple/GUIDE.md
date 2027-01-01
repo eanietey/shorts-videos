@@ -1,6 +1,6 @@
 # You Started It: how every film is made
 TikTok @kwakungnmxf (name on the page: You Started It. Bio: No, YOU started it. 🥊). Short animated comedy about one couple who fight about everything small and love each other anyway. Metricool brand 9496012, app collection `ys_videos`. Never mix it with The Wiser Dark, The Unsaid or The Little Whys.
-The owner (Idan) on 2026-12-31: "make the same posting system as the little whys": two films a day, 11:00 AM and 5:00 PM New York time, made about 12 hours ahead, queued by themselves. You are the last check, so be strict: a film that isn't funny does not go out.
+The owner (Idan) on 2026-12-31: "make the same posting system as the little whys": two films a day, 11:00 AM and 5:00 PM New York time, both made the evening before, once the 5 PM video is out, and queued by themselves ("once a day's vids goes, prepare for the next day"). You are the last check, so be strict: a film that isn't funny does not go out.
 
 ## The film: 62 to 68 seconds, never under 62 (TikTok needs over a minute), filled with jokes, never padding
 1. Hook, first second: the fight is ALREADY happening. A line every couple has said, out loud, with a big Anton title that makes people need the answer. No slow intro, no scene setting, no "Meet...". Real examples: "HER LAST WORDS BEFORE THE CRASH" over two pilots falling out of the sky because she said "anything"; "New year. No more fighting." / "I don't fight. You fight." with a clock counting to 11 SECONDS.
