@@ -1,0 +1,193 @@
+{
+ "title": "Same Fight, Two Stories",
+ "music": "am",
+ "scenes": [
+  {
+   "type": "stillthere",
+   "p": {},
+   "lines": [
+    {
+     "t": "They think that fight is over.",
+     "cap": [
+      [
+       "They think that",
+       "fight is *over.*"
+      ]
+     ],
+     "pause": 0.45
+    },
+    {
+     "t": "You still know where you were standing.",
+     "cap": [
+      [
+       "You still know where",
+       "you were *standing.*"
+      ]
+     ],
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "type": "twomem",
+   "p": {},
+   "lines": [
+    {
+     "t": "You remember the tap running, and the exact sentence.",
+     "cap": [
+      [
+       "You remember the",
+       "tap running,"
+      ],
+      [
+       "and the *exact*",
+       "sentence."
+      ]
+     ],
+     "pause": 0.35
+    },
+    {
+     "t": "They remember it was late.",
+     "cap": [
+      [
+       "They remember",
+       "it was *late.*"
+      ]
+     ],
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "type": "pages",
+   "p": {},
+   "lines": [
+    {
+     "t": "In one study, people wrote true stories about anger.",
+     "cap": [
+      [
+       "In one study, people wrote"
+      ],
+      [
+       "*true* stories",
+       "about anger."
+      ]
+     ],
+     "pause": 0.35
+    },
+    {
+     "t": "Those who got hurt wrote about harm that lasted.",
+     "cap": [
+      [
+       "Those who got hurt"
+      ],
+      [
+       "wrote about harm",
+       "that *lasted.*"
+      ]
+     ],
+     "pause": 0.35
+    },
+    {
+     "t": "Those who did the hurting tended to write about one moment. Closed.",
+     "cap": [
+      [
+       "Those who did the hurting"
+      ],
+      [
+       "tended to write",
+       "about *one* moment."
+      ],
+      [
+       "*Closed.*"
+      ]
+     ],
+     "pause": 0.7
+    }
+   ],
+   "source": "Baumeister, Stillwell & Wotman, 1990"
+  },
+  {
+   "type": "hallway",
+   "p": {},
+   "lines": [
+    {
+     "t": "And you have been both.",
+     "cap": [
+      [
+       "And you have",
+       "been *both.*"
+      ]
+     ],
+     "pause": 0.55
+    },
+    {
+     "t": "Somewhere, someone still stands in a kitchen you forgot.",
+     "cap": [
+      [
+       "Somewhere, someone",
+       "still stands"
+      ],
+      [
+       "in a kitchen",
+       "you *forgot.*"
+      ]
+     ],
+     "pause": 0.65
+    }
+   ]
+  },
+  {
+   "type": "asking",
+   "p": {},
+   "lines": [
+    {
+     "t": "So ask. What do you remember about that night?",
+     "cap": [
+      [
+       "So *ask.*"
+      ],
+      [
+       "“What do you remember",
+       "about *that* night?”"
+      ]
+     ],
+     "pause": 0.4
+    },
+    {
+     "t": "And let their story be longer than yours.",
+     "cap": [
+      [
+       "And let their story",
+       "be *longer* than yours."
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  },
+  {
+   "type": "final",
+   "p": {
+    "obj": "candle",
+    "invite": "Follow, if you still hear that tap."
+   },
+   "lines": [
+    {
+     "t": "You were both in that room. Maybe one of you never got to leave.",
+     "cap": [
+      [
+       "You were both",
+       "in that room."
+      ],
+      [
+       "Maybe *one* of you",
+       "never got to leave."
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  }
+ ]
+}
