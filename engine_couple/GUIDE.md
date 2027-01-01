@@ -31,7 +31,7 @@ Then: `bash build.sh voice` (TOTAL must be 62 to 68) → `bash build.sh stills` 
 Save lines.py, scenes.js, sfx.py to films/<id>/ in the repo.
 
 ## Words around the film
-- title: the hook as a headline, under 90 characters. text: one or two short funny lines with one emoji, "Send this to ..." that fits the story, a question people can answer in one word or with a side to pick, then exactly 5 hashtags: #girlfriendsbelike #girlfriendproblems #couplecomedy #relationshiphumor and one specific to the story. The owner wants these videos to land mostly on women's For You pages (2026-12-31), so word the caption so that a woman sends it to her boyfriend, husband or best friend.
+- title: the hook as a headline, under 90 characters. text: one or two short funny lines with one emoji, "Send this to ..." that fits the story, a question people can answer in one word or with a side to pick, then exactly these 5 hashtags, in this order: #girlfriendsbelike #girlfriendproblems #couplecomedy #relationshiphumor #couplesoftiktok (the owner: add ones that reach women, do not remove the old ones; TikTok allows only 5 per post, so the story's own search words, such as "getting ready" or "his hoodie", go in the sentence instead of a hashtag). The owner wants these videos to land mostly on women's For You pages (2026-12-31), so word the caption so that a woman sends it to her boyfriend, husband or best friend.
 - poster: one frame from about second 1 with the big title on it.
 
 ## App look
