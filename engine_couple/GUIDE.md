@@ -9,4 +9,4 @@
 - Every video stands on its own: no fixed ending or extra pieces. Add something only if it makes THAT video better, and ask Idan first (Dec 31).
 
 ## App look
-In Deez Space this channel has its own comic book theme (cream paper, ink panels, speech bubbles, the couple drawn in). Owner, 2026-12-31: a unique theme, never another channel's format. Source: engine_couple/app/.
+Deez Space: this channel is a fight arena at night. Black, one glowing ring, his corner blue, hers red. The owner's style is dark, cinematic and glowing; he rejected a bright comic book version on 2026-12-31. Never another channel's format. Source: engine_couple/app/.
