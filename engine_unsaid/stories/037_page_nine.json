@@ -1,0 +1,362 @@
+{
+ "title": "Why you wait up for someone who only texts at night",
+ "speed": 1.09,
+ "hook": [
+  "You’re only",
+  "still awake",
+  "in case they text."
+ ],
+ "scenes": [
+  {
+   "type": "p_awake",
+   "sfx": [
+    [
+     0,
+     0.05,
+     "pop",
+     0.1
+    ],
+    [
+     0,
+     1.6,
+     "tick",
+     0.08
+    ]
+   ],
+   "lines": [
+    {
+     "t": "You're only still awake in case they text.",
+     "cap": [],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "h_page",
+   "sfx": [
+    [
+     0,
+     1.9,
+     "tick",
+     0.07
+    ],
+    [
+     1,
+     0.3,
+     "chime",
+     0.07
+    ]
+   ],
+   "lines": [
+    {
+     "t": "You say it's the book. You've read page nine six times.",
+     "cap": [
+      "You say it’s the *book.*",
+      "You’ve read page nine",
+      "*six* times."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Why wait up for someone who only texts at night? Four small reasons. The third one's in a cave.",
+     "cap": [
+      "Why wait up for someone",
+      "who only texts at *night?*",
+      "Four small reasons.",
+      "The third one’s in a *cave.*"
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "brush",
+   "n": 1,
+   "src": "Wilson, Centerbar, Kermer and Gilbert, 2005",
+   "sfx": [
+    [
+     1,
+     3.0,
+     "pop",
+     0.06
+    ],
+    [
+     2,
+     1.2,
+     "chime",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "t": "One. Maybe is louder than yes.",
+     "cap": [
+      "*One.* Maybe is louder than *yes.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "If they wrote every day at six, you'd be in the bath. But it might be now. So the phone's watching you brush your teeth.",
+     "cap": [
+      "If they wrote every day at *six,*",
+      "you’d be in the bath.",
+      "But it might be *now.*",
+      "So the phone’s watching",
+      "you brush your *teeth.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "In one study, a surprise coin with a puzzling note kept people happy for longer.",
+     "cap": [
+      "In one study, a surprise coin",
+      "with a *puzzling* note",
+      "kept people happy for *longer.*"
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "fox",
+   "n": 2,
+   "sfx": [
+    [
+     1,
+     0.3,
+     "pop",
+     0.06
+    ],
+    [
+     1,
+     2.2,
+     "chime",
+     0.06
+    ]
+   ],
+   "lines": [
+    {
+     "t": "Two. Everything sounds better at midnight.",
+     "cap": [
+      "*Two.* Everything sounds",
+      "better at *midnight.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "At lunch, saw a fox, is news. At midnight, it's poetry.",
+     "cap": [
+      "At lunch, saw a fox, is *news.*",
+      "At midnight, it’s *poetry.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You've shown it to three people.",
+     "cap": [
+      "You’ve shown it to",
+      "*three* people."
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "cave",
+   "n": 3,
+   "sfx": [
+    [
+     1,
+     0.3,
+     "tick",
+     0.06
+    ],
+    [
+     1,
+     1.5,
+     "tick",
+     0.06
+    ],
+    [
+     1,
+     3.0,
+     "low",
+     0.07
+    ]
+   ],
+   "lines": [
+    {
+     "t": "Three. You write their side for them.",
+     "cap": [
+      "*Three.* You write",
+      "their side *for* them."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "They're busy. They've lost their charger. They're in a cave.",
+     "cap": [
+      "They’re *busy.*",
+      "They’ve lost their charger.",
+      "They’re in a *cave.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "It may just be late shifts. Most reasons aren't about you.",
+     "cap": [
+      "It may just be late shifts.",
+      "Most reasons",
+      "aren’t about *you.*"
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "lunch",
+   "n": 4,
+   "sfx": [
+    [
+     1,
+     0.6,
+     "chime",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "t": "And four. You like being somebody's last thought.",
+     "cap": [
+      "And *four.* You like",
+      "being somebody’s *last* thought."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Their day ends, and you're in it. That's lovely to want.",
+     "cap": [
+      "Their day ends,",
+      "and *you’re* in it.",
+      "That’s *lovely* to want."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You're allowed to want it at lunchtime, too.",
+     "cap": [
+      "You’re allowed to want it",
+      "at *lunchtime,* too."
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "pie",
+   "sfx": [
+    [
+     0,
+     0.5,
+     "pop",
+     0.07
+    ],
+    [
+     1,
+     0.5,
+     "low",
+     0.06
+    ]
+   ],
+   "lines": [
+    {
+     "t": "Somebody did text at lunch. Your friend. She saved you pie.",
+     "cap": [
+      "Somebody did text at lunch.",
+      "Your friend. She saved you *pie.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You sent her a thumb.",
+     "cap": [
+      "You sent her a *thumb.*"
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "kitchen",
+   "sfx": [
+    [
+     0,
+     1.6,
+     "whoosh",
+     0.06
+    ],
+    [
+     2,
+     0.5,
+     "chime",
+     0.08
+    ]
+   ],
+   "lines": [
+    {
+     "t": "So tonight, send one line. I like hearing from you. Try me at lunch.",
+     "cap": [
+      "So tonight, send one line.",
+      "I like hearing from you.",
+      "Try me at *lunch.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Then the phone sleeps in the kitchen.",
+     "cap": [
+      "Then the phone sleeps",
+      "in the *kitchen.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Tomorrow, answer the one about the pie.",
+     "cap": [
+      "Tomorrow, answer the one",
+      "about the *pie.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "And page ten's quite good, actually.",
+     "cap": [
+      "And page ten’s",
+      "quite *good,* actually."
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "sign",
+   "lines": [
+    {
+     "t": "Understand people.",
+     "cap": [],
+     "pause": 0.17
+    },
+    {
+     "t": "Understand yourself.",
+     "cap": [],
+     "pause": 0.24
+    },
+    {
+     "t": "Follow for more.",
+     "cap": [],
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,378 @@
+{
+ "title": "5 ways a friend asks for help without asking",
+ "speed": 1.09,
+ "hook": [
+  "Your friend had",
+  "an awful month.",
+  "Their mum told you."
+ ],
+ "scenes": [
+  {
+   "type": "p_mum",
+   "sfx": [
+    [
+     0,
+     0.05,
+     "pop",
+     0.1
+    ],
+    [
+     0,
+     1.9,
+     "low",
+     0.08
+    ]
+   ],
+   "lines": [
+    {
+     "t": "Your friend had an awful month. Their mum told you.",
+     "cap": [],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "h_drill",
+   "sfx": [
+    [
+     0,
+     1.6,
+     "tick",
+     0.08
+    ],
+    [
+     1,
+     0.3,
+     "chime",
+     0.07
+    ]
+   ],
+   "lines": [
+    {
+     "t": "They did try to tell you. They asked if you still own a drill.",
+     "cap": [
+      "They did try to *tell* you.",
+      "They asked if you still",
+      "own a *drill.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Five ways a friend asks for help, without asking. The fourth one is a washing machine.",
+     "cap": [
+      "Five ways a friend",
+      "asks for help, without *asking.*",
+      "The fourth one is",
+      "a *washing* machine."
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "anyway",
+   "n": 1,
+   "sfx": [
+    [
+     1,
+     3.1,
+     "whoosh",
+     0.07
+    ],
+    [
+     2,
+     0.3,
+     "thump",
+     0.07
+    ]
+   ],
+   "lines": [
+    {
+     "t": "One. It hides behind an anyway.",
+     "cap": [
+      "*One.* It hides",
+      "behind an *anyway.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "The boiler's gone. I cried in a car wash. Anyway! How are you?",
+     "cap": [
+      "The boiler’s *gone.*",
+      "I cried in a *car* wash.",
+      "*Anyway!* How are you?"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "That's a lot to fit under one word.",
+     "cap": [
+      "That’s a lot to fit",
+      "under one *word.*"
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "patio",
+   "n": 2,
+   "sfx": [
+    [
+     1,
+     0.3,
+     "pop",
+     0.07
+    ],
+    [
+     1,
+     1.3,
+     "pop",
+     0.07
+    ],
+    [
+     1,
+     2.3,
+     "pop",
+     0.07
+    ]
+   ],
+   "lines": [
+    {
+     "t": "Two. They ask all about you.",
+     "cap": [
+      "*Two.* They ask",
+      "all about *you.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "How's work? How's your sister? How's your sister's patio?",
+     "cap": [
+      "How’s work?",
+      "How’s your *sister?*",
+      "How’s your sister’s *patio?*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "They're hoping you'll ask one back.",
+     "cap": [
+      "They’re hoping",
+      "you’ll ask one *back.*"
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "askfriend",
+   "n": 3,
+   "sfx": [
+    [
+     2,
+     0.6,
+     "low",
+     0.06
+    ]
+   ],
+   "lines": [
+    {
+     "t": "Three. They're asking for a friend.",
+     "cap": [
+      "*Three.* They’re asking",
+      "for a *friend.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "My friend can't sleep. What would you tell them?",
+     "cap": [
+      "My friend can’t *sleep.*",
+      "What would you tell them?"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "This friend has their job. And their cat.",
+     "cap": [
+      "This friend has their job.",
+      "And their *cat.*"
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "washer",
+   "n": 4,
+   "sfx": [
+    [
+     1,
+     0.5,
+     "pop",
+     0.06
+    ],
+    [
+     2,
+     0.1,
+     "thump",
+     0.08
+    ]
+   ],
+   "lines": [
+    {
+     "t": "Four. They don't hang up.",
+     "cap": [
+      "*Four.* They don’t",
+      "hang *up.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You've both said bye. Three times.",
+     "cap": [
+      "You’ve both said *bye.*",
+      "Three times."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "Now you're listening to their washing machine. Nobody's moving.",
+     "cap": [
+      "Now you’re listening",
+      "to their *washing* machine.",
+      "Nobody’s *moving.*"
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "fence",
+   "n": 5,
+   "sfx": [
+    [
+     1,
+     0.3,
+     "knock",
+     0.1
+    ],
+    [
+     2,
+     0.3,
+     "low",
+     0.06
+    ]
+   ],
+   "lines": [
+    {
+     "t": "And five. They come to help you.",
+     "cap": [
+      "And *five.* They come",
+      "to help *you.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "They're at your door, with gloves on. They've come about your fence.",
+     "cap": [
+      "They’re at your door,",
+      "with gloves on.",
+      "They’ve come about your *fence.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "You don't have a fence.",
+     "cap": [
+      "You don’t *have* a fence."
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "bringdrill",
+   "src": "Bohns and Flynn, 2010",
+   "sfx": [
+    [
+     1,
+     0.3,
+     "pop",
+     0.06
+    ],
+    [
+     3,
+     1.4,
+     "chime",
+     0.08
+    ]
+   ],
+   "lines": [
+    {
+     "t": "In four studies, people who could help guessed too low how embarrassing it is to ask.",
+     "cap": [
+      "In four studies,",
+      "people who could help",
+      "guessed too low",
+      "how *embarrassing* it is to ask."
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "One drill proves nothing. Some people just have a shelf.",
+     "cap": [
+      "One drill proves *nothing.*",
+      "Some people just",
+      "have a *shelf.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "And nobody catches every hint. Nobody.",
+     "cap": [
+      "And nobody catches",
+      "every hint. *Nobody.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "But pick one friend today. Say, I'm free on Thursday.",
+     "cap": [
+      "But pick one friend today.",
+      "Say, I’m free on *Thursday.*"
+     ],
+     "pause": 0.3
+    },
+    {
+     "t": "I'll bring the drill.",
+     "cap": [
+      "I’ll bring the *drill.*"
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "sign",
+   "lines": [
+    {
+     "t": "Understand people.",
+     "cap": [],
+     "pause": 0.17
+    },
+    {
+     "t": "Understand yourself.",
+     "cap": [],
+     "pause": 0.24
+    },
+    {
+     "t": "Follow for more.",
+     "cap": [],
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
