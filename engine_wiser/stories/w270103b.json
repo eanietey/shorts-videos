@@ -1,0 +1,211 @@
+{
+ "title": "You Told a Stranger First",
+ "music": "dm",
+ "scenes": [
+  {
+   "type": "taxi",
+   "p": {},
+   "lines": [
+    {
+     "t": "You told a stranger first.",
+     "cap": [
+      [
+       "You told a",
+       "*stranger* first."
+      ]
+     ],
+     "pause": 0.4
+    },
+    {
+     "t": "The taxi driver knows.",
+     "cap": [
+      [
+       "The *taxi* *driver*",
+       "knows."
+      ]
+     ],
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "type": "sis",
+   "p": {},
+   "lines": [
+    {
+     "t": "Your sister still doesn't.",
+     "cap": [
+      [
+       "Your *sister*",
+       "still doesn’t."
+      ]
+     ],
+     "pause": 0.5
+    },
+    {
+     "t": "She asked. You said, all good.",
+     "cap": [
+      [
+       "She asked."
+      ],
+      [
+       "You said, *all* *good.*"
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  },
+  {
+   "type": "redstop",
+   "p": {},
+   "lines": [
+    {
+     "t": "It just came out, at a red light, to the back of somebody's head.",
+     "cap": [
+      [
+       "It just *came* *out,*",
+       "at a red light,"
+      ],
+      [
+       "to the back of",
+       "somebody’s *head.*"
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  },
+  {
+   "type": "names",
+   "p": {},
+   "source": "Small, Social Networks, 2013",
+   "lines": [
+    {
+     "t": "In a 2013 study, people named who they talk to, when it matters.",
+     "cap": [
+      [
+       "In a *2013* study,",
+       "people named"
+      ],
+      [
+       "who they *talk* to,",
+       "when it matters."
+      ]
+     ],
+     "pause": 0.4
+    },
+    {
+     "t": "Nearly half were people they didn't call important.",
+     "cap": [
+      [
+       "*Nearly* *half* were people",
+       "they didn’t call important."
+      ]
+     ],
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "type": "awake",
+   "p": {},
+   "lines": [
+    {
+     "t": "A stranger won't lie awake over it.",
+     "cap": [
+      [
+       "A stranger won’t",
+       "lie *awake* over it."
+      ]
+     ],
+     "pause": 0.5
+    },
+    {
+     "t": "She would.",
+     "cap": [
+      [
+       "*She* would."
+      ]
+     ],
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "type": "herface",
+   "p": {},
+   "lines": [
+    {
+     "t": "Maybe you weren't hiding it.",
+     "cap": [
+      [
+       "Maybe you weren’t",
+       "*hiding* it."
+      ]
+     ],
+     "pause": 0.4
+    },
+    {
+     "t": "You just couldn't watch her face change.",
+     "cap": [
+      [
+       "You just couldn’t watch",
+       "her *face* change."
+      ]
+     ],
+     "pause": 1.1
+    }
+   ]
+  },
+  {
+   "type": "carside",
+   "p": {},
+   "lines": [
+    {
+     "t": "So tell her in the car.",
+     "cap": [
+      [
+       "So tell her",
+       "in the *car.*"
+      ]
+     ],
+     "pause": 0.35
+    },
+    {
+     "t": "Side by side, eyes on the road.",
+     "cap": [
+      [
+       "*Side* *by* *side,*",
+       "eyes on the road."
+      ]
+     ],
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "type": "final",
+   "p": {
+    "obj": "person",
+    "invite": "Follow, if the taxi driver knows."
+   },
+   "lines": [
+    {
+     "t": "You've already said it once. Say it to someone who'll ask tomorrow.",
+     "cap": [
+      [
+       "You’ve already",
+       "said it *once.*"
+      ],
+      [
+       "Say it to someone",
+       "who’ll ask *tomorrow.*"
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  }
+ ]
+}

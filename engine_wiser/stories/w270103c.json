@@ -1,0 +1,195 @@
+{
+ "title": "There’s One Day You’d Live Again",
+ "music": "fmaj",
+ "scenes": [
+  {
+   "type": "toast",
+   "p": {},
+   "lines": [
+    {
+     "t": "There's one day you'd live again.",
+     "cap": [
+      [
+       "There’s one day",
+       "you’d live *again.*"
+      ]
+     ],
+     "pause": 0.4
+    },
+    {
+     "t": "Not the big one. Just burnt toast, and somebody singing badly.",
+     "cap": [
+      [
+       "Not the big one."
+      ],
+      [
+       "Just *burnt* *toast,*"
+      ],
+      [
+       "and somebody",
+       "singing *badly.*"
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  },
+  {
+   "type": "carousel",
+   "p": {},
+   "lines": [
+    {
+     "t": "Neetsha once imagined a voice in the night.",
+     "cap": [
+      [
+       "*Nietzsche* once imagined",
+       "a voice in the night."
+      ]
+     ],
+     "pause": 0.45
+    },
+    {
+     "t": "Your whole life, coming back. Every joy, every sigh, in the same order.",
+     "cap": [
+      [
+       "Your whole life,",
+       "coming *back.*"
+      ],
+      [
+       "Every joy, every sigh,",
+       "in the *same* *order.*"
+      ]
+     ],
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "p": {
+    "name": "Nietzsche"
+   },
+   "source": "The Joyful Wisdom, section 341 (translated by Thomas Common)",
+   "lines": [
+    {
+     "t": "Dost thou want this once more?",
+     "cap": [
+      [
+       "“Dost thou want this",
+       "*once* *more* …?”"
+      ]
+     ],
+     "pause": 0.9
+    }
+   ]
+  },
+  {
+   "type": "knit",
+   "p": {},
+   "lines": [
+    {
+     "t": "You'd ask to leave one year out.",
+     "cap": [
+      [
+       "You’d ask to leave",
+       "*one* *year* out."
+      ]
+     ],
+     "pause": 0.5
+    },
+    {
+     "t": "But pull that thread, and look who comes loose with it.",
+     "cap": [
+      [
+       "But pull that *thread,*"
+      ],
+      [
+       "and look *who*",
+       "comes loose with it."
+      ]
+     ],
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "type": "waiting",
+   "p": {},
+   "lines": [
+    {
+     "t": "The one who sat with you, under those awful lights.",
+     "cap": [
+      [
+       "The one who *sat* with you,",
+       "under those awful lights."
+      ]
+     ],
+     "pause": 0.55
+    },
+    {
+     "t": "You don't have to love that year.",
+     "cap": [
+      [
+       "You don’t have to",
+       "*love* that year."
+      ]
+     ],
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "type": "toast",
+   "p": {
+    "join": 1
+   },
+   "lines": [
+    {
+     "t": "And one day, you might ask for this one.",
+     "cap": [
+      [
+       "And one day, you might",
+       "ask for *this* one."
+      ]
+     ],
+     "pause": 0.4
+    },
+    {
+     "t": "This kitchen. This terrible song.",
+     "cap": [
+      [
+       "This kitchen."
+      ],
+      [
+       "This *terrible* song."
+      ]
+     ],
+     "pause": 0.9
+    }
+   ]
+  },
+  {
+   "type": "final",
+   "p": {
+    "obj": "chairs",
+    "invite": "Follow, if you can still smell that toast."
+   },
+   "lines": [
+    {
+     "t": "You'd give a lot to have one ordinary day back. You're standing in one.",
+     "cap": [
+      [
+       "You’d give a lot to have",
+       "one *ordinary* day back."
+      ],
+      [
+       "You’re standing",
+       "in *one.*"
+      ]
+     ],
+     "pause": 0.7
+    }
+   ]
+  }
+ ]
+}
